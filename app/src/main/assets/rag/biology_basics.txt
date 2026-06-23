@@ -1,0 +1,30 @@
+Biologia — Fundamentos (notas de referência)
+
+Célula:
+Unidade básica da vida. Células procariotas (sem núcleo) e eucariotas (com núcleo).
+Organelas: núcleo, mitocôndria, cloroplasto (plantas), ribossomos.
+
+Fotossíntese:
+Plantas usam luz, CO₂ e H₂O para produzir glicose e O₂.
+6 CO₂ + 6 H₂O + luz → C₆H₁₂O₆ + 6 O₂.
+
+Respiração celular:
+Glicose + O₂ → energia (ATP) + CO₂ + H₂O.
+
+DNA e genes:
+DNA carrega informação genética. Genes são trechos de DNA.
+Hereditariedade: transmissão de características entre gerações.
+
+Ecossistema:
+Seres vivos (biótico) + ambiente (abiótico).
+Cadeia alimentar: produtores → consumidores → decompositores.
+
+Mitose e meiose:
+Mitose: divisão para crescimento e reparo (2 células idênticas).
+Meiose: forma gametas (metade dos cromossomos).
+
+Células tronco (stem cells):
+Célula tronco é uma célula não especializada capaz de se dividir e gerar novas células.
+Podem se diferenciar em tipos específicos (músculo, neurônio, sangue).
+Tipos: embrionárias (pluripotentes) e adultas (multipotentes, ex.: medula óssea).
+Importância médica: regeneração de tecidos, pesquisa e tratamentos futuros.

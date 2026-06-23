@@ -1,0 +1,1441 @@
+Encyclopedia of Biology (Don Rittner & Timothy L. McCabe) — Part 12 of 21
+Subject: Biology | Reference encyclopedia entries A–Z
+
+lymph A clear, colorless, watery fluid that contains
+white blood cells and antibodies. Lymph bathes the tissues, passes through lymph-node filters and returns to
+the blood stream. The lymphatic system is a system of
+vessels and lymph nodes that returns fluid and protein
+to the blood, and it is separate from but parallel to the
+circulatory system. Lymph flows through lymph nodes
+and is transformed into lymphocytes, a special kind of
+white blood cell that helps create the immune system
+and comprises up to 50 percent of all white blood cells.
+
+lymphocyte A white blood cell that identifies foreign
+objects such as bacteria and viruses in the body and produces antibodies and cells that target them. There are
+different types of lymphocytes, the most important of
+which are: B cells that produce specific antibodies to
+destroy foreign objects; T cells that attack cells that are
+infected by viruses, cancer cells, and other foreign tissue;
+NK (natural killer) cells that kill cancer cells and cells
+
+infected by viruses through phagocytosis; and null cells,
+also NK-type cells that attack certain targets. These cells
+occupy less than 1 percent in circulating blood as they
+travel from the blood to the lymph and lymph nodes and
+back into the circulating blood. Other types of lymphocytes include acidophilic or eosinophilic, agranular, nongranular or lymphoid, basophilic, granular, heterophilic,
+neutrophilic, polymorphonuclear, and activated.
+
+lysis Biological term for destruction or killing, as in
+bacteriolysis or the rupturing of a cell membrane with
+resulting loss of cytoplasm.
+
+lysogenic cycle A stage in viral development when a
+
+lysozyme A basic enzyme or antibacterial product
+that can be found in tears, saliva, perspiration, the
+nasal cavity, egg whites, animal fluids, and some plant
+tissues. It attacks the cells walls of gram-positive bacteria by cleaving the muramic acid [beta(1-4)-N-acetylglucosamine] linkage in the cell walls of this class of
+bacteria.
+
+lytic cycle The viral replication that releases new
+phages (particles) through the lysis of the host cell.
+See also LYSOGENIC CYCLE.
+
+lytic virus A virus that causes lysis of the host cell.
+
+M
+Macleod, John James Richard (1876–1935) Scottish Physiologist John James Richard Macleod was
+born on September 6, 1876, in Cluny, near Dunkeld,
+Perthshire, Scotland, to the Rev. Robert Macleod.
+Macleod went to the grammar school at Aberdeen and
+later entered the Marischal College of the University of
+Aberdeen to study medicine. In 1898 he worked for a
+year at the Institute for Physiology at the University of
+Leipzig, and the following year he was appointed
+demonstrator of physiology at the London Hospital
+Medical School.
+In 1903 he was appointed professor of physiology
+at the Western Reserve University at Cleveland, Ohio,
+in the United States. In 1918 he became professor of
+physiology at the University of Toronto, Canada, and
+served as director of the physiological laboratory and
+as an associate dean of the faculty of medicine. In 1928
+he was appointed Regius professor of physiology at the
+University of Aberdeen, a position he held until his
+death.
+For his work on the discovery of insulin with Frederick BANTING, he was awarded the Nobel Prize in
+physiology or medicine for 1923.
+Macleod conducted research in carbohydrate
+metabolism, focusing especially on diabetes, and published some 37 papers on carbohydrate metabolism
+and 12 papers on experimentally produced glycosuria
+(sugar in the urine).
+He wrote 11 books and monographs, including
+Recent Advances in Physiology (with Sir Leonard Hill)
+(1905); Physiology and Biochemistry of Modern
+
+Medicine; Diabetes: Its Pathological Physiology
+(1925); Carbohydrate Metabolism and Insulin (1926);
+and the Vanuxem lectures, published in 1928 as the
+Fuel of Life. He died on March 16, 1935.
+
+macroevolution Evolution that deals with largescale and complex changes such as the rise of species,
+mass extinctions, and evolutionary trends.
+
+macromolecule A large molecule of high molecular
+mass composed of more than 100 repeated monomers,
+single chemical units of lower relative mass; a polymer.
+DNA, proteins, and polysaccharides are examples of
+macromolecules in living systems; a large complex
+molecule formed from many simpler molecules.
+
+macrophages Blood cells that are able to ingest a
+wide variety of particulate materials. They are a type of
+PHAGOCYTE.
+
+magnetic circular dichroism (MCD) A measurement of CIRCULAR DICHROISM of a material that is
+induced by a magnetic field applied parallel to the
+direction of the measuring light beam. Materials that
+are achiral still exhibit MCD (the Faraday effect),
+since the magnetic field leads to the lifting of the
+degeneracy of electronic orbital and spin states and to
+211
+
+212
+
+magnetic resonance imaging
+
+the mixing of electronic states. MCD is frequently
+used in combination with absorption and CD studies
+to affect electronic assignments. The three contributions to the MCD spectrum are the A-term, due to
+Zeeman splitting of the ground and/or excited degenerate states; the B-term, due to field-induced mixing of
+states; and the C-term, due to a change in the population of molecules over the Zeeman sublevels of a
+paramagnetic ground state. The C-term is observed
+only for molecules with ground-state paramagnetism,
+and becomes intense at low temperatures; its variation
+with field and temperature can be analyzed to provide
+magnetic parameters of the ground state, such as spin,
+g-factor, and zero-field splitting. Variable-temperature
+MCD is particularly effective in identifying and
+assigning electronic transitions originating from paramagnetic CHROMOPHOREs.
+
+HLA A, B, or C. Class II molecules are designated DP,
+DQ, or DR.
+• MHC class I molecule. A molecule encoded to genes
+of the MHC that participates in antigen presentation
+to cytotoxic T (CD8+) cells.
+• MHC class II molecule. A molecule encoded by genes
+of the MHC that participates in antigen presentation
+to helper T (CD4+) cells.
+The ability of T lymphocytes to respond only when
+they “see” the appropriate antigen in association with
+“self” MHC class I or class II proteins on the antigenpresenting cells is called MHC restriction.
+
+malaria A tropical disease caused by a protozoa of
+the genus Plasmodium (Plasmodium falciparum) and
+transmitted to humans by the bite of mosquitoes of the
+genus Anopheles.
+
+magnetic resonance imaging (MRI) The visualization of the distribution of nuclear spins (usually water)
+in a body by using a magnetic field gradient (NMR
+IMAGING). A similar technique, but less widely used, is
+to visualize the distribution of paramagnetic centers
+(EPR imaging).
+
+magnetic susceptibility For paramagnetic materials,
+the magnetic susceptibility can be measured experimentally and used to give information on the molecular
+magnetic dipole moment, and hence on the electronic
+structure of the molecules in the material. The paramagnetic contribution to the molar magnetic susceptibility of a material, χ, is related to the molecular
+magnetic dipole moment m by the Curie relation: χ =
+constant m2/T.
+
+magnetotactic Ability to orient in a magnetic field.
+
+major histocompatibility complex (MHC) A large
+cluster of genes on chromosome 6 in humans, encoding
+cell-surface proteins that play several roles in the
+immune system. Several classes of protein such as
+MHC class I and II proteins are encoded in this region.
+In humans, these are known as human leukocyte antigens (HLA). Class I protein molecules are designated
+
+malignant Term used to designate a cancerous
+condition.
+See also CANCER.
+
+Mallophaga One of the insect orders, known as
+chewing lice, with three families, Menoponidae,
+Philopteridae, and Trichodectidae, and made up of the
+chewing lice, characterized by flattened, wingless bodies, chewing mouthparts, and gradual metamorphosis.
+Commonly found on dogs and cats.
+
+Malpighian tubule An excretory organ in arthropods (insects) that correspond functionally to the kidneys of vertebrates. The tubules maintain internal salt
+and water balance and remove wastes such as urea;
+uric acid; urates of sodium, calcium, and ammonia;
+leucin; and various salts of calcium and potassium
+(oxalates, carbonates, and phosphates). Most of the
+nitrogen excreted is in the form of uric acid. Opens
+into the posterior section of the alimentary canal (gut).
+In some insects, such as Mermeleon formicarius,
+Chrysopa perla, and Euplectrus bicolor, the Malpighian tubules produce a substance just before the time of
+pupation that is spun out of the anus in the form of silk
+threads, with which the cocoon is woven.
+
+Mechnikov, Ilya Ilyich
+
+Mammalia A class of warm-blooded animals that
+have three characteristics not shared by other animals:
+body hair; the production of milk for nourishment of
+their infants by mammary glands (teats), which are
+modified sweat glands; and the three middle ear bones
+(malleus, incus, and stapes). Placental mammals have a
+vascular-connected placenta formed between the
+embryo and mother (e.g., humans, bears, whales).
+Aplacental mammals do not (e.g., marsupials and
+monotremes). Most mammals also have differentiated
+teeth. Found on land and sea, there are around 5,000
+species placed in 26 orders.
+
+mange A partial or complete lack or removal of hair
+resulting from various disorders or conditions. Also a
+form of dermatitis caused by species of mites (for
+example, Sarcoptes scabiei causes sarcoptic mange or
+scabies). Also called alopecia.
+
+213
+
+obtain nutrients and cause diseases such as trichomoniasis, giardiasis, trypanosomiasis, and leishmaniasis.
+
+matrilineal Societies in which descent is traced
+through mothers rather than through fathers. Property
+is often passed from mothers to daughters, and the custom of matrilocal residence may be encouraged. Many
+Native American nations are matrilineal.
+
+matrix Often described as a scaffolding, support, or
+cell growth director (intercellular); it is a complex network of nonliving fibrous material of the connective
+tissues that acts as structural support. Examples
+include the skin, cartilage, bone, tendon, and muscle.
+
+matter Any substance that has inertia and occupies
+physical space; can exist as solid, liquid, gas, plasma,
+foam, or Bose–Einstein condensate.
+
+mantle A membranous or muscular outer form of
+tissue that surrounds the visceral mass in a mollusk and
+secretes the shell and periostracum, the outermost layer
+of shell that provides protection.
+
+mean A statistical method used to indicate a point
+on the scale of measures where the population is centered. The mean is the average of the scores in a population.
+
+marine Refers to sediments or environments in seas
+or ocean waters.
+
+marsupial An aplacental mammal whose young are
+born undeveloped and complete their embryonic development not inside the body of the mother but, rather,
+inside a maternal pouch called a marupium, located on
+the outside of the body, in which the young attach to
+the mother’s nipples. Kangaroos, wombats, bandicoots,
+opossums, and Koala bears are examples. Found only
+in Australia, Tasmania, New Guinea, and a few nearby
+islands, except for the opossum, which is the only
+North American marsupial.
+
+Mastigophora A phylum composed of the most
+primitive type of protozoans. Usually parasitic, they
+have many flagella for movement, and some can form
+pseudopodia, used for food engulfing or movement,
+called flagellates. They live inside host organisms to
+
+mechanoreceptor A specialized sensory receptor
+that responds to mechanical stimuli, e.g., tension, pressure, or displacement. Examples include the inner-ear
+hair cells, carotid sinus receptors, and muscle spindles.
+
+Mechnikov, Ilya Ilyich (1845–1916) Russian Zoologist Ilya Ilyich Mechnikov was born on May 16,
+1845, in a village near Kharkoff in Russia to an officer
+of the Imperial Guard, who was a landowner in the
+Ukraine steppes.
+Mechnikov went to school at Kharkoff and was
+interested in natural history. He attended the University
+of Kharkoff to study natural sciences. After graduating
+at Kharkoff, he went to study marine fauna at
+Heligoland, and then to the University of Giessen, the
+University of Göttingen, and the Munich Academy. In
+1865, while he was at Giessen, he discovered intracellular digestion in one of the flatworms. At Naples he
+
+214
+
+mediator modulator
+
+prepared a thesis for his doctorate on the embryonic
+development of the cuttle-fish Sepiola and the crustacean Nelalia.
+In 1882, in a private laboratory he set up, he discovered the phenomenon of phagocytosis. In 1888 he
+went to Paris, where Louis Pasteur gave him a laboratory and an appointment in the Pasteur Institute, where
+he remained for the rest of his life.
+Apart from his work on phagocytosis, Mechnikov
+published many papers on the embryology of invertebrates. These included work on the embryology of
+insects, published in 1866, and, in 1886, his studies of
+the embryology of medusae. At the Pasteur Institute in
+Paris, Mechnikov was engaged in work associated
+with the establishment of his theory of cellular immunity. He published several papers and two volumes on
+the comparative pathology of inflammation (1892),
+and in 1901 he published a treatise entitled L’Immunité dans les Maladies Infectieuses (Immunity in infectious diseases). In 1908 he was awarded, together with
+Paul EHRLICH, the Nobel Prize in physiology or
+medicine.
+He later proved that syphilis can be transmitted
+to monkeys and took up the study of the flora (lacticacid-producing bacteria) of the human intestine
+and developed a theory that senility is due to poisoning of the body by the products of certain of these
+bacteria.
+Mechnikov received many distinctions, among
+which were the honorary D.Sc. of the University of
+Cambridge, the Copley Medal of the Royal Society
+of which he was a foreign member, the honorary
+memberships of the Academy of Medicine in Paris
+and the Academies of Sciences and of Medicine in St.
+Petersburg. In addition, he was a corresponding
+member of several other societies and a foreign member of the Swedish Medical Society. He died on July
+16, 1916.
+
+• A substance released from cells as the result of an
+antigen-antibody interaction or by the action of antigen with a sensitized lymphocyte (e.g., cytokine).
+Concerning mediators of immediate hypersensitivity, the most important include histamine, leukotriene
+(e.g., SRS-A), ECF-A, PAF, and serotonin. There also
+exist three classes of lipid mediators that are synthesized by activated mast cells through reactions initiated
+by the actions of phospholipase A2. These are
+prostaglandins, leukotrienes, and platelet-activating
+factors (PAF).
+
+medicinal chemistry A chemistry-based discipline,
+also involving aspects of biological, medical, and pharmaceutical sciences. It is concerned with the invention,
+discovery, design, identification, and preparation of
+biologically active compounds; the study of their
+METABOLISM; the interpretation of their mode of action
+at the molecular level; and the construction of STRUCTURE-ACTIVITY RELATIONSHIPS.
+
+medulla oblongata One part of the brain stem,
+along with the midbrain, pons, and reticular formation;
+connects the brain to the spinal cord through the foramen magnum. Nerve tissue that deals with vital functions in respiration, circulation (heart rate, blood flow),
+and vasomotor; controls reflexes such as coughing,
+sneezing, swallowing, vomiting, and gagging.
+
+medusa One of two basic life cycles of Cnidaria (i.e.,
+
+mediator modulator (immune modulator; messenger)
+An object or substance by which something is mediated, such as:
+
+hydra, jellyfish, anemones, and corals), the other being
+polyps. The medusa form is a free-swimming, floating,
+umbrellalike, flat, mouth-down version. Polyps’ forms
+are sessile. Body parts on both forms are similar. Most
+medusa have separate sexes. The eggs are fertilized
+after they are shed into the water and usually grow into
+polyp form that, in a form of asexual reproduction,
+may break into multiple medusas.
+
+• A structure of the nervous system that transmits
+impulses eliciting a specific response.
+• A chemical substance (transmitter substance) that
+induces activity in an excitable tissue, such as nerve
+or muscle (e.g., hormones).
+
+megapascal (MPa) A unit of pressure. 1 MPa =
+1,000,000 Pa (pascal). 1 megapascal (MPa) = 10 bars.
+A value of 1 bar is approximately equal to one atmosphere of pressure.
+
+membrane potential
+
+meiosis The reductive division of diploid cells in
+ovaries and testes that produce gametes (sperm and
+ova). Two divisions with several stages take place that
+result in the production of four daughter cells, each of
+which contain half (haploid) of the original number of
+chromosomes.
+See also MITOSIS.
+
+215
+
+melanism A medical condition usually seen in the
+skin, characterized by abnormal deposits of melanin.
+See also INDUSTRIAL MELANISM.
+
+membrane potential The difference in electrical
+charge (voltage difference) across the cell membrane due
+
+Prophase
+Leptotene
+
+Zygotene
+
+Pachytene
+
+Chromosomes appear as
+single uncoiled threads
+
+Homologous
+chromosomes attract
+each other, coming
+together to form
+bivalents
+Metaphase I
+
+Chromosomes shorten
+by coiling and individual
+chromatids become
+distinguishable, giving
+tetrads
+Anaphase I
+
+Nuclear membrane breaks
+down, spindle forms,
+and bivalents align
+themselves along the
+spindle equator
+
+Homologous
+chromosomes continue
+to repel each other, the
+homologues of each pair
+moving to opposite ends
+of the spindle
+
+Diplotene— Diakinesis
+
+Homologous
+chromosomes repel
+each other at the
+centromeres, remaining
+attached only at
+chiasmata
+
+Metaphase II — Anaphase II
+
+The haploid number of
+chromosomes gathers at
+either end of the spindle
+
+Two spindles form at
+right angles to the first
+and chromatids separate
+
+Telophase
+
+A nuclear membrane
+forms around each
+group of daughter
+chromosomes to form
+four haploid nuclei and
+the cytoplasm divides
+forming four gametes
+
+During meiosis, two divisions with several stages take place that result in the production of four daughter cells, each of which contain
+half (haploid) of the original number of chromosomes.
+
+216
+
+memory cell
+
+to a slight excess of positive ions on one side and of
+negative ions on the other; potential inside a membrane
+minus the potential outside. A typical membrane potential is –60 mV, where the inside is negative relative to
+the surrounding fluid, and resting membrane potentials
+are typically found between –40 and –100 mV.
+
+memory cell Cells (lymphocytes) that have been
+exposed to specific antigens and remain in the body
+after an immune response to attack those same antigens
+if reexposed to them in the future. Memory cells are
+subsets of T and B cells.
+
+menstrual cycle The cyclical growth and destruction
+of the female endometrium each month; a stage of the
+female reproductive cycle. As an egg matures and is
+released monthly, hormones such as estrogen stimulate
+the thickening of the endometrium. Progesterone stops
+the growth of the endometrium and prepares the body
+for pregnancy. If it does not occur, the endometrium
+becomes a bloody discharge through the cervix into the
+vagina, thus ending the menstrual period.
+See also ESTROUS CYCLE.
+
+meristem A group of plant cells that can divide
+indefinitely and can provide new cells for the plant as
+long as it lives.
+
+Mendel, Gregor Johann Mendel (1822–84) was an
+Austrian botanist and monk who was the first to lay
+the groundwork for the foundation of the science of
+genetics, using his now famous experiments with
+breeding peas at his monastery. His groundbreaking
+research paper “Experiments in Plant Hybridization,”
+was read at a meeting on February 8, 1865. He
+concluded that genes were not blends of parental
+traits, but instead were separate physical entities
+passed individually in specific proportions from one
+generation to the next.
+
+Menkes’ disease A sex-linked inherited disorder,
+causing defective gastrointestinal absorption of copper
+and resulting in copper deficiency early in infancy.
+
+air space
+
+xylem
+
+phloem
+
+vein
+
+of cleavage where only part of the fertilized egg, the
+blastodisc, goes through division, usually leaving a
+large concentration of yolk in the egg; observed in
+avian development.
+
+mesentery
+
+A membrane fold (peritoneum) suspending, attaching, and anchoring various organs to the
+body cavity, such as the small intestine and spleen;
+provides blood, lymphatic vessels, and nerve supply to
+and from the organs. The term mesentery is used
+generically describing peritoneal extensions not only
+from the intestine but from all abdominal and pelvic
+organs.
+
+mesoderm The middle (mesos) of three germ layers
+
+cuticle
+adaxial
+epidermis
+palisade layer
+
+mesophyll
+spongy layer
+abaxial
+epidermis
+stomatal pore
+
+meroblastic cleavage (incomplete cleavage) A type
+
+cuticle
+guard cell
+
+The ground tissue of a leaf, located between the upper and lower
+epidermis, specialized for photosynthesis is called the mesophyll.
+
+(endo- and ectoderms are the other two) of the early
+embryo during gastrulation, early mammalian embryonic development, that gives rise to blood, cartilage,
+circulatory system, connective tissue, gonads, kidneys,
+and muscle. Three regions of the mesoderm are responsible for specific parts: the epimere or dorsal mesoderm
+forms somites, discrete clumps of mesoderm, which
+forms the connective tissue layer of the skin, most of
+the bony skeleton, and most of the striated musculature
+(each somite is further split into dermotome, myotome,
+and sclerotome segments); the mesomere or intermediate mesoderm, which differentiate into the kidney and
+
+metamorphosis
+urogenital structures; and the hypomere, which differentiate into limbs, peritoneum, gonads, heart, blood
+vessels, and mesenteries.
+
+217
+
+met- A qualifying prefix indicating the oxidized form
+of the parent protein, e.g., methemoglobin.
+
+metabolism The entire physical and chemical promesophyll Plant tissue that forms the inner or middle cells of the leaf and lies between the upper and
+lower epidermis. It contains two types of chlorenchyma
+cells (cells that contain chlorophyll): the long and vertically arranged palisade cells, the upper layer, which are
+on top of the round and loosely packed spongy cells in
+the lower layer, where most of the gas exchange occurs
+and where photosystem II is most active. It is in both
+the palisade and spongy cells that photosynthesis takes
+place by way of chloroplasts.
+
+cesses involved in the maintenance and reproduction of
+life in which nutrients are broken down to generate
+energy and to give simpler molecules (CATABOLISM),
+which by themselves may be used to form more complex molecules (ANABOLISM).
+In the case of heterotrophic organisms, the energy
+evolving from catabolic processes is made available for
+use by the organism.
+In medicinal chemistry, the term metabolism refers
+to the biotransformation of xenobiotics and particularly DRUGs.
+See also BIOTRANSFORMATION; XENOBIOTIC.
+
+mesotrophic lake Any lake with a moderate nutrient supply.
+
+metabolite Any intermediate or product resulting
+from METABOLISM.
+
+Mesozoic era A geological time that extends from
+the end of the Paleozoic era (230 million years ago) to
+the beginning of the Cenozoic era (about 65 million
+years ago). Subdivided into the Triassic, Jurassic, and
+Cretaceous periods, which includes the age of the
+dinosaurs.
+See also GEOLOGICAL TIME.
+
+metalloenzyme An ENZYME that, in the active state,
+contains one or more metal ions that are essential for
+its biological function.
+
+metallo-immunoassay A
+
+technique in which
+recognition is used, with attachment of a metal ion or metal complex to the antibody.
+The specific absorption or (radioactive) emission of the
+metal is then used as a probe for the location of the
+recognition sites.
+See also IMAGING; RADIONUCLIDE.
+
+ANTIGEN-ANTIBODY
+
+messenger RNA (mRNA) An RNA molecule that
+transfers the coding information for protein synthesis
+from the chromosomes to the ribosomes. Fragments of
+ribonucleic acid serve as templates for protein
+synthesis by carrying genetic information from a strand
+of DNA to ribosomes for translation into a protein.
+The information from a particular gene or group of
+genes is transferred from a strand of DNA by constructing a complementary strand of RNA through
+transcription. Transfer RNA (tRNA), composed of
+three nucleotide segments attached to specific amino
+acids, correctly match with a template strand of
+mRNA, lining up the correct order of amino acids and
+bonding them, via translation in the ribosome with
+rRNA (ribosomal RNA), to form a protein.
+See also DEOXYRIBONUCLEIC ACID; RIBONUCLEIC
+ACID.
+
+metallothionein A small, cysteine-rich protein that
+binds heavy metal ions, such as zinc, cadmium, and
+copper in the form of CLUSTERs.
+
+metamorphosis The change and reorganization of
+the tissues and body shape during the development
+of an animal from larva to adult. Metamorphosis can
+be complete or incomplete, i.e., lacking a pupal stage.
+Simple or gradual metamorphosis is an incomplete
+
+218
+
+metanephridium
+
+DNA
+Cell membrane
+
+mRNA transcription
+
+Mature mRNA
+
+Nucleus
+
+Transport to cytoplasm for
+protein synthesis (translation)
+tRNA
+
+mRNA
+
+Template for protein synthesis. Each set of three bases, called codons, specifies a certain protein in the sequence of amino acids that
+comprise the protein. The sequence of a strand of mRNA is based on the sequence of a complementary strand of DNA. (Courtesy of
+Darryl Leja, NHGRI, National Institutes of Health)
+
+metamorphosis with no pupa and with young immature forms looking similar to the adult minus wings.
+See also INCOMPLETE METAMORPHOSIS.
+
+metanephridium Excretory organ or tubule surrounded by capillaries in invertebrates (e.g., annelid
+worms) in which nephrostomes, the internal ciliated
+
+methanogens
+funnel-shaped opening, collects body fluids and
+nitrogenous compounds and discharges at the other
+end, the nephridiopore. Also reabsorbs fatty acids,
+water, and amino acids back into circulation.
+
+219
+
+metastasis The spread of cancer cells from one part
+of the body to another.
+See also CANCER.
+
+Metazoa The kingdom that includes all multicellular
+metaphase A development stage in mitosis or meiosis. Characterized by chromosomes aligning along the
+equatorial plane of the cell.
+See also MEIOSIS; MITOSIS.
+
+metapopulation Groups of local species populations
+where each group occupies separate habitat patches
+that often are connected by corridors allowing migration between them.
+
+methane mono-oxygenase A METALLOENZYME that
+converts methane and dioxygen to methanol using
+NADH as coSUBSTRATE. Two types are known, one containing a dinuclear oxo-bridged iron center; the other is
+a copper protein.
+See also NUCLEARITY.
+
+methanogens Strictly ANAEROBIC ARCHAEA that are
+able to use a variety of SUBSTRATES (e.g., dihydrogen,
+
+metastable See STABLE.
+
+Mitosis
+
+organisms. It includes vertebrates and invertebrates.
+
+2. Metaphase
+
+1.
+Prophase
+
+centromere
+
+chromosomes
+
+2.
+Metaphase
+
+3.
+Anaphase
+
+4.
+Telophase
+
+microtubules
+centrioles
+
+The phase of mitosis, or cell division, when the chromosomes align along the center of the cell. Because metaphase chromosomes are
+highly condensed, scientists use these chromosomes for gene mapping and identifying chromosomal aberrations. (Courtesy of Darryl
+Leja, NHGRI, National Institutes of Health)
+
+220
+
+me-too drug
+
+formate, methanol, methylamine, carbon monoxide, or
+acetate) as electron donors for the reduction of carbon
+dioxide to methane.
+
+yields, under initial STEADY STATE conditions, and [P] =
+0, the Michaelis-Menten equation,
+
+me-too drug A compound that is structurally very
+similar to already known DRUGs, with only minor
+pharmacological differences.
+
+where ν is the rate of conversion (Ms –1), V = k2[E] is
+the maximum rate at [S] = ∞ for a particular
+enzyme/catalyst concentration, k2 is the turnover number (s –1), and Km = (k–1 + k2)/k1 is the Michaelis constant under the conditions used. In the case of an
+impure enzyme or catalyst, [E] is given as gl –1 instead
+of M. This equation leads to a hyperbolic dependence
+of ν upon [S], which is frequently observed in practice
+even when [S] is not in great excess over [E].
+
+Meyerhof, Otto Fritz (1884–1951) German Physiologist, Chemist Otto Fritz Meyerhof was born on April
+12, 1884, in Hannover to Felix Meyerhof, a merchant,
+and Bettina May. He went to the Wilhelms Gymnasium
+(classical secondary school) in Berlin, leaving at age 14
+only to have kidney problems two years later, which
+kept him confined for a long period. He eventually studied medicine at Freiburg, Berlin, Strassburg, and Heidelberg and graduated in 1909. From 1912 he worked at
+the University of Kiel, becoming a professor in 1918.
+Meyerhof conducted experiments on the energy
+changes in cellular respiration. For his discovery of the
+fixed relationship between the consumption of oxygen
+and the metabolism of lactic acid in the muscle, he was
+awarded, together with the English physiologist A.V.
+HILL, the Nobel Prize in physiology or medicine in
+1922. In 1925 Meyerhof successfully extracted the
+enzymes that convert glycogen to lactic acid from the
+muscle. He introduced the term glycolysis to describe
+the anaerobic degradation of glycogen to lactic acid,
+and showed the cyclic nature of energy transformations
+in living cells. This metabolic pathway of glycolysis—
+conversion of glucose to lactic acid—is now known as
+the Embden-Meyerhof pathway, after Meyerhof and
+Gustav George Embden.
+During World War II, he went to the United States
+and became research professor of physiological chemistry, a position created for him by the University of
+Pennsylvania and the Rockefeller Foundation. He died
+from a heart attack on October 6, 1951.
+Michaelis-Menten kinetics The dependence of the
+initial rate of conversion of a SUBSTRATE (S) of the
+product (P) by an ENZYME or other catalyst (E).
+The simplest mechanism:
+E+S
+
+k1
+k-1
+
+ES
+
+k2
+k-2
+
+E+P
+
+V[S]
+ν = ——————
+Km + [S]
+
+microevolution The smallest scale of evolution;
+changes within a species; a change in allele or genotype
+frequencies over time.
+See also MACROEVOLUTION.
+
+microfilament (actin filament) A minute solid helical rod—about 7 nm in diameter, composed of the
+protein actin found in most eukaryotic cell cytoplasm—that makes up part of the cytoskeleton and
+often is found in association with microtubules. Plays
+a role in cell mobility, cytokinesis, and, with myosin,
+part of the contractile mechanism of skeletal muscle.
+One of three protein filaments of the cytoskeleton,
+along with microtubules and intermediate filaments.
+The cytoskeleton provides structural support for the
+cell and movement of organelles, chromosomes, as
+well as the cell itself.
+
+micronutrient A compound essential for cellular
+growth, being present in concentrations in minute
+amounts in the growth medium.
+See also TRACE ELEMENTS.
+
+microtubule A lengthy hollow cylindrical structure
+composed of the protein tubulin. One of three protein
+filaments of the cytoskeleton, along with microfilaments and intermediate filaments, it is also found in
+cilia, flagella, and centrioles. The cytoskeleton provides
+structural support for the cell and movement of
+
+mineralocorticoid 221
+organelles, chromosomes, as well as the cell itself.
+Microtubules also form the spindle fibers of mitosis.
+
+microvillus Very small hairlike or fingerlike projection from the surface of some types of epithelial cells,
+particular those in the small intestine, where they serve
+to increase surface area.
+
+middle lamella The gel-like pectin layer between
+adjacent plant cell walls that binds or cements the plant
+cells together; in woody tissues, lignin replaces pectin.
+
+a predator, resembles an unpalatable species; and MÜLis where two or more unpalatable
+species have a reduced predation rate due to their similarity, so that predators avoid them to a greater degree
+than they would individually. The viceroy butterfly,
+which mimics the monarch, is an example of Batesian
+mimicry, while the queen butterfly (Danaus gilippus),
+which is a poisonous butterfly, mimics the poisonous
+monarch and is an example of Müllerian mimicry.
+
+LERIAN MIMICRY
+
+mineral A naturally occurring homogeneous solid,
+inorganically formed, with a definite chemical composition, usually crystalline in form, and an ordered atomic
+arrangement, e.g., quartz.
+
+mimicry The ability of an individual to look or share
+similar traits of an individual of a different species to
+protect it from predation. It can be in the form of protective coloration, imitation of characteristics, or
+deception. Two forms of mimicry are common. BATESIAN MIMICRY is where the mimic, which is palatable to
+
+mineralocorticoid Any of the group of C21 (21 carbon) corticosteroids, principally aldosterone, that are
+predominantly involved in the regulation of electrolyte
+and water balance through their effect on ion transport
+
+Caterpillar of Papilio troilus from Albany pine bush. It is a mimic of South American tree snakes that migratory birds have learned to
+avoid. Illustrates Batesian mimicry and protective coloration. (Courtesy of Tim McCabe)
+
+222
+
+minimum dynamic area
+
+in epithelial cells of the renal tubules. This results in
+retention of sodium and loss of potassium. Some also
+possess varying degrees of glucocorticoid activity. Their
+secretion is regulated principally by plasma volume,
+serum potassium concentration, and angiotensin II and,
+to a lesser extent, by anterior pituitary ACTH (adrenocorticotropic hormone).
+
+minimum dynamic area The smallest area of habitat necessary to sustain a viable population.
+
+minimum viable population (MVP) The smallest
+isolated population having the best chance of surviving
+for x years, regardless of natural catastrophes or future
+demographic, environmental, and genetic variables.
+
+Miocene A geological age that extends from the end
+of the Oligocene epoch (22.5 million years ago) to the
+beginning of the Pliocene epoch (5 million years ago).
+See also GEOLOGICAL TIME.
+
+missense mutation One of four types of point mutations. A point mutation is when a triplet of three
+nucleotides (codon) has the base sequence permanently
+changed. A missense mutation is when a change in the
+base sequence converts a codon from one amino acid
+to a codon for a different amino acid. The other three
+point mutations are nonsense (codon for a specific
+amino acid is converted to a chain-terminating codon),
+silent (converts a codon for an amino acid to another
+codon that specifies the same amino acid), and
+frameshift (nucleotide is deleted or added to the coding
+portion of a gene) mutations.
+
+Minot, George Richards (1885–1950) American
+Pathologist George Richards Minot was born on
+December 2, 1885, in Boston, Massachusetts, to James
+Jackson Minot, a physician, and Elizabeth Whitney.
+He attended Harvard University and received a B.A.
+degree in 1908, an M.D. in 1912, and an honorary
+degree of Sc.D. in 1928. In 1915 he was appointed
+assistant in medicine at the Harvard Medical School
+and the Massachusetts General Hospital. From 1928
+to 1948 he was professor of medicine at Harvard and
+director of the Thorndike Memorial Laboratory,
+Boston City Hospital.
+Earlier research revealed that anemia in dogs,
+induced by excessive bleeding, is reversed by a diet of
+raw liver. In 1926 Minot and William MURPHY found
+that ingestion of a half pound of raw liver a day dramatically reversed pernicious anemia in human beings.
+He received (with George WHIPPLE and William Murphy) the Nobel Prize for physiology or medicine in
+1934 for the introduction of a raw-liver diet in the
+treatment of pernicious anemia, which up to that time
+was almost always a fatal disease. Today, 10,000 lives a
+year are saved in the United States alone because of this
+discovery.
+With chemist Edwin Cohn, they prepared liver
+extracts that, when taken orally, constituted the primary treatment for pernicious anemia until 1948, when
+vitamin B was discovered. Minot died on February 25,
+1950, in Brookline, Massachusetts.
+
+Mississippian age The first of the two geologic ages
+of the Carboniferous period, extending from about 345
+to 310 million years ago. The Pennsylvanian is the second (310 to 280 million years ago).
+See also GEOLOGICAL TIME.
+
+mites
+
+Mites and ticks belong to the order Acari and
+are the most diverse and abundant of all arachnids.
+Very small in size, usually less than a millimeter
+in length, they are ubiquitous, found in almost
+every part of the world, and account for 30,000
+species in at least 50 families. Many are parasitic and
+cause disease.
+
+mitochondria Cytoplasmic organelles of most
+eukaryotic cells, they are surrounded by a double membrane and produce ADENOSINE 5’-TRIPHOSPHATE as useful energy for the cell by oxidative PHOSPHORYLATION.
+The proteins for the ATP-generating electron transport
+of the respiration chain are located in the inner mitochondrial membrane. Mitochondria contain many
+ENZYMEs of the citric acid cycle and for fatty acid ßoxidation. They also contain DNA, which encodes
+some of their proteins, the remainder being encoded by
+nuclear DNA.
+See also CYTOPLASM; EUKARYOTES.
+
+mobbing 223
+
+mitochondrial matrix Each mitochondrion is surrounded by a double membrane. The aqueous matrix is
+bounded within the inner membrane and contains ribosomes and oxidative enzymes.
+
+mitosis The cell division process in eukaryotic cells
+that replicates chromosomes so that two daughter cells
+get equally distributed genetic material from a parent
+cell, making them identical to each other and the parent. It is a four-step process that includes prophase
+(prometaphase), metaphase, anaphase, and telophase.
+Interphase is the time in the cell cycle when DNA is
+replicated in the nucleus.
+See also MEIOSIS.
+
+mixed valency This is one of several names, such as
+“mixed oxidation state” or “nonintegral oxidation
+state,” used to describe COORDINATION compounds
+and CLUSTERs in which a metal is present in more than
+
+Prophase
+
+Metaphase
+
+Chromosomes appear
+and shorten and thicken.
+Nuclear membrane
+disintegrates and
+nucleolus disappears
+
+Individual chromosomes,
+each comprising two
+chromatids, become aligned
+along the equator of the
+nuclear spindle
+
+Anaphase
+
+Telophase
+
+Chromosomes split at
+the centromere and the
+daughter chromatids
+move to opposite poles
+of the spindle
+
+A nuclear membrane
+forms around each
+group of daughter
+chromatids, or new
+chromosomes
+
+Transmission electron micrograph of cytokinesis (division of a
+cell’s cytoplasm) after mitosis of a human embryonic kidney cell.
+This is a tissue culture cell. In this late phase of cell division
+(telophase) the nucleus has divided into two (dark areas). Each
+daughter nucleus contains genetic material identical to that of
+the mother cell. Spindle microtubules can be seen in the cytoplasmic bridge between the two cells. The spindle is involved in
+separating chromosomes during division of the nucleus. At
+telophase, the cell membrane is drawn in to form a cleavage furrow, which will break to leave two daughter cells. Magnification:
+×8500 at 8 × 10-inch size. (Courtesy © Dr. Gopal Murti/Photo
+Researchers, Inc.)
+
+one level of oxidation. The importance in biology is
+due to the often-complete delocalization of the valence
+electrons over the cluster, allowing efficient electrontransfer processes.
+See also OXIDATION NUMBER.
+
+mobbing The display of a flock of small birds
+Mitosis is a four-step process that includes prophase
+(prometaphase), metaphase, anaphase, and telophase.
+
+attacking a larger predatory bird to keep it away from
+nests, a defensive posturing.
+
+224
+
+model
+
+model A synthetic COORDINATION entity that closely
+
+molecular modeling A technique for the investiga-
+
+approaches the properties of a metal ion in a protein
+and yields useful information concerning biological
+structure and function. Given the fact that the term is
+also loosely used to describe various types of molecular
+structures, constructed, for example, in the computer,
+the term BIOMIMETIC is more appropriate.
+
+tion of molecular structures and properties using computational chemistry and graphical visualization techniques in order to provide a plausible three-dimensional
+representation under a given set of circumstances.
+
+modern synthesis The neo-Darwinism theory of evolution. A modern theory about how evolution works at
+the level of genes, phenotypes, and populations.
+molarity The number of moles of solute dissolved in
+1 liter of solution.
+
+molecule The smallest unit in a chemical element or
+compound that contains the chemical properties of the
+element or compound. They are made of atoms held
+together by chemical bonds that form when they share
+or exchange electrons. They can vary in complexity
+from a simple sharing of two atoms, such as oxygen,
+O2, to a more complex substance such as nitroglycerin,
+C3H5(NO3)3.
+molt The process of periodically losing old skin or
+
+mold Molds are naturally occurring clusters of
+
+exoskeleton and replacing it with a new one. Reptiles
+shed their skin, birds shed feathers, and butterflies molt
+several times during their development.
+
+microscopic fungi that reproduce by releasing airborne
+spores. Certain individuals with a mold allergy will
+develop asthma and nasal symptoms if they breathe in
+these spores. Many people are allergic to mold. Mold
+spores are carried in the air and can be present all year
+long. Mold is most prevalent indoors, in damp locations and in bathrooms, washrooms, fabrics, rugs,
+stuffed animals, books, wallpaper, and other “organic”
+materials. Outdoors, mold lives in the soil, on compost,
+and on damp vegetation.
+See also FUNGI.
+
+complex of the MOLYBDOPTERIN PROSTHETIC GROUP
+(LIGAND). In the molybdenum COFACTOR, the minimal
+COORDINATION of the Mo atom is thought to be provided by the chelating dithiolenato group of the molybdopterin and either two oxo or one oxo and one sulfide
+ligands.
+
+mole (mol) An amount of substance that contains as
+
+molybdopterin The PROSTHETIC GROUP associated
+
+many items (such as ions, molecules, etc.) as the number of atoms in exactly 12 grams of carbon (C). The
+number of molecules contained is equal to 6.022 × 1023
+(602,200,000,000,000,000,000,000), known as Avogadro’s number. Thus a mole is anything that has Avogadro’s number of items in it.
+
+with the Mo atom of the MOLYBDENUM COFACTOR
+found in all molybdenum-containing ENZYMEs except
+NITROGENASE. Many of the enzymes catalyze twoelectron redox reactions that involve the net exchange
+of an oxygen atom between a SUBSTRATE and water.
+The molybdopterin prosthetic group contains a pterin
+ring bound to a dithiolene functional group on the
+6-alkyl side chain. In bacterial enzymes a NUCLEOTIDE
+is attached to the phosphate group.
+
+molecular formula The formula of a compound in
+which the subscripts give the actual number of each element in the formula.
+
+molybdenum cofactor (Moco) The molybdenum
+
+Monera The large prokaryotic kingdom that includes
+molecular graphics The visualization and manipulation of three-dimensional representations of molecules
+on a graphical display device.
+
+archaebacteria, eubacteria, and cyanobacteria, members
+of which were the first forms of life over 3.5 billion
+years ago. All bacteria belong to the kingdom Monera.
+See also BACTERIA.
+
+monoecious
+
+Moniz, António Caetano de Abreu Freire Egas
+(1874–1955) Portuguese Neuroscientist António
+Caetano de Abreu Freire Egas Moniz was born in
+Avanca, Portugal, on November 29, 1874, to Fernando
+de Pina Rezende Abreu and Maria do Rosario de
+Almeida e Sousa. He received his early education
+from his uncle before joining the Faculty of Medicine
+at Coimbra University. He continued his education
+in Bordeaux and Paris, received his doctor’s degree in
+medicine in 1899, and became professor at Coimbra in
+1902. In 1911 he became the new chair in neurology at
+Lisbon and stayed there until his death.
+Moniz also participated in politics in 1903, serving
+as a deputy in the Portuguese parliament until 1917,
+when he became Portuguese ambassador to Spain. In
+1917 he was appointed minister for foreign affairs and
+was president of the Portuguese delegation at the Paris
+Peace Conference in 1918.
+Aside from politics, Moniz discovered cerebral
+angiography and prefrontal leucotomy (lobotomy). He
+was awarded a Nobel Prize in medicine in 1949 for
+developing the first psychosurgery procedure, frontal leucotomy, and a surgical interruption of nerve fibers that
+connect the frontal or prefrontal areas of the cerebral
+cortex of the brain. He published a number of books,
+including Physiological and Pathological Aspects of Sex
+Life, 1901; Neurology in War, 1917; A Year of Politics,
+1920; Diagnostics of Cerebral Tumours and Application
+of Arterial Encephalography, 1931; Tentative Methods in
+the Treatment of Certain Psychoses, 1936; Prefrontal
+Leucotomy: Surgical Treatment of Certain Psychoses,
+1937; Clinical Cerebral Angiography, 1938; Cerebral
+Arteriography and Phlebography, 1940; On the Side of
+Medicine, 1940; How I Came to Perform Leucotomy,
+1948; and even History of Playing-Cards, 1942.
+Moniz received numerous honors during his career
+and is considered the father of modern psychosurgery.
+He died on December 13, 1955, in Lisbon.
+
+monoamine Small organic molecule containing both
+a carboxyl group and an amino group bonded to the
+same carbon atom, e.g., histamine, serotonine,
+epinephrine, and norepinephrine.
+
+logy, monoclonal generally describes a preparation
+of antibody that is monogenous, or cells of a single
+specificity.
+
+monoclonal antibodies Laboratory-produced antibodies, which can be programmed to react against a
+specific antigen in order to suppress the immune
+response.
+
+monocot
+
+Monocotyledonae, a subclass of the
+angiosperms, that has as characteristics an embryo
+containing one cotyledon, parallel leaf veins, pollen
+with single furrow or pore, stem vascular bundles scattered, secondary growth absent, adventitious roots,
+and flower parts in multiples of three. Monocots comprise some one-quarter of all flowering plants in the
+world, about 65,000 species divided among 9 families:
+Gramineae, Liliaceae, Iridaceae, Orchidaceae, Palmae,
+Pandanaceae, Agavaceae, Bromeliaceae, Musaceae.
+Includes lilies, orchids, palms, and grasses. Economically important monocots such as corn, rice, wheat,
+barley, sugar cane, pineapples, dates, and bananas
+make up much of the food supply.
+Monocots reproduce sexually. The flowering plants
+contain female carpels and male stamens. Monocots
+are primarily tropical, with the exception of the lilies,
+asparagus, and gumflower.
+See also ANGIOSPERM.
+
+monoculture The practice of raising only one species
+on a large land area. Makes planting and harvesting
+easier with a large machine like a combine.
+
+monocyte A white blood cell that can ingest dead or
+damaged cells (through phagocytosis) and provide
+immunological defenses against many infectious organisms. Monocytes migrate into tissues and develop into
+macrophages.
+
+monoecious
+monoclonal Literally, coming from a single clone.
+A clone is the progeny of a single cell. In immuno-
+
+225
+
+Plants having separate male and
+female flowers on the same plant, e.g., cucumbers,
+American beech, black walnut, and corn. Opposite of
+DIOECIOUS.
+
+226
+
+monogamy
+
+monogamy The practice of having one mate at a
+time, lifelong pair bonding.
+
+short-beaked echidna (the spiny anteater) and the
+duck-billed platypus.
+
+monogyny In social insects, having one queen per
+
+montane A biological zone of altitude found in
+mountains, above the tree line, and usually based on at
+least 500 m (1,600 ft.) elevation.
+
+nest, as with ants.
+
+monohybrid cross A cross that involves two parents
+that differ in only one trait.
+
+monomer A basic building block or small organic
+molecule that makes up a polymer when combined
+with identical or similar monomers through polymerization. Polymers are important substances in organisms, e.g., proteins are polymers.
+
+mono-oxygenase An
+
+that catalyzes the
+INSERTION of one atom of oxygen, derived from O2,
+into an aromatic or aliphatic compound. The reaction
+is coupled to the oxidation of a coSUBSTRATE such as
+NAD(P)H or 2-oxoglutarate.
+ENZYME
+
+monophyletic Refers to a group of organisms that
+includes the common ancestor and all descendants of
+this common ancestor. The group of organisms is also
+called a clade.
+
+monosaccharide A simple sugar such as fructose or
+glucose that cannot be decomposed by hydrolysis; colorless crystalline substances with a sweet taste that
+have the same general formula, CnH2nOn. They are
+classified by size according to the number of carbon
+atoms in the chain, such as dioses, two carbon-ring
+backbone; trioses, three carbon-ring backbone; heptose
+with seven carbon-ring backbone, etc. Further classified as aldoses (when carbonyl group is an aldehyde) or
+ketoses (contains a carbonyl [keto] group in its
+straight-chain form).
+
+monotreme
+
+An egg-laying mammal that feeds its
+young with milk once hatched. Only two forms
+exist in the world, and both live in Australia: the
+
+Morgan,
+
+Thomas Hunt (1866–1945) American
+Zoologist Thomas Hunt Morgan was born on September 25, 1866, in Lexington, Kentucky, to Charlton Hunt
+Morgan. He received a B.S. at the University of Kentucky
+in 1886 and completed postgraduate work at Johns Hopkins University, where he studied morphology with W. K.
+Brooks and physiology with H. Newell Martin.
+In 1890 he obtained a Ph.D. degree at Johns Hopkins University for his work on the evolutionary relationships of pycnogonids (sea spiders).
+In 1891 he became associate professor of biology
+at Bryn Mawr College for women, Pennsylvania, where
+he stayed until 1904, then becoming professor of
+experimental zoology at Columbia University, New
+York. He remained there until 1928, when he was
+appointed professor of biology and director of the G.
+Kerckhoff Laboratories at the California Institute of
+Technology, at Pasadena. Here he remained until 1945.
+During his later years he had his private laboratory at
+Corona del Mar, California.
+Morgan’s early work on genetic linkage with
+Drosophila melanogaster (the fruit fly) was put forward
+as a theory of the linear arrangement of the genes in the
+chromosomes. He described the phenomena of linkage
+and crossing over, which he explained in Mechanism of
+Mendelian Heredity (1915). He was the first to show
+that variation derives from numerous small mutations.
+His work also established the use of drosophila as a
+model for genetic research gene-mapping efforts. For his
+discoveries concerning the role played by the chromosome in heredity, he was awarded the Nobel Prize in
+1933. Morgan is considered a cofounder, along with
+William Bateson, of modern genetics.
+He also wrote several important genetics books:
+Heredity and Sex (1913), The Physical Basis of Heredity
+(1919), Embryology and Genetics (1924), Evolution and
+Genetics (1925), The Theory of the Gene (1926), Experimental Embryology (1927), and The Scientific Basis of
+Evolution (1935). He died on December 4, 1945.
+
+motor neuron
+The Morgan is now the unit of measurement of
+distances along all chromosomes in flies, mice, and
+humans. The University of Kentucky honored Morgan
+by naming its school of biological science after him.
+
+morphogen A diffusible protein molecule present in
+embryonic tissues that, through a concentration gradient,
+can influence the development process of a cell; different
+morphogen concentrations specify different cell fates.
+
+227
+
+mosquitoes An organism belonging to the dipteran
+suborder, Nematocera, the more primitive group of
+flies that also includes groups such as crane flies,
+midges, gnats, and black flies. This is a large, abundant, and well-known family (Culicidae) whose members are pests to humans and who, with their long
+proboscises for feeding on the blood of mammals, are
+vectors for disease. Aedes aegypti (L.) is a vector for
+yellow fever and dengue fever, Anopheles punctipennis
+(Say) is the vector for malaria, and Culex pipiens (L.) is
+the vector for filariasis and encephalitis.
+
+morphogenesis The development of body shape and
+organization of an embryo from fertilized egg to adult.
+
+morphological species concept A way to classify
+organisms in the same species if they appear identical
+by anatomical criteria. Recognizing a species based initially on appearance; the individuals of one species
+look different from the individuals of another.
+
+morphometrics A branch of mathematics that
+focuses on the study of the metrical and statistical
+properties of shapes and the changes of geometric
+objects both organic or inorganic. Biologically relevant
+when dealing with species that have morphs that
+appear radically different.
+
+Mössbauer effect Resonance absorption of gamma
+radiation by specific nuclei arranged in a crystal
+lattice in such a way that the recoil momentum is
+shared by many atoms. It is the basis of a form of
+spectroscopy used for studying COORDINATED metal
+ions. The principal application in bioinorganic chemistry is 57Fe. The parameters derived from the
+Mössbauer spectrum (isomer shift, quadrupole splitting, and the HYPERFINE coupling) provide information about the oxidation, spin, and COORDINATION
+state of the iron.
+
+moth Any of numerous insects of the order Lepidoptera. The nocturnal counterpart to the butterfly.
+Whereas moths rest with wings in various positions,
+butterflies rest with the wings folded over the back.
+
+morphotype Reference to a particular morphological appearance of an organism or group.
+
+motif A pattern of amino acids in a protein SEQUENCE
+that has a specific function, e.g., metal binding.
+See also CONSENSUS SEQUENCE.
+
+mosaic development A pattern of development in
+which body parts are determined from an early stage of
+cell division; the blastomere fate is established at a very
+early stage in development. Cells develop more or less
+independently and are largely unaffected by each other
+or the environment. When and what the cell becomes is
+under tight genetic control.
+
+mosaic evolution When different anatomical, physiological, and behavioral features evolve at different
+rates and at different times. Human evolution and language are examples.
+
+motor neuron A neuron that sends messages from
+the central nervous system (brain or spinal cord) to
+smooth muscles, cardiac muscle, or skeletal muscles.
+There are upper-motor neurons that lie entirely within
+the central nervous system and cause movement
+because they terminate on a lower motor neuron; the
+lower motor neurons cell body lies in the central nervous system, and their axons leave the central nervous
+system through a foramen (hole in a bone for nerves
+and blood vessels) and terminate on an effector (e.g.,
+muscle).
+
+228
+
+motor neuron
+
+Silk Degrees: A Tale of Moths and People,
+Part Two
+By James G. (Spider) Barbour
+Recreational domestication of our native moths dates back
+to horses and buggies. Several devoted American and
+British silk-moth breeders have committed their knowledge
+and experience to print. The first popular book devoted to
+rearing moths, Caterpillars and Their Moths, was published
+in 1902. The authors, two New Englanders named Ida Eliot
+and Caroline Soule, gave detailed accounts of raising 43
+species of moths, most of them native to the eastern United
+States. Among their successes was a cross-pairing with
+viable but infertile hybrid offspring between species of two
+different genera, the spicebush silk moth (Callosamia
+promethea) and the ailanthus silk moth (Samia cynthia).
+Intergeneric hybrids are very rare. Even more remarkable,
+as mentioned in part one (page 200) in connection with the
+French silk promoter Léopold Trouvelot, the ailanthus silk
+moth is a native of China. Though others have tried, to this
+day this particular feat of old-style genetic engineering has
+never been repeated.
+A similar book appeared 10 years later by the popular
+Indiana novelist Gene Stratton Porter. Moths of the Limberlost was a nonfiction companion to her best-known work of
+fiction, A Girl of the Limberlost. Illustrated with the author’s
+hand-tinted color photographs, this inspired moth tome
+launched many a young reader into the throes of moth cultivation, so that by the 1940s, standard techniques of silkmoth culture had been developed and disseminated.
+The Amateur Entomologists’ Society, a British organization, published a compendium of moth-breeding methods
+in its sixth volume in 1942, edited by Beowulf Cooper. The
+material in this issue of the AES journal was revised and
+expanded by W. J. B. Crotch and published as Volume 12, A
+Silk Moth Rearer’s Handbook, in 1956.
+The first American authors to present these techniques, along with species accounts, were Michael Collins
+and Robert Weast in Wild Silk Moths of the United States in
+1961. Paul Villiard, a New York moth breeder, published
+Moths and How to Rear Them in 1969. Therein he lamented
+the policy of the U.S. Department of Agriculture to restrict
+importation of nonnative moths, and gave fascinating
+accounts of his successes and failures with exotic species.
+(By mail from less restricted European breeders, he managed to import living material of many Asian, African, and
+tropical American moths.) Attempting to rear the fabulous
+Madagascar moon moth (Argema mittrei) from a dozen
+eggs he obtained from a British breeder, Villiard offered the
+caterpillars every plant he could find. Almost all were
+
+rejected, and the caterpillars died, except for two that
+thrived on poison ivy.
+In 1996 Cornell University Press published the definitive book (to date) on our native Saturniidae. Authored by
+Paul Tuskes, James Tuttle, and Michael Collins, The Wild
+Silk Moths of North America presents everything you never
+imagined there was to know about these spectacular
+insects, including rearing tips, collecting techniques, ecological data, host plants, range maps, emergence times in
+different parts of a species’s geographic range, and much
+more.
+As odd an obsession as it may seem to some, there are
+a number of perfectly understandable reasons for breeding
+moths. Those assembling collections of pinned insects can
+obtain perfect, unblemished specimens freshly hatched
+from the cocoon. Researchers can perform a variety of controlled experiments by raising large numbers of caterpillars,
+for example, comparing growth rates on different caterpillar
+host plants, testing the effects of artificial photoperiods on
+caterpillar growth and the length of time spent in the pupal
+stage, or recording levels of predation on caterpillars
+placed in the open on different plants or in different environmental settings.
+There is even some profit in rearing large numbers of
+caterpillars—selling the cocoons to collectors or the pupae
+to research labs for a variety of projects. A recent example
+is the splicing of a gene from cecropia onto the genome of a
+potato to impart resistance to fungus. Mostly, though, silk
+moths are simply fascinating animals in their life habits,
+their amazing transformations, their large size, and their
+otherworldly beauty.
+Raising moths is not an entirely easy business,
+though. Obtaining fertile eggs is simple enough, once one
+has collected a few cocoons. Chances are, in a batch of
+six or more cocoons, at least one will produce a female.
+Fresh males and females may mate overnight in an amply
+sized screen cage. Lacking males, a female may be tethered on a string tied around the thorax between the
+wings, tied in an open-ended screen cylinder for protection from predators, and left in a tree or shrub overnight.
+Very likely in the morning there will be a male mating with
+her, the female having emitted her seductive perfume (a
+chemical attractant called a pheromone) during the night.
+Unlike butterflies, most of which cannot be induced to lay
+eggs on anything but fresh leaves of a specific plant
+species, silk moths will lay eggs on anything. Most breeders place a fertilized female in a paper shopping bag
+(plastic will not do), and the moth will lay eggs on the
+sides of the bag. The bag can be cut into pieces with
+eggs firmly attached, and placed on appropriate host
+
+motor neuron

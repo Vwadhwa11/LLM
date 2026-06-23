@@ -1,0 +1,1369 @@
+Encyclopedia of Biology (Don Rittner & Timothy L. McCabe) — Part 7 of 21
+Subject: Biology | Reference encyclopedia entries A–Z
+
+endothermic The state of being warm-blooded or
+producing heat internally. In chemistry, it is a reaction
+where heat enters into a system, with the energy
+absorbed by a reactant.
+
+endotoxin A large toxic molecule consisting of
+polysaccharide, lipid A, and other components found
+in the outer cell wall of specific gram-negative bacteria.
+Also called pyrogen or lipopolysaccharide.
+
+energy Classically defined as the capacity for doing
+work, energy can occur in many forms such as heat
+(thermal), light, movement (mechanical), electrical,
+chemical, sound, or radiation. The first law of thermodynamics is often called the Law of Conservation of
+Energy and states that energy cannot be created or
+destroyed but only transformed from one form into
+another.
+
+enhancer A regulatory element of a gene. A site on
+DNA that increases transcription of a region even if it
+is distant from the transcribed region. One gene can
+have many enhancers.
+
+entatic state A state of an atom or group that, due
+to its binding in a protein, has its geometric or electronic condition adapted for function. Derived from
+the Greek entasis, meaning tension.
+
+entomophilous Refers to a flower pollinated by
+
+entropy The amount of energy in a closed system
+that is not available for doing work; disorder and randomness in a system. The higher the entropy, the less
+energy available for work. The Second Law of Thermodynamics states that the entropy of the universe will
+always increase.
+
+environment The total living and nonliving conditions of an organism’s internal and external surroundings that affect an organism’s complete life span.
+
+environmental grain Describes an organism’s own
+perception of its environment and how it will react to
+it; a scale based on the use of space in relation to the
+size of an organism. Grains can be coarse (large patches) or fine (small patches).
+
+enzootic Affecting animals living in a specific area or
+limited region. Slime-blotch disease caused by Brooklynella hostilis and its associates caused a Caribbeanwide mass fish mortality in 1980 and similar ones in
+south Florida and Bermuda. In 1990, enzootic pneumonia, caused by Mycoplasma hyopneumoniae was
+evident in 80 percent of Iowa farms, and on these
+farms, 32 percent of the pigs were actively infected.
+
+enzyme A macromolecule that functions as a BIOCATALYST
+
+by increasing the reaction rate, frequently
+
+116
+
+enzyme induction
+
+containing or requiring one or more metal ions. In general, an enzyme catalyzes only one reaction type (reaction specificity) and operates on only a narrow range of
+SUBSTRATES (substrate specificity). Substrate molecules
+are attacked at the same site (regiospecificity), and only
+one, or preferentially one of the ENANTIOMERs of chiral
+substrate or of RACEMIC mixtures, is attacked (enantiospecificity).
+See also CHIRALITY; COENZYME.
+
+enzyme induction The process whereby an (inducible)
+ENZYME is synthesized in response to a specific inducer
+molecule. The inducer molecule (often a substrate that
+needs the catalytic activity of the inducible enzyme for
+its METABOLISM) combines with a repressor and thereby
+prevents the blocking of an operator by the repressor
+leading to the translation of the gene for the enzyme. An
+inducible enzyme is one whose synthesis does not occur
+unless a specific chemical (inducer) is present, which is
+often the substrate of that enzyme.
+
+enzyme repression The mode by which the synthesis of an ENZYME is prevented by repressor molecules.
+In many cases, the end product of a synthesis chain
+(e.g., an amino acid) acts as a feedback corepressor by
+combining with an intracellular aporepressor protein,
+so that this complex is able to block the function of an
+operator. As a result, the whole operation is prevented
+from being transcribed into mRNA, and the expression
+of all enzymes necessary for the synthesis of the endproduct enzyme is abolished.
+
+Eocene Part of the Tertiary period during the Cenozoic era, lasting from about 54.8 to 33.7 million years
+ago. Most of the orders of truly warm-blooded mammals were present by the early Eocene.
+See also GEOLOGICAL TIME.
+
+eosinophil One of the five different types of white
+blood cell (WBC) belonging to the subgroup of WBCs
+called polymorphonuclear leukocytes. Characterized by
+large red (i.e., eosinophilic) cytoplasmic granules.
+Eosinophil function is incompletely understood.
+They are prominent at sites of allergic reactions and
+
+with parasitic larvae infections (helminths). Eosinophil
+secretory products inactivate many of the chemical
+mediators of inflammation and destroy cancer cells.
+This phenomenon is most obvious with mast-cellderived mediators. Mast cells produce a chemotactic
+factor for eosinophils.
+Eosinophils are produced in the bone marrow, then
+migrate to tissues throughout the body. When a foreign
+substance enters the body, lymphocytes and neutrophils
+release certain substances to attract eosinophils, which
+release toxic substances to kill the invader.
+See also EOSINOPHILIA.
+
+eosinophil chemotactic factor of anaphylaxis
+(ECF-A) A substrate released from mast cells and
+basophils during anaphylaxis, which attracts eosinophils.
+A tetrapeptide mediator of immediate hypersensitivity.
+
+eosinophilia (blood eosinophilia) An abnormally
+high number of eosinophils in the blood. Not a disease
+in itself but usually a response to a disease. An elevated
+number of eosinophils usually indicates a response to
+abnormal cells, parasites, or allergens.
+See also EOSINOPHIL.
+
+ephemeral Transitory, lasting for a brief time.
+
+epidermis Both plants and animals have epidermis,
+the “skin.” Epidermis serves as a protective layer
+against invasion of foreign substances both chemical
+and animal (parasites).
+In plants, it protects against desiccation; participates in gas exchange and secretion of metabolic compounds; absorbs water; and is the site of receptors for
+light and mechanical stimuli.
+In mammals, the epidermis is a superficial layer of
+the skin and is subdivided into five layers or strata—
+the stratum corneum, the stratum basale, the stratum
+spinosum, the stratum granulosum, and the stratum
+lucidum—each with their own functions.
+
+epigenesis The complete and progressive development and differentiation that starts from the beginning
+
+epithelial tissues
+of a fertilized egg or spore through each stage of
+change, guided by genetics and environment until the
+final adult stage is completed. A process where a genotype becomes expressed and transformed into a final
+phenotype.
+
+epiglottis A leaflike cartilaginous flap that closes and
+covers the glottis (middle part of the larynx) to prevent
+food and other objects from entering the trachea and
+lungs while ingesting.
+
+epilepsy A neurological or brain condition in
+which a person has a tendency to have repeated
+seizures. Clusters of nerve cells, or neurons, in the
+brain sometimes signal abnormally. It affects more
+than 2 million Americans, with over 180,000 new
+cases each year.
+
+117
+
+epinephrine Another name for adrenaline. A hormone and neurotransmitter secreted by the adrenal
+gland (adrenal medulla) to react to stress, exercise, low
+blood glucose. It is also a major component of the
+fight-or-flight reaction, the reaction that happens in the
+body when, faced with a sudden unexpected threat or
+stress situation, both epinephrine and norepinephrine
+are released.
+The drug of choice for the treatment of anaphylaxis. Individuals who are allergic to insect stings and certain foods should always carry a self-injecting syringe
+of epinephrine.
+Epinephrine increases the speed and force of heartbeats and, therefore, the work that can be done by the
+heart. It dilates the airways to improve breathing and
+narrows blood vessels in the skin and intestine so that
+an increased flow of blood reaches the muscles and
+allows them to cope with the demands of exercise. Usually treatment with this hormone stops an anaphylactic
+reaction. Epinephrine has been produced synthetically
+as a drug since 1900.
+
+epiparasite Any organism that extracts nutrients
+from its host plant by means of intermediates.
+
+epiphyte Any nonparasitic plant, fungus, or microorganism that grows on the surface of another plant for
+support but provides its own nourishment. Epiphytes
+can form “mats” that contain a surface of canopy
+plants with suspended soil and other material. A facultative epiphyte is one that commonly grows epiphytically and terrestrially, but will usually exhibit a preference
+for one or the other habit in a particular habitat.
+
+episome A plasmid (circular piece of DNA ) that can
+attach to and integrate its DNA in a cell and at other
+times exist freely and still replicate itself alone, e.g., certain bacterial viruses.
+Endoscope view of a healthy larynx (voice box) showing resting
+vocal cords (v-shaped, center left and right). The vocal cords are
+responsible for the production of sound. Normally the epiglottis, a
+leaflike cartilaginous flap, closes and covers the glottis (middle
+part of the larynx) to prevent food and other objects from entering
+the trachea and lungs while ingesting. (Courtesy © CNRI/Photo
+Researchers, Inc.)
+
+epitasis Interaction between nonallelic genes, with
+one gene altering the expression of the other gene.
+epithelial tissues Closely packed layers of epithelial
+cells, a membranelike tissue that covers the body and
+
+118
+
+epitope
+
+lines body cavities, such as the gastrointestinal tract
+and the lining of the lung. Epidermal growth factor
+(EGF) is a hormone that causes epithelial tissues, such
+as skin and the cells lining the gastrointestinal tract and
+lungs, to grow and heal.
+
+epitope (antigenic determinant) These are particular
+chemical groups on a molecule that are antigenic, i.e.,
+that elicit a specific immune response.
+
+epizootic A rapid spread of a disease throughout an
+area affecting an animal group, e.g., rabies (disease
+affecting raccoons, fox) or epizootic catarrhal enteritis
+(disease affecting mink). When it occurs in humans, it
+is called an epidemic.
+
+epoch A period or date of time, shorter than and
+part of an era, that is used in geological time tables to
+locate historical events. Usually refers to an event
+(mountain building, appearance of a species, etc.). Also
+called a series.
+See also ERA; GEOLOGICAL TIME.
+
+EPR See
+
+ELECTRON
+
+PARAMAGNETIC
+
+RESONANCE
+
+SPECTROSCOPY.
+
+equator The area around the earth with a latitude of
+
+in San Francisco, California, to Herman and Sarah
+Erlanger. He received a B.S. in chemistry at the University of California and later attended Johns Hopkins
+University to study medicine, receiving an M.D.
+degree in 1899. He was appointed assistant in the
+department of physiology at the medical school, after
+spending a year of hospital training at Johns Hopkins
+Hospital, until 1906, moving up successively as
+instructor, associate, and associate professor. He was
+then appointed the first professor of physiology in the
+newly established Medical School of the University of
+Wisconsin. In 1910 he was appointed professor of
+physiology in the reorganized Medical School of the
+Washington University, St. Louis, retiring in 1946 as
+chairman of the school.
+In 1922, in collaboration with his student Herbert
+Gasser, Erlanger adapted the cathode-ray oscillograph
+for the study of nerve-action potentials. They amplified the electrical responses of single nerve fibers and
+analyzed them by the use of the oscilloscope. The
+characteristic wave pattern of an impulse generated in
+a stimulated nerve fiber could be observed on the
+screen and the components of the nerve’s response
+studied.
+Erlanger and Gasser were given the Nobel Prize in
+medicine or physiology in 1944 for this work. Erlanger
+later worked on the metabolism of dogs with shortened
+intestines, on traumatic shock, and on the mechanism
+of the production of sound in arteries.
+With Gasser he wrote Electrical Signs of Nervous
+Activity (1937). He died on December 5, 1965, in St.
+Louis.
+
+0° that divides the Northern and Southern Hemispheres. It lies equidistant from the poles.
+
+erythrocyte A concave red blood cell that functions
+equilibrium constant See ACIDITY CONSTANT; STABILITY CONSTANT.
+
+era A period or date of time used in geological time
+tables to locate historical events. Usually refers to longer
+periods of time and marks a new or distinctive period.
+See also EPOCH; GEOLOGICAL TIME.
+
+Erlanger, Joseph (1874–1965) American Neuroscientist
+
+Joseph Erlanger was born on January 5, 1874,
+
+totally within the cardiovascular system. It does not
+have a nucleus or cytoplasmic organelles and produces
+little enzyme activity. It contains the red pigment
+hemoglobin, an oxygen-binding protein, and the cell
+functions as an efficient vessel for the exchange of respiratory gas. Originates from bone marrow in adult
+humans.
+See also BLOOD.
+
+Escherichia coli A gram-negative, rodlike bacterium
+that forms acid and gas in the presence of carbohydrates and is commonly found in human intestines and
+
+eumetazoa
+in many other animals. It can be pathogenic and is
+implicated in a number of food-borne illnesses, with an
+estimated 10,000 to 20,000 cases of infection occurring
+in the United States each year. There are hundreds of
+strains of this one species.
+
+119
+
+estrous cycle (heat cycle) The period from one ovulation to the next in female mammals; a period of sexual
+receptiveness preceding ovulation; in humans it occurs
+every 21 to 23 days. It is characterized by rising and
+falling levels of estrogens and progesterone in the
+bloodstream.
+
+ESE See ELECTRON SPIN-ECHO SPECTROSCOPY.
+estrus The “heat” cycle in reproduction, the time
+when the female is sexually receptive.
+
+ESEEM (Electron spin-echo envelope modulation)
+See ELECTRON SPIN-ECHO SPECTROSCOPY.
+
+esophagus The muscular tube of the digestive tract
+between the throat (pharynx) and stomach.
+
+ESR (electron spin resonance) See ELECTRON PARAMAGNETIC RESONANCE SPECTROSCOPY.
+
+essential amino acids Amino acids that cannot be
+synthesized in the human body and must be provided
+from another source (food). These amino acids are histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, and valine.
+See also AMINO ACID.
+
+estivation (aestivation) A state of stagnation or dormancy with slow metabolism (no eating, moving, or
+growing) during periods of hot temperature and little
+water supply; a physiological condition for survival.
+
+estrogens Primary female sex hormones. Estrogens
+cause growth and development of female sex organs
+and support the maintenance of sexual characteristics,
+including growth of underarm and pubic hair and
+shaping of body contours and skeleton; increase secretions from the cervix and growth of the endometrium
+(inner lining) of the uterus; and reduce concentrations
+of bad cholesterol (LDL cholesterol) while increasing
+good cholesterol (HDL). Estrogen is produced in the
+ovary by the developing follicle and by the corpus
+luteum.
+See also HORMONE.
+
+ethology The study of natural animal behavior.
+ethylene (C2H4) A reactive chemical made from natural gas or crude-oil components (occurs naturally in
+both petroleum and natural gas) that acts as a plant
+hormone, the only gaseous hormone. It is used for
+accelerating fruit ripening (bananas); maturing citrus
+fruit color; increasing the growth rate of seedlings, vegetables, and fruit trees; leaf abscission; and aging.
+
+etiology (aetiology) The scientific study or theory of
+the causes of a certain disease.
+
+euchromatin Within a nucleus of eukaryotes there
+are two types of a mixture of nucleic acid and protein
+called chromatin that make up a chromosome: euchromatin and heterochromatin. During interphase, the
+genetically active euchromatin is uncoiled and is available for transcription, while heterochromatin is denser
+and usually not transcribed.
+
+eudismic ratio The POTENCY of the EUTOMER relative to that of the DISTOMER.
+
+eukaryotes Organisms whose cells have their GENETIC material packed in a membrane-surrounded, struc-
+
+turally discrete nucleus and who have well-developed
+cell organelles.
+
+eumetazoa
+
+A subkingdom of the animalia kingdom that includes all animals with the exception of
+
+120
+
+Eurasia
+
+sponges; animals with cells that form tissues and
+organs, a mouth, and digestive tract. Two branches
+exist, the radiata and the bilateria. The radiata have
+radial symmetry, i.e., all longitudinal planes are equal
+around a central body axis, while the bilateria
+are animals that have bilateral symmetry, i.e., they
+have a definite front and rear, and left and right body
+surfaces.
+
+rooted plants, and contain limited oxygen in the bottom layer of water.
+See also MESOTROPHIC LAKE; OLIGOTROPHIC LAKE.
+
+evaporative cooling Temperature reduction when
+water absorbs latent heat from the surrounding air as it
+evaporates. Similarly, “cooling” of the skin from the
+evaporation of sweat is evaporative cooling and is a
+process for the body to lose excess heat.
+
+Eurasia Europe plus Asia considered as one continent. Used in political, economic, and geographical
+terms.
+
+evolution The long process of change that occurs in
+
+eusocial A social system of insects, belonging to the
+
+populations of organisms. It began with the first life
+forms on Earth and created the diversity of life forms
+that exist today and that will exist in the future.
+
+order Isoptera (termites) and the order Hymenoptera
+(ants, bees, and wasps), in which the individuals cooperate in caring for the young after one female produces
+offspring. There is a reproductive division of labor, and
+previous generations aid in rearing. This trait also
+occurs in two species of mammals (mole rats).
+
+evolutionary species concept A species comprises
+the totality of individuals that share a common evolutionary history. A species is a lineage evolving separately from others.
+
+eutherian mammals (placental mammals) The female
+has a placenta that is connected to an embryo within
+the uterus that supplies it with nutrients and oxygen
+and acts as an excretory system. Humans are eutherian
+mammals.
+
+evolve Change slowly.
+
+eutomer The enantiomer of a chiral compound that
+
+STRUCTURE.
+
+Ewens–Bassett number See OXIDATION NUMBER.
+
+EXAFS See
+
+EXTENDED
+
+X-RAY
+
+ABSORPTION
+
+FINE
+
+is the more potent for a particular action.
+See also DISTOMER.
+
+eutrophication The accelerated loading or dumping
+of nutrients in a lake by natural or human-induced
+causes. Natural eutrophication changes the character of
+a lake very gradually, sometimes taking centuries, but
+humanmade or cultural eutrophication speeds up the
+aging of a lake, changing its qualities quickly, often in a
+matter of years.
+
+eutrophic lake Any lake that has an excessive supply
+of nutrients, usually nitrates and phosphates. Eutrophic
+lakes are usually not deep, contain abundant algae or
+
+exaptation The adoption of an attribute that had
+one function in an ancestral form but now has a new
+and different form, e.g., swim bladders becoming
+lungs, or three jaw bones of mammal ancestors becoming the middle bones of the ear. Formerly called
+preadaptation.
+
+excitatory postsynaptic potential (EPSP) Electrical change in the membrane of a postsynaptic neuron
+caused by binding of an excitatory neurotransmitter
+from a presynaptic cell to a postsynaptic receptor. Promotes firing of an action potential in the postsynaptic
+cell.
+
+extinct species
+
+excretion The process of separating and removing
+waste products of metabolism from the body through
+the discharge of urine, feces, or expired air.
+
+exegetic reaction A spontaneous reaction in which
+energy flows out of the system; a decrease in free energy. A reaction that liberates heat.
+
+121
+
+exponential population growth Rapid population
+growth; populations increase at a constant proportion
+from one generation to the next. For example, the
+human population is doubling every 40 years. The rate
+of increase is not limited by environmental factors,
+only biotic or intrinsic factors. If birth rates exceed
+death rates, population size will increase exponentially;
+likewise if death rates exceed birth, population size will
+decrease exponentially. Also known as J-shaped population growth.
+
+exobiology The study of the origin of life other than
+on planet Earth.
+
+exocytosis The process in which a cell discharges
+large substances to the outside using secretory vesicles,
+storage organelles, that are then fused with the plasma
+membrane where they open for export.
+
+exogenous
+
+Originating externally. In the context
+of metalloprotein LIGANDs, exogenous describes
+ligands added from an external source, such as CO
+or O2.
+
+expression The cellular production of the protein
+encoded by a particular GENE. The process includes
+TRANSCRIPTION of DNA, processing of the resulting
+mRNA product, and its TRANSLATION into an active
+protein. A recombinant gene inserted into a host cell by
+means of a vector is said to be expressed if the synthesis of the encoded polypeptide can be demonstrated.
+For the expression of metalloproteins, usually other
+gene products will be required.
+
+extended X-ray absorption fine structure (EXAFS)
+
+exothermic A reaction that produces heat and
+absorbs heat from the surroundings.
+
+EXAFS effects arise because of electron scattering by
+atoms surrounding a particular atom of interest as that
+special atom absorbs X rays and emits electrons. The
+atom of interest absorbs photons at a characteristic
+wavelength, and the emitted electrons, undergoing constructive or destructive interference as they are scattered by the surrounding atoms, modulate the
+absorption spectrum. The modulation frequency corresponds directly to the distance of the surrounding
+atoms, while the amplitude is related to the type and
+number of atoms. EXAFS studies are a probe of the
+local structure. EXAFS can be applied to systems that
+have local structure, but not necessarily long-range
+structure, such as noncrystalline materials. In particular, bond lengths and local symmetry (COORDINATION
+numbers) can be derived. The X-ray absorption spectrum can also show detailed structure below the
+absorption edge. This X-ray absorption near-edge
+structure (XANES) arises from excitation of core electrons to high-level vacant orbitals.
+
+exotoxin A toxic substance produced by bacteria
+
+extinct species A species no longer in existence.
+
+exon A section of DNA that carries the coding
+SEQUENCE for a protein or part of it. Exons are separat-
+
+ed
+
+by
+
+intervening, noncoding sequences (called
+In EUKARYOTES, most GENEs consist of a
+number of exons.
+
+INTRONs).
+
+exoskeleton The hard external skeleton made from
+chitin and connective tissue that attaches it to the
+underlying parts of a body of animals such as arthropods (insects, spiders, crabs, lobsters). Serves as protection, antidessicant, and sensory interface with the
+environment.
+See also SKELETON.
+
+and then released outside its cell into its environment.
+
+See also ENDANGERED SPECIES.
+
+122
+
+extirpated species
+
+extirpated species A species no longer surviving in
+regions that were once part of its range.
+
+composed of proteoglycans, polysaccharides, and proteins. Plays a role in cell shape, growth, migration, and
+differentiation.
+
+extracellular matrix (ECM) Material produced by
+animal cells and secreted into the surrounding area,
+serving as a glue to hold cells together in tissues. It is
+
+extraembryonic
+
+free ribosomes
+
+microvilli
+
+mitochondrion
+
+plasma membrane
+smooth
+endoplasmic reticulum
+
+cytoplasm
+lysosome
+microtubules
+ribosomes
+rough
+endoplasmic reticulum
+2 centrioles
+at right angles
+Golgi vesicle
+Golgi apparatus
+
+vacuole
+pinocytotic vesicle
+
+membranes The
+
+YOLK
+
+SAC,
+
+AMNION, CHORION, AND ALLANTOIS, four membranes
+
+that support and nourish the developing embryo in reptiles, birds, and mammals. The allantois performs gas
+exchange and is a repository for the embryo’s nitrogenous waste. It is involved in the development of the urinary bladder. The chorion is the outermost layer and
+contributes to the formation of the placenta. The
+amnion, the innermost layer, forms a fluid-filled sac
+around the embryo to protect it from jarring. The yolk
+sac surrounds the yolk and is the site of blood-cell formation and germ-cell formation, which are the predecessors of male and female gametes.
+
+nuclear envelope
+chromatin
+inside nucleus
+nuclear pore
+nucleolus
+microfibrils
+
+Material produced by animal cells and secreted into the surrounding area serves as a glue to hold cells together in tissues.
+
+extrinsic asthma Asthma triggered by external
+agents such as pollen or chemicals. Most cases of
+extrinsic asthma have an allergic origin and are caused
+by an IgE-mediated response to an inhaled allergen.
+This is the type of asthma commonly diagnosed in
+early life. Many patients with extrinsic asthma respond
+to immunotherapy.
+
+F
+F-430 A tetrapyrrole structure containing nickel, a
+
+facultative symbiont Any organism that chooses a
+
+component of the ENZYME methyl-coenzyme M reductase, which is involved in the formation of methane in
+methanogenic bacteria. The highly reduced macrocyclic
+structure, related to PORPHYRINs and CORRINs, is
+termed a CORPHIN.
+See also METHANOGENS; OXIDOREDUCTASE.
+
+symbiotic relationship with a host only if the relationship presents itself but is not physiologically required
+to do so for survival.
+
+Fahrenheit, Daniel Gabriel (1686–1736) German
+Instrument Maker, Physicist Daniel Gabriel Fahrenheit, a German instrument maker and physicist, was
+
+facilitated diffusion A process by which carrier proteins, also called permeases or transporters or ion channels, in the cell membrane transport substances such as
+glucose, sodium, and chloride ions into or out of cells
+down a concentration (electrochemical) gradient; does
+not require the use of metabolic energy.
+See also ACTIVE TRANSPORT; VOLTAGE-GATED
+CHANNELS.
+
+facultative anaerobe A facultative anaerobe is a
+microorganism that makes ATP by aerobic respiration if
+oxygen is present but, if absent, switches to fermentation under anaerobic conditions.
+
+facultative organism Any organism that changes a
+metabolic pathway to another when needed.
+
+Bacillus cereus showing hemolysis on sheep-blood agar. B.
+cereus is a gram-positive beta hemolytic bacteria that can live in
+an environment with or without the presence of oxygen (i.e., a
+facultative anaerobe). (Centers for Disease Control/Courtesy of
+Larry Stauffer, Oregon State Public Health Laboratory)
+
+facultative saprophyte Any organism that is usually
+parasitic but can also live as a SAPROPHYTE.
+123
+
+124
+
+Fahrenheit, Daniel Gabriel
+
+born in Danzig, Germany (now Gdansk, Poland), in
+1686, the oldest of five children. Fahrenheit’s major
+contributions lay in the creation of the first accurate
+thermometers in 1709 and a temperature scale in 1724
+that bears his name today.
+When he was 15 years of age, his parents died of
+mushroom poisoning. The city council placed the four
+younger Fahrenheit orphans in foster homes and
+apprenticed Daniel to a merchant who taught him
+bookkeeping. He was sent to Amsterdam around 1714,
+where he learned of the Florentine thermometer, invented in Italy 60 years prior in 1654 by the grand duke of
+Tuscany, Ferdinand II (1610–70), a member of the
+powerful Medici family. For some unknown reason, it
+sparked his curiosity and he decided to make thermometers for a living. He abandoned his bookkeeping
+apprenticeship, whereby Dutch authorities issued warrants for his arrest. While on the run, he spent several
+years traveling around Europe and meeting scientists,
+such as Danish astronomer Olaus Roemer. Eventually
+he returned to Amsterdam in 1717 and remained in the
+Netherlands for the rest of his life.
+What seems so simple today—having a fixed scale
+and fixed points on a thermometer—was not obvious
+in Fahrenheit’s time, when several makers used different types of scales and liquids for measuring. In 1694
+Carlo Renaldini, a member of the Academia del Cimento and professor of philosophy at the University of
+Pisa, was the first to suggest taking the boiling and
+freezing points of water as the fixed points. The academy was founded by Prince Leopoldo de Medici and the
+Grand Duke Ferdinand II in 1657 with the purpose of
+examining the natural philosophy of Aristotle. The
+academy was active sporadically over 10 years and
+concluded its work in 1667 with the publication of the
+Saggi di Naturali Esperienze.
+Unfortunately, Florentine thermometers, or any
+thermometers of the time, were not very accurate; no
+two thermometers gave the same temperature, since
+there was no universal acceptance of liquid type or
+agreement on what to use for a scale. Makers of Florentine thermometers marked the low end of the scale
+as the coldest day in Florence that year and the high
+end of the scale as the hottest day. Because temperature fluctuations naturally occur over the years, no
+two thermometers gave the same temperature. For several years Fahrenheit experimented with this problem,
+finally devising an accurate alcohol thermometer in
+
+1709 and the first mercury or “quicksilver” thermometer in 1714.
+Fahrenheit’s first thermometers, from about 1709 to
+1715, contained a column of alcohol that directly
+expanded and contracted, based on a design made by
+Danish astronomer Olaus Romer in 1708, which Fahrenheit personally reviewed. Romer used alcohol (actually
+wine) as the liquid, but his thermometer had two fixed
+reference points. He selected 60 degrees for the temperature of boiling water and 7.5 degrees for melting ice.
+Fahrenheit eventually devised a temperature scale
+for his alcohol thermometers with three points calibrated
+at 32 degrees for freezing water, 96 degrees for body
+temperature (based on the thermometer being in a
+healthy man’s mouth or under the armpit), and zero
+degrees fixed at the freezing point of ice and salt,
+believed at the time to be the coldest possible temperature. The scale was etched in 12 major points (with zero,
+four, and 12 as three points) and eight gradations
+between the major points, giving him a total of 96 points
+for his scale for body temperature on his thermometer.
+Because his thermometers showed such consistency
+in their measurements, mathematician Christian Wolf
+at Halle, Prussia, devoted a whole paper in an edition
+of Acta Eruditorum, one of the most important international journals of the time, on two of Fahrenheit’s
+thermometers that were given to him in 1714. From
+1682 until it ceased publication in 1731, the Latin Acta
+Eruditorum, published monthly in Leipzig and supported by the duke of Saxony, was one of the most
+important international journals. The periodical was
+founded by Otto Mencke, professor of morals and
+practical philosophy, and mathematician Gottfried Wilhelm Leibnitz. Written in Latin, the journal covered science and social science and was primarily a vehicle for
+reviewing books. In 1724 Fahrenheit published a paper,
+“Experimenta circa gradum caloris liquorum nonnullorum ebullientium instituta (Experiments done on the
+degree of heat of a few boiling liquids), in the Royal
+Society’s publication Philosophical Transactions and
+was admitted to the Royal Society the same year.
+Fahrenheit decided to substitute mercury for the
+alcohol because its rate of expansion was more constant than that of alcohol and could be used over a
+wider range of temperatures. Fahrenheit, like ISAAC
+NEWTON before him, realized that it was more accurate
+to base the thermometer on a substance that changed
+consistently based on temperature instead of simply on
+
+fauna
+the hottest or coldest day of the year, like the Florentine models. Mercury also had a much wider temperature range than alcohol. The choice of mercury as a
+benchmark was contrary to the common thought at the
+time, promoted by Halley as late as 1693, who believed
+that mercury could not be used for thermometers
+because of its low coefficient of expansion.
+Fahrenheit later adjusted his temperature scale to
+ignore body temperature as a fixed point, bringing the
+scale to just the freezing and boiling of water. After his
+death, scientists recalibrated his thermometer so that
+the boiling point of water was the highest point, changing it to 212 degrees, as Fahrenheit had earlier indicated in a publication on the boiling points of various
+liquids. The freezing point became 32 degrees, and
+body temperature became 98.6 degrees. This is the
+scale that is presently used in thermometers in the United States and some English-speaking countries,
+although most scientists use the Celsius scale.
+By 1779 there were some 19 different scales being
+used for thermometers, but it was Fahrenheit, along
+with astronomer ANDERS CELSIUS and Jean Christin—
+whose scales were presented in 1742 and 1743—who
+helped finally set the standards for an accurate thermometer that are still used today. Besides making thermometers, Fahrenheit also was the first to show that
+the boiling point of liquids varies at different atmospheric pressures, and he suggested this as a principle
+for the construction of barometers. Among his other
+contributions were a pumping device for draining the
+Dutch polders and a hygrometer for measuring atmospheric humidity.
+Fahrenheit died on September 16, 1736, in The
+Hague at the age of 50 years. There is virtually no one
+in the English-speaking countries today who does not
+have a thermometer with his initial (F) on it.
+See also CELSIUS SCALE.
+
+family The taxonomic category between order and
+tribe, but if no tribe exists, then it is the category
+between order and genus. Also a social unit related by
+marriage, descent, or kinship.
+
+farsightedness A condition in eyesight where distant
+objects can be seen better than objects that are closer. It
+is the inability of images to focus properly on the retina
+
+125
+
+of the eye. The eye is too short or the cornea is too flat,
+so that the images focus beyond the retina and cause
+close objects to appear blurry. Also called hyperopia or
+presbyopia, when the lens of the eye begins to lose elasticity (normal aging process).
+
+fat (general) Any substance made up of lipids or fatty
+acids that supply calories to the body and can be found
+in solid or liquid form (e.g., margarine, vegetable oil);
+three fatty acids linked to a glycerol molecule form fat.
+
+fat (triacylglycerol) Triacylglycerols are storage lipids,
+comprising three fatty acids attached to a glycerol
+molecule, found mostly stored in adipose (fat) cells and
+tissues. They are highly concentrated regions of
+metabolic energy. Because there are abundant reduced
+CH groups available in fats for oxidation-required
+energy production, they are excellent storage containers of energy. Fats can be found in plants, animals, and
+animal plasma lipoproteins for lipid transport. Formerly known as triglyceride.
+
+fatty acid Fatty acids are the components of two
+lipid types mostly found in cells in the form of large
+lipids or small amounts in free form: storage fats and
+structural phospholipids. They consist of long hydrocarbon chains of varying length (from four to 24
+carbon atoms), containing a terminal carbonyl group
+at one end and may be saturated (has only a single
+carbon-to-carbon bond) or unsaturated (one or more
+double or triple carbon-to-carbon bonds). The number
+and location of double bonds also vary for the different
+fatty acids. More than 70 different kinds have been
+found in cells. Saturated fatty acids have higher levels
+of blood cholesterol, since they have a regulating effect
+on its synthesis, but unsaturated ones do not have that
+effect and thus they are more often promoted nutritionally. Some fatty acids are palmitic acid, palmitoleic
+acid, alpha-linolenic acid, eleostearic acid, linoleic acid,
+oleic acid, and elaidic acid. Three fatty acids linked to a
+glycerol molecule form fat.
+
+fauna All wild birds and all wild animals (both
+aquatic and terrestrial); includes wild mammals, reptiles,
+
+126
+
+feedback inhibition
+
+amphibians, and aquatic and nonaquatic invertebrate
+animals, and all such wild animals’ eggs, larvae, pupae,
+or other immature stage and young.
+
+feedback inhibition (end-product inhibition) A way
+for the end product of a cell’s biosynthetic pathway to
+stop the activity of the first enzymes in that pathway,
+thereby controlling the enzymatic activity; it stops the
+synthesis of the product.
+
+bacteria, molds, or yeast, called ferments, on a fermentation substrate that produce simpler substances or
+some other desired effect, such as the yielding of
+ethanol and carbon dioxide from yeast for commercial
+purposes, the production of ATP and energy production, and the development of antibiotics and enzymes.
+Fermentation is used by microflora of the large intestine to break down indigestible carbohydrates.
+Large fermentors are used to culture microorganisms for the production of some commercially valuable
+products such as bread, beer, wine, and other beverages.
+
+female Sex classification by gender. The individual in
+a sexually reproducing species that produces eggs.
+Female mammals, for example, nourish their young with
+milk. In humans, females have two X chromosomes.
+
+ferredoxin A protein containing more than one iron
+and ACID-LABILE SULFIDE that displays electron-transfer
+activity but not classical ENZYME function.
+See also HIPIP.
+
+FeMo-cofactor An inorganic CLUSTER that is found
+in the FeMo protein of the molybdenum-NITROGENASE
+and is essential for the catalytic reduction of N2 to
+ammonia. This cluster contains Fe, Mo, and S in a
+7:1:9 ratio. The structure of the COFACTOR within the
+FeMo protein can be described in terms of two
+cuboidal SUBUNITs, Fe4S3 and MoFe3S3 bridged by
+three S2– ions and “anchored” to the protein by a histidine bound via an imidazole group to the Mo atom
+and by a cysteine bound via a deprotonated SH group
+to an Fe atom of the Fe4S3 subunit. The Mo atom at
+the periphery of the molecule is six-coordinate and, in
+addition to the three sulfido LIGANDs and the histidine
+imidazole, is also bound to two oxygen atoms from an
+(R)-homocitrate molecule.
+See also COORDINATION.
+
+ferriheme An iron(III) PORPHYRIN COORDINATION
+complex.
+
+ferritin An iron storage protein consisting of a shell
+of 24 protein SUBUNITs encapsulating up to 4,500 iron
+atoms in the form of a hydrated iron(III) oxide.
+
+ferrochelatase An ENZYME that catalyzes the insertion of iron into PROTOPORPHYRIN IX to form HEME.
+The mammalian enzyme contains an IRON-SULFUR
+CLUSTER.
+
+ferroheme An iron(II) PORPHYRIN COORDINATION
+complex.
+
+Fenton reaction
+
+Fe2+
+
+Fe3+
+
+OH.
+
+OH–.
+
++ H2O2
++
++
+This is the iron-salt-dependent decomposition of dihydrogen peroxide, generating the highly reactive hydroxyl radical, possibly via an oxoiron(IV) intermediate.
+Addition of a reducing agent such as ascorbate leads to
+formation of an acyclic compound, which increases the
+damage to biological molecules.
+See also HABER-WEISS REACTION.
+
+fermentation The anaerobic decomposition of complex organic substances by microorganisms such as
+
+ferromagnetic If there is coupling between the individual magnetic dipole moments of a PARAMAGNETIC
+sample, spontaneous ordering of the moments will
+occur at low temperatures. If this ordering results in an
+electronic ground state in which the moments are
+aligned in the same direction (parallel), the substance is
+said to be “ferromagnetic.” If the ordering results in an
+electronic ground state in which the moments are
+aligned in opposite directions, the substance is said to
+be “antiferromagnetic.”
+
+fiber
+
+fertilization
+
+The combining of two gametes from
+different sexes to form a zygote, e.g., the penetration
+of sperm into the egg and the resulting combining of
+genetic material from both that develops into an
+embryo. The process involves karyogamy, the fusion
+of nuclei of both gametes, and plasmogamy, the
+fusion of cytoplasm. Each gamete contains a haploid
+set of chromosomes, with the resulting nucleus containing a diploid set of chromosomes. Fertilization
+can also be self-induced by the fusion of male and
+female gametes from the same euploid (nucleus of a
+cell contains exact multiples of the haploid number of
+chromosomes) organism; cross fertilized by the fusion
+of male and female gametes from different euploid
+
+127
+
+individuals; or double fertilized, in which two separate sperm cells unite with two cells in the embryo
+sac to form the zygote and endosperm, such as in
+angiosperms.
+In agriculture, fertilization means the application
+of nutrients, a fertilizer, to soil in order to promote
+growth and development of domestic or crop plants.
+
+[2Fe-2S] Designation of a two-iron, two-labile-sulfur
+CLUSTER in a protein, comprising two sulfido-bridged
+
+iron atoms. The oxidation levels of the clusters are
+indicated by adding the charges on the iron and sulfide
+atoms, i.e., [2Fe-2S]2+; [2Fe-2S]+. The alternative designation, which conforms to inorganic chemical convention, is to include the charges on the LIGANDs; this is
+more appropriate where the ligands are other than the
+usual cysteine sulfurs, such as in the RIESKE IRON–SULFUR PROTEINs.
+See also FERREDOXIN.
+
+[4Fe-4S] Designation of a four-iron, four-labile-sulfur CLUSTER in a protein. (See [2FE-2S].) Possible oxidation levels of the clusters are [4Fe-4S]3+; [4Fe-4S]2+;
+[4Fe-4S]+.
+See also FERREDOXIN; HIPIP.
+
+fetus An unborn offspring in the postembryonic
+stage where the major features of the organism can be
+seen.
+
+Colored scanning electron micrograph (SEM) of sperm clustered
+around a human egg (ovum) during fertilization. The rounded egg
+(at center) is seen on human tissue. Sperm attached to its surface
+appear as fine hairlike structures; each sperm has a rounded
+head and a long tail. They are penetrating the thick spongy surface of the zona pellucida of the egg, a surface layer that attracts
+sperm to the egg and enables the sperm to attach. The human
+female usually produces a single large egg, and only one of the
+millions of male sperm may penetrate the egg’s wall to fuse with
+the egg nucleus. Once fertilized, the egg begins its process of
+growth by cell division. (Courtesy © K.H. Kjeldsen/Photo
+Researchers, Inc.)
+
+F factor A bacterial plasmid, which is a piece of
+DNA that is able to replicate independently of the
+chromosome, that allows a prokaryote (cell with no
+nucleus) to join together with and pass DNA. An episome that can replicate by itself or in integrated form
+and move from one bacterium to another while conjugating. A circular piece of DNA that can replicate independently of the bacterial chromosome or integrate and
+replicate as part of the chromosome.
+
+fiber A long-walled plant cell that is often dead at
+maturity, is lignified, and reinforces the xylem of
+angiosperms, giving elasticity, flexibility, tensile
+
+128
+
+Fibiger, Johannes Andreas Grib
+
+strength, and mechanical support to plant structure.
+Also part of sclerenchyma tissue, which is thickened
+cell walls of lignin, composed of both sclereids, short
+cells, and the longer fibers, and lacking a living protoplast when mature.
+In human nutrition, fiber is a carbohydrate that
+resists the action of digestive enzymes and passes
+through the human digestive system virtually
+unchanged, without being broken down into nutrients.
+There are insoluble fibers, found in wholegrain products and vegetables, that help the digestive system by
+moving stools through the digestive tract by keeping
+them soft. Soluble fiber slows the digestive process and
+is water-soluble. Found in beans, fruits, and oat products, it is thought to help lower blood fats and blood
+glucose (sugar).
+Fiber is also a slender, elongated natural or synthetic filament capable of being spun into yarn, e.g.,
+cotton.
+
+Fibiger, Johannes Andreas Grib (1867–1928) Danish Pathologist Johannes Andreas Grib Fibiger was
+born in Silkeborg, Denmark, on April 23, 1867, to C.
+E. A. Fibiger, a local medical practitioner, and Elfride
+Muller, a writer.
+Fibiger studied under bacteriologists Robert KOCH
+and Emil von Behring, and from 1891 to 1894 he was
+assistant to Professor C. J. Salomonsen at the department of bacteriology at the University of Copenhagen.
+He received his doctorate from the University of
+Copenhagen in 1895 based on research into the bacteriology of diphtheria.
+He was appointed prosector at the university’s
+Institute of Pathological Anatomy (1897–1900), principal of the Laboratory of Clinical Bacteriology of the
+Army (1890–1905), and in 1905 became the director
+of the central laboratory of the army and consultant
+physician to the Army Medical Service.
+Fibiger’s early research dealt with diphtheria
+and tuberculosis, and he developed laboratory
+methods for growing the causing bacteria as well as
+a serum to protect against the disease. Fibiger
+achieved the first controlled induction of cancer in
+laboratory animals, after research in studying tumors
+in the stomachs of animals, by feeding mice and
+rats with cockroaches infected with a worm. His
+work led others to pursue the research on chemical
+
+carcinogens and led to the development of modern
+cancer research.
+Fibiger was a founding member and joint editor of
+the Acta Pathologica et Microbiologica Scandinavica,
+and coeditor of Ziegler’s Beiträge zur pathologischen
+Anatomie und zur allgemeinen Pathologie. He received
+the 1927 Nobel Prize in physiology or medicine for his
+work on cancer, specifically for his “discovery of the
+Spiroptera carcinoma.” Fibiger died on January 30,
+1928, in Copenhagen.
+
+fibril A small or microscopic thread of cellulose that
+is part of the cellulose matrix of plant cell walls. The
+contractile unit of a muscle cell or a bundle of filaments
+in a striated muscle cell; the thin fibrous structure of a
+nerve; a long fine hair or fiber; many fibrils bundle
+together to form a fiber. Makes up the smallest unit of
+paper fibers. Also a linear feature in the H alpha chromosphere of the Sun, found near strong sunspots and
+plages or in filament channels. Fibrils parallel strong
+magnetic fields.
+
+fibrin An insoluble stringy protein derived from fibrinogen that facilitates blood clotting by forming
+threads and creating the mesh around the clot. A blood
+clot is also called a fibrin clot. Coagulation begins usually with an injury to some part of the body. The body
+forms a clot from a mixture of the blood protein fibrin
+and platelets. After the bleeding stops, a blood protein
+dissolves the clot by breaking down the fibrin into tiny
+fragments.
+
+fibroblast (fibrocyte) A flat, elongated, branched,
+irregular and motile cell type found in vertebrate connective tissue that produces extracellular collagen and
+elastin fibers; spindlelike with long cytoplasmic extensions at each end and with oval, vesicular nuclei; most
+abundant cell type found in the skin. Fibroblasts differentiate into chondroblasts that secrete cartilage matrix,
+collagenoblasts that proliferate at chronic inflammation
+sites, and osteoblasts that secrete bone matrix. They
+form the fibrous tissues in the body, tendons, and
+aponeuroses, the shiny, broad sheets of connective tissue that bind muscle fibers together to form muscles, as
+well as supporting and binding tissues.
+
+Finsen, Niels Ryberg
+
+fight-or-flight reaction The reaction in the body
+when faced with a sudden and unexpected threat or
+stress. The reaction is immediate to either run or stay
+and fight. In humans, a sudden release of the hormones
+epinephrine and norepinephrine increases blood flow
+to the muscles and increases blood pressure. The resulting increase in muscle strength and mental ability prepares the body for either reaction that is chosen. In
+other animals such as the wood thrush (Hylocichla
+mustelina), flight is preferred over fight.
+
+filial generation (offspring generation) The successive generations of progeny in a controlled series of
+crosses, beginning with two specific parents (the P generation), and intercrossing the progeny of each new
+generation. F1 is the first offspring or filial generation
+between any two parents, the first generation of
+descent; F2 is the second (grandchildren); and so on.
+
+filter feeding The filtering of suspended food particles from a water current by using gill rakers or similar
+organs.
+
+fingerprinting In genetics, the identification of multiple specific alleles on a person’s DNA to produce a
+unique identifier for that person; used in forensics. There
+are six steps to DNA fingerprinting. First the DNA must
+be isolated and removed from the cells of the animal or
+plant. Then special enzymes, called restriction enzymes,
+are used to cut the DNA at specific places, and the DNA
+are sorted by size. The DNA pieces are then transferred
+to a nylon sheet, which is then probed. The fingerprint is
+generated by adding tagged probes to the nylon sheet,
+and each probe sticks in only one or two specific places,
+wherever the sequences match. The final DNA fingerprint is created by using several different probes, with
+the resulting end product looking like a grocery store bar
+code. DNA fingerprinting is increasingly being used in
+criminal cases, and people have been freed from prison
+based on DNA fingerprinting.
+See also GALTON, SIR FRANCIS.
+
+Finsen, Niels Ryberg (1860–1904) Danish Physician
+
+Niels Ryberg Finsen was born on December 15,
+
+129
+
+1860, in the capital city Thorshavn in the Faroe Islands
+(Denmark) to Johanne Fröman and Hannes Steingrim
+Finsen, an Icelandic family that could trace its ancestry
+back to the 10th century and occupied many of the
+highest positions in the administration of the Faroe
+Islands. He received his early education in schools at
+Thorshavn and then at Herlufsholm in Denmark.
+In 1882 Finsen went to Copenhagen to study
+medicine. After taking his final examination in 1890, he
+became prosector of anatomy at the University of Copenhagen until 1893. He continued with private tutoring of
+medical students to make a moderate income.
+By 1883 he was diagnosed with Pick’s disease,
+characterized by progressive thickening of the connective tissue of certain membranes in the liver, the heart,
+and the spleen, with long-term impairment of the functions of these organs. He also developed symptoms of
+heart trouble and ascites, and became more and more
+of an invalid until finally during his last years he was
+confined to a wheelchair. It did not prevent him from
+making contributions to medicine.
+He was instrumental in discovering the effects of
+light—and in particular ultraviolet light (then called
+red light)—as phototherapy against diseases such as
+lupus vulgaris in 1893. In 1895 he made a great breakthrough that established his international reputation by
+introducing the revolutionary carbon-arc treatment
+(Finsen’s therapy) of lupus. In 1896 he founded the Finsen Medical Light Institute (now the Finsen Institute) in
+Copenhagen.
+He received the Nobel Prize in physiology or
+medicine on December 10, 1903, for his work in treating diseases with light.
+Among the many publications by Finsen, two are
+especially noteworthy: Om Lysets Indvirkninger paa
+Huden (On the effects of light on the skin) appeared in
+1893, and the classical treatise Om Anvendelse i
+Medicinen af koncentrerede kemiske Lysstraaler (The
+use of concentrated chemical light rays in medicine)
+was published in 1896. The results of much of his
+research are contained in the communications published by his institute. Finsen tried to combat his illness
+in various ways, including keeping a diet poor in salt
+during his last years. This led to his last publication, a
+thorough study of En Ophobning af Salt i Organismen
+(An accumulation of salt in the organism) in 1904.
+In 1899 he became Knight of the Order of Dannebrog, and a few years later the Silver Cross was
+
+130
+
+firefly
+
+added. He was a member or honorary member of
+numerous societies in Scandinavia, Iceland, Russia, and
+Germany. He received a Danish gold medal for merit,
+and in 1904 the Cameron Prize was given to him from
+the University of Edinburgh.
+In 1892 Finsen married Ingeborg Balslev, the
+daughter of Bishop Balslev at Ribe. They had four children. Finsen died on September 24, 1904.
+
+fixed action pattern (FAP) A series of innate behavior patterns (a fixed action) in response to a specific
+stimulus (called a sign stimulus or innate releaser) that
+continues until the response is completed. FAPs are
+genetic and not individually learned. For example, a
+group of spined larvae of the buck moth (Hemileuca
+maia) will all instantly raise their bodies and thrash
+back and forth when a predator (bird) approaches.
+
+firefly Commonly called a lightning bug, they are
+
+flaccid Limp, soft condition, e.g., walled cells are
+
+neither flies nor bugs. They belong to the order
+Coleoptera, family Lampyridae, which are beetles.
+These small flying beetles produce their own light, from
+a chemical called luciferase, from structures in their
+abdomen. Females of some species, which are wingless,
+and many larvae also produce light and are called
+glowworms. Fireflies can be seen in early summer (late
+May), appearing at dusk. Males and females attract
+each other with a flashing green light in their
+abdomens. The wingless females flash from the ground
+and the males look for them. There are more than
+2,000 species of firefly in temperate and tropical environments worldwide.
+
+flaccid in isotonic surroundings; low turgid pressure;
+opposite of turgid.
+
+first law of thermodynamics
+
+Simply put, energy
+can neither be created nor destroyed, only transformed or transferred from one molecule to another;
+in effect, the total amount of energy in the universe is
+constant. Also known as the Law of Conservation of
+Energy. Thermodynamics is the study of the conversion of energy between heat and other forms, e.g.,
+mechanical.
+See also SECOND LAW OF THERMODYNAMICS.
+
+fission (binary fission) Asexual reproduction or division of a single-celled individual, such as a prokaryote,
+into two new single-celled individuals of equal size and
+genetic composition, without mitosis occurring. From
+the Latin fissilis, meaning “easily split.”
+
+flagellum A long whiplike structure that is used to
+propel certain kinds of prokaryote and eukaryote cells.
+The cells can have an individual flagellum or a few
+flagella per cell. In prokaryote organisms the flagellum
+is composed of a protein called flagellin. In the eukaryote organism, it is longer than a CILIUM but has the
+same construction of nine outer double microtubules
+and two inner single microtubules.
+
+flanking region The DNA sequences extending on
+either side of a specific gene or locus; a region preceding or following the transcribed region. The 3’ flanking
+region (downstream flanking region) is found immediately distal (distant) to the part of a gene that specifies
+the mRNA and where a variety of regulatory sequences
+are located. The 3’ flanking region often contains
+sequences that affect the formation of the 3’ end of the
+message and may contain enhancers or other sites to
+which proteins may bind. The 5’ flanking region flanks
+the position that corresponds to the 5’ end of the
+mRNA and is that part of DNA that precedes the transcription-start site for a particular gene. The 5’ flanking
+region contains the promoter (transcription control
+region) and other enhancers or protein binding sites.
+
+flatworms Organisms that comprise the phylum
+fixation The complete prevalence of one gene form
+(allele), resulting in the total exclusion of the other.
+Genes that confer a reproductive advantage generally
+go to fixation.
+
+Platyhelminthes. These are normally hermaphroditic
+organisms that have flat bodies and are bilaterally symmetrical, with defined head and tail, centralized nervous system, and eyespots (light-sensitive cells). They
+include flukes (trematodes), tapeworms (Cestoda), and
+
+Florey, Sir Howard Walter
+free-living flatworms (Turbellaria), and it is estimated
+that more than 20,000 species exist. Millions of
+humans are host to these parasites.
+
+flavin A PROSTHETIC GROUP found in flavoproteins
+and involved in biological oxidation and reduction.
+Forms the basis of natural yellow pigments like
+riboflavin.
+
+flea A major group of bloodsucking insects that feed
+on animals, belonging to the order Siphonaptera. There
+are about 2,000 known species existing on all continents. Some species are vectors for diseases. They are
+wingless, flattened-body types with legs with long
+claws. They can jump from 14 to 16 inches.
+While they tend to be associated with pets such as
+cats and dogs (Ctenocephalides canis [dog flea] and
+Ctenocephalides felis [cat flea]), they do include
+humans as hosts.
+
+Fleming, Sir Alexander (1881–1955) British Bacteriologist Sir Alexander Fleming was born on a farm
+at Lochfield near Darvel in Ayrshire, Scotland, on
+August 6, 1881. He attended Louden Moor School,
+Darvel School, and Kilmarnock Academy before moving to London, where he attended the Polytechnic Institute. He spent four years in a shipping office before
+entering St. Mary’s Medical School, London University,
+where he received an M.B., B.S., with gold medal in
+1908, and became a lecturer at St. Mary’s until 1914,
+when he served during World War I, returning to St.
+Mary’s in 1918. He was elected professor of the school
+in 1928 and emeritus professor of bacteriology, University of London, in 1948.
+Fleming was interested in the natural bacterial
+action of the blood and in antiseptics, and he worked
+on antibacterial substances that would not be toxic to
+animal tissues. In 1921 he discovered an important
+bacteriolytic substance that he named lysozyme. In
+1928 he made his most important discovery while
+working on an influenza virus. He noticed that mold
+had developed accidentally on a staphylococcus culture
+plate and that the mold had created a bacteria-free circle around itself. Further experiments found that a
+mold culture prevented growth of staphylococci, even
+
+131
+
+when diluted 800 times. He named the active substance
+penicillin.
+Sir Alexander wrote numerous papers on bacteriology, immunology, and chemotherapy, including original
+descriptions of lysozyme and penicillin. He was the
+recipient of numerous awards and honors in scientific
+societies worldwide. Fleming shared the Nobel Prize in
+physiology or medicine in 1945 with Ernst Boris CHAIN
+and Howard Walter FLOREY, who both (from 1939)
+carried Fleming’s basic discovery forward in the isolation, purification, testing, and quantity production of
+penicillin. Fleming died on March 11, 1955, and is
+buried in St. Paul’s Cathedral.
+
+flicker fusion rate (critical flicker frequency) The
+rate beyond which the human eye can no longer recognize discontinuous changes in brightness as a flicker,
+i.e., the rate is the frequency at which the “flicker” of
+an image cannot be distinguished as an individual event.
+The flicker fusion rate (FFR) is 31.25 Hz, or 60 frames
+per second (bright light) and 24 frames per second (dim
+light) in humans. When a frame rate is above this number, the eye sees the signal as a consistent image (as on
+television). A fly has an FFR of 300 frames per second.
+
+flora The term for all plants in a given location or,
+collectively, on the planet.
+
+Florey, Sir Howard Walter (1898–1968) Australian
+Pathologist Sir Howard Walter Florey was born on
+September 24, 1898, in Adelaide, South Australia, to
+Joseph and Bertha Mary Florey. His early education
+was at St. Peter’s Collegiate School, Adelaide, and then
+Adelaide University, where he graduated M.B., B.S., in
+1921. He was awarded a Rhodes Scholarship to Magdalen College, Oxford, leading to the degrees of B.Sc.
+and M.A. in 1924. He then attended Cambridge as a
+John Lucas Walker student.
+In 1925, he visited the United States on a Rockefeller traveling fellowship for a year, returning in 1926
+to a fellowship at Gonville and Caius College, Cambridge, receiving a Ph.D. in 1927. At this time he also
+held the Freedom Research Fellowship at the London
+Hospital. In 1927, he was appointed Huddersfield
+Lecturer in Special Pathology at Cambridge. In 1931 he
+
+132
+
+flower
+
+succeeded to the Joseph Hunter Chair of Pathology at
+the University of Sheffield.
+In 1935 he became professor of pathology and a
+fellow of Lincoln College, Oxford. He was made an
+honorary fellow of Gonville and Caius College, Cambridge, in 1946, and an honorary fellow of Magdalen
+College, Oxford, in 1952. From 1945 to 1957 he was
+involved in the planning of the John Curtin School of
+Medical Research in the new Australian National University. In 1962 he was made provost of Queen’s College, Oxford.
+During World War II he was appointed honorary
+consultant in pathology to the army, and in 1944 he
+became Nuffield visiting professor to Australia and
+New Zealand.
+His collaboration with Ernst Boris CHAIN, which
+began in 1938, led to the systematic investigation of
+the properties of naturally occurring antibacterial substances. Lysozyme, an antibacterial substance found in
+saliva and human tears, discovered by Sir Alexander
+FLEMING, was their original interest, but they moved to
+substances now known as antibiotics. The work on
+penicillin was a result.
+In 1939 Florey and Chain headed a team of
+British scientists, financed by a grant from the Rockefeller Foundation, whose efforts led to the successful
+small-scale manufacture of penicillin. They showed
+that penicillin could protect against infection but that
+the concentration of penicillin in the human body—
+and the length of time of treatment—were important
+factors for successful treatment. In 1940 a report was
+issued describing how penicillin had been found to be
+a chemotherapeutic agent capable of killing sensitive
+germs in the living body. An effort was made to create
+sufficient quantities for use in World War II to treat
+war wounds, and it is estimated to have saved thousands of lives. In 1945 Florey was awarded a Nobel
+Prize in medicine with Alexander Fleming and Ernst
+Chain.
+Florey was a contributor to and editor of Antibiotics (1949). He was also coauthor of a book of lectures on general pathology and has had many papers
+published on physiology and pathology.
+In 1944 he was created a knight bachelor. When a
+life peerage was conferred on him in 1965, he chose to
+be styled Lord Florey of Adelaide and Marston. He
+was provost of Queen’s College, Oxford, from 1962
+until he died on February 21, 1968.

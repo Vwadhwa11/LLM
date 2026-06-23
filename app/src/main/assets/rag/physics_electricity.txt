@@ -1,0 +1,11 @@
+Física — Eletricidade (notas de referência)
+
+Lei de Ohm: U = R × I.
+U = tensão em volts (V), R = resistência em ohms (Ω), I = corrente em amperes (A).
+Potência elétrica: P = U × I.
+Resistência em série: R = R₁ + R₂ + ...
+Resistência em paralelo: 1/R = 1/R₁ + 1/R₂ + ...
+
+Corrente elétrica é o fluxo de cargas em um condutor.
+Tensão é a diferença de potencial entre dois pontos.
+Um circuito fechado é necessário para haver corrente contínua.

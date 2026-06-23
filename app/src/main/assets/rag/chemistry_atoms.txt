@@ -1,0 +1,28 @@
+Química — Átomos e Tabela Periódica (notas de referência)
+
+Estrutura do átomo:
+Próton (+1), nêutron (sem carga), elétron (−1).
+Átomo neutro: número de prótons = número de elétrons.
+Número atômico (Z): quantidade de prótons; define o elemento.
+
+Tabela periódica:
+Elementos organizados por Z crescente.
+Mesma coluna (família): propriedades semelhantes.
+Exemplos: H (Z=1), O (Z=8), Na (Z=11), Cl (Z=17), Fe (Z=26).
+
+Átomos, moléculas e íons:
+Molécula: átomos unidos quimicamente (H₂O, CO₂, O₂).
+Íon: carga elétrica (cation +, ânion −).
+
+Ligações:
+Iônica: transferência de elétrons (NaCl).
+Covalente: compartilhamento de elétrons (H₂O).
+Metálica: em metais.
+
+Estados da matéria:
+Sólido, líquido, gasoso.
+Mudanças: fusão, vaporização, condensação, solidificação.
+
+Mol e massa molar:
+1 mol ≈ 6,02 × 10²³ partículas (Avogadro).
+Massa molar em g/mol ≈ massa atômica/molecular.

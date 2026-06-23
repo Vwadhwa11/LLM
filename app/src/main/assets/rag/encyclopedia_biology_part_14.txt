@@ -1,0 +1,1499 @@
+Encyclopedia of Biology (Don Rittner & Timothy L. McCabe) — Part 14 of 21
+Subject: Biology | Reference encyclopedia entries A–Z
+
+nucleic acid probe (DNA probe) A single strand
+of DNA that is labeled or tagged with a fluorescent or
+radioactive substance and binds specifically to a complementary DNA sequence. It is used to detect its
+incorporation through hybridization with another
+DNA sample. Nuclear acid probes can provide rapid
+identification of certain species like mycobacterium.
+
+sugarphosphate
+backbone
+
+A
+
+P
+
+G
+
+P
+C
+
+S
+
+acids Macromolecules
+
+composed
+of
+SEQUENCEs of NUCLEOTIDES that perform several functions in living cells—e.g., the storage of genetic information and its transfer from one generation to the next
+(DNA), and the EXPRESSION of this information in protein synthesis (mRNA, tRNA)—and can act as functional components of subcellular units such as
+RIBOSOMEs (rRNA). RNA contains D-ribose, while
+DNA contains 2-deoxy-D-ribose as the sugar component. Currently, synthetic nucleic acids can be made
+consisting of hundreds of nucleotides.
+See also GENETIC CODE; OLIGONUCLEOTIDE.
+
+S
+
+S
+P
+T
+
+P
+
+nucleic
+
+T
+hydrogen
+bonds
+
+S
+P
+
+sugarphosphate
+backbone
+
+base pairs
+
+A
+S
+
+S
+
+P
+A
+
+P
+
+T
+S
+
+S
+
+P
+C
+base pair
+
+P
+
+G
+S
+
+S
+
+P
+G
+
+P
+
+C
+S
+
+S
+nucleotide
+
+P
+
+nucleobases See NUCLEOSIDES.
+
+nucleoid The irregularly shaped, aggregate mass of
+DNA that makes up the chromosome in a prokaryotic
+cell; not bound by a membrane. Found in the nucleoid
+region of the cell.
+
+One of the structural components, or building blocks, of DNA and
+RNA, a nucleotide consists of a base (one of four chemicals: adenine, thymine, guanine, and cytosine) plus a molecule of sugar
+and one of phosphoric acid. (Courtesy Darryl Leja, NHGRI,
+National Institutes of Health)
+
+250
+
+nucleosides
+
+RNA is produced in the nucleolus of the cell and travels to the cytoplasm through the pores of the nuclear
+envelope.
+
+nucleosides Compounds in which a purine or pyrimidine base is ß-N-glycosidically bound to C-1 of either
+
+2-deoxy-D-ribose or of D-ribose, but without any
+phosphate groups. The common nucleosides in biological systems are adenosine, guanosine, cytidine, and uridine (which contain ribose), and deoxyadenosine,
+deoxyguanosine, deoxycytidine, and thymidine (which
+contain deoxyribose).
+See also NUCLEOTIDES.
+
+The nucleus is the central cell structure that houses the chromosomes. (Courtesy Darryl Leja, NHGRI, National Institutes of Health)
+
+nymph
+
+nucleosome A beadlike subunit of chromatin, the
+material chromosomes are made of, consisting of about
+150–200 base pairs of DNA wrapped around a core
+complex of eight histone proteins (two molecules each
+of histones H2a, H2b, H3, and H4). Histones are a
+type of protein associated with DNA in chromosomes
+in the nucleus, and they function to coil the DNA into
+nucleosomes.
+
+nucleotides Nucleosides with one or more phosphate groups esterified mainly to the 3- or the 5- position of the sugar moiety. Nucleotides found in cells are
+adenylic acid, guanylic acid, uridylic acid, cytidylic
+acid, deoxyadenylic acid, deoxyguanylic acid, deoxycytidylic acid, and thymidylic acid. A nucleotide is a
+nucleoside in which the primary hydroxy group of
+either 2-deoxy-D-ribose or of D-ribose is esterified by
+orthophosphoric acid.
+See also ADENOSINE 5’-TRIPHOSPHATE; NAD+;
+NADP+; NUCLEOSIDES.
+
+251
+
+3. A positively charged core of an atom containing
+protons and neutrons.
+4. The frozen center of a comet’s head that contains
+most of the comet’s mass.
+
+null cell A class of lymphocytes characterized by a
+lack of surface markers specific for either T or B lymphocytes.
+
+numerical taxonomy See PHENETICS.
+
+nuptial flight The mating flight of insects (e.g.,
+queen with males).
+
+nut A simple, dry, indehiscent fruit with a bony shell.
+
+nyctinasty A movement made by a plant partly in
+nucleus There are four definitions:
+
+response to a nondirectional stimulus such as day and
+night conditions.
+
+1. The round structure within a cell enclosed in a
+double membrane containing chromosomes in
+which DNA replication and transcription take place.
+2. A collection of nerve cells in the brain.
+
+nymph A development stage in insects that is immature and undergoes incomplete metamorphosis. Does
+not have a pupal stage.
+
+O
+obligate aerobe Any organism that must utilize
+
+OEC See OXYGEN-EVOLVING COMPLEX.
+
+atmospheric oxygen in its metabolic pathways and for
+cellular respiration, and cannot survive without it. The
+adjective obligate refers to an environmental factor.
+See also AEROBE.
+
+olfaction The process of smell. In humans, chemoreceptors are located in a patch of tissue about the size of
+a postage stamp, called the olfactory epithelium, that is
+located high in the nasal cavity.
+
+obligate anaerobe Any organism where atmospheric
+oxygen is toxic to its growth; growth can occur only in
+an anaerobic environment. The adjective obligate refers
+to an environmental factor.
+See also ANAEROBE.
+
+oligochaete Worms of the phylum Annelida, class
+Oligochaetae. Chiefly terrestrial and freshwater worms
+with distinct body segmentation and no apparent head.
+The earthworm is a familiar example.
+
+oceanic zone The ocean is divided into zones. The
+whole mass of water is called the pelagic. This is divided into two major subzones: the neritic zone, which
+covers all water to a depth of 600 feet, and the oceanic
+zone, which covers all water below 600 feet. The
+oceanic zone is further divided into subzones. The
+mesopelagic (semidark waters) covers the depths from
+650 feet to 3,200 feet, which is the middle layer
+between the upper (sunlit 650 feet) epipelagic and the
+lower (cold and dark) bathypelagic.
+See also PELAGIC ZONE.
+
+oligogyny Multiple egg-laying queens that each have
+their own territory within a colony.
+
+oligonucleotide Macromolecules composed of short
+SEQUENCEs of NUCLEOTIDES that are usually synthetically prepared and used, for example, in site-directed
+MUTAGENESIS.
+
+oligotrophic lake A condition of a lake that has
+low concentrations of nutrients and algae resulting in
+clear blue conditions. Contrast with mesotrophic
+lakes, which have a moderate nutrient condition,
+and eutrophic lakes, which have excessive levels of
+nutrients.
+
+octahedron See COORDINATION.
+ODMR
+
+See
+
+OPTICALLY
+
+DETECTED
+
+MAGNETIC
+
+RESONANCE.
+
+253
+
+254
+
+ommatidium
+
+ommatidium A single unit, or visual section, of a
+compound eye such as that found in insects. It resembles a single simple eye that descends directly into the
+eye core. Each ommatidium contains a corneal lens,
+crystalline cone, and pigment and retinula cells and
+functions as a single eye sending an image to the brain.
+The insect’s brain must take all the messages from each
+ommatidia and piece the image together.
+
+omnivore An animal that eats both plant and animal
+material. Humans are omnivores.
+See also CARNIVORE.
+
+sels and the heart. Examples include horseshoe crabs,
+lobsters, and insects.
+
+operant conditioning A type of associative learning
+behavior also called trial-and-error learning, or instrumental conditioning. It is a method to modify behavior
+(an operant) that utilizes contingencies between the
+response and the presentation of the reinforcer. Based
+on the 1938 experiments of Burrhus Friederich Skinner
+(rats pressing lever for food) and published in his book
+The Behavior of Organisms.
+
+operon A functional unit consisting of a PROMOTER,
+oncogene A normal cellular gene that, when inappropriately expressed or mutated, can transform
+eukaryotic cells into tumor cells. A gene that controls
+cell growth but also is responsible for directing the
+uncontrolled growth of tumor or cancer if it is damaged by means such as an inheritance defect, mutation,
+or environmental exposure such as to carcinogens.
+There are dozens of oncogenes known, and they function in a variety of ways, but their commonality is the
+overexpression that interferes with the normal regulation of cell growth.
+
+ontogeny The life history of one individual and its
+stages as it evolves from zygote to adult. The opposite
+of phylogeny, which is the history of a group.
+
+an operator, and a number of structural GENEs, found
+mainly in PROKARYOTEs. An example is the operon NIF.
+The structural genes commonly code for several functionally related ENZYMEs, and although they are transcribed as one (polycistronic) mRNA, each has its
+separate TRANSLATION initiation site. In the typical
+operon, the operator region acts as a controlling element in switching on or off the synthesis of mRNA.
+Also refers to a group or sequence of closely linked
+genes that function as a unit in synthesizing enzymes
+needed for biosynthesis of a molecule and that is controlled by operator and repressor genes; common in
+bacteria and phages. An operator gene is the region of
+the chromosome, next to the operon, where a repressor
+protein binds to prevent transcription of the operon.
+The repressor gene protein binds to an operator adjacent to the structural gene, preventing the transcription
+of the operon.
+
+oogamy A process such as the fusion or union
+between a small motile or flagellated sperm (gamete)
+and large nonmotile egg (gamete).
+
+oogenesis The process and development of producing a
+female ovum; developing a diploid cell into a haploid egg.
+
+open circulatory system A type of circulatory system where the internal transport of blood flows
+through the body cavity and bathes the organs directly
+and not through a system of vessels. Humans have a
+closed circulatory system, which is a type of circulatory
+system where the blood flows through a system of ves-
+
+opsonization The modification of the surface of a
+bacterium by coating or deposition of an opsonin (an
+antibody or complement), which is a group of proteins
+that lyse organisms. An opsonin coats a bacterium in
+order to enhance its ability to be eaten (phagocytosis) by
+macrophages and other leukocytes; an immune response.
+
+optically detected magnetic resonance (ODMR)
+A double-resonance technique in which transitions
+between spin sublevels are detected by optical means.
+Usually these are sublevels of a triplet, and the transitions are induced by microwaves.
+
+osmosis
+
+255
+
+order A taxonomic grouping between class and family. The order consists of groups that are more alike
+than those in a class.
+See also TAXON.
+
+orgasm An involuntary and rhythmic contraction
+characterized by strong feelings of pleasure by both
+sexes during human sexual activity; the highest point of
+sexual excitement.
+
+organ A specialized combination of two or more different tissues that performs a particular function. Several organs work together in an organ system to perform
+a set of coordinated functions. There are ten major
+organ systems in the human body, and each system is
+made up of one or more organs. These systems include
+the circulatory, digestive, endocrine, integumentary,
+muscular, nervous, reproductive, respiratory, skeletal,
+and urinary systems.
+
+orphan drug A DRUG for the treatment of a rare disease for which reasonable recovery of the sponsoring
+firm’s research and development expenditure is not
+expected within a reasonable time. The term is also
+used to describe substances intended for such uses.
+
+organelle The “organs” of the cell. Any membranebound or nonmembrane-bound structure that is specialized in performing a specific role in the cell.
+Examples of organelles are chloroplasts, centrosomes,
+Golgi apparatus, ribosomes, mitochondria, and even
+the nucleus.
+
+organic chemistry The study of carbon (organic)
+compounds; used to study the complex nature of living
+things. Organic compounds are composed mostly of
+carbon, hydrogen, oxygen, and nitrogen atoms bonded
+together. One of two main divisions of chemistry. The
+other is inorganic chemistry. Branches of these two
+include analytical, biochemical, and physical chemistry.
+
+organism A living entity.
+
+organ of Corti The organ within the cochlea that
+contains thousands of hairlike receptor cells that
+respond to different sound frequencies and convert
+them to nerve impulses through the auditory nerve to
+the brain.
+
+osmoconformer Not actively changing internal
+osmolarity (total solute concentration) because an animal is isotonic (body fluids are of equal concentration
+with respect to osmotic pressure) with the environment.
+
+osmolarity Solute concentration expressed as molarity. Molarity is the moles of solute dissolved in 1 liter
+of solution. A solute is, in the case of a gas or solid dissolved in liquid, the gas or solid, but in other examples
+it is the part that has the smaller amount. For example,
+a beaker of salt water would have the water as the solvent and the salt as the solute. The mole is defined as
+the number of carbon 12 atoms in 12 grams of carbon
+12. It allows scientists to weigh substances and tell how
+many particles are in that substance.
+See also MOLARITY.
+
+osmoregulation A process to control water balance
+in a cell or organism with respect to the surrounding
+environment using osmosis. The ability by which
+organisms maintain a stable solute concentration by
+maintaining osmotic pressure on each side of a
+semipermeable membrane.
+
+osmoregulator An organism that must take in or
+discharge excess water because its body fluids have a
+different osmolarity than the environment.
+
+organogenesis The formation and advanced period
+of embryonic development of plants and animals when
+organs are formed from the primary germ layer. Its
+study is called organogeny.
+
+osmosis The diffusion or movement of water across
+a selectively permeable membrane from one aqueous
+system to another of different concentration. Water
+
+256
+
+osmotic pressure
+
+moves from areas of high-water/low-solute concentration to areas of low-water/high-solute concentration.
+
+it is related to the taxon under study, but it has an
+ancestor in a more distant past than the taxon being
+classified.
+
+osmotic pressure Pressure that is generated by a
+solution moving by osmosis into and out of a cell and
+caused by a concentration gradient.
+
+Osteichthyes A class of fish—“bony fish”; Osteichthyes is the largest and most diverse taxon of all vertebrates. Found as early as the lower Devonian period,
+there are two subclasses, Actinopterygii (e.g., ray fin:
+sturgeon, tuna, catfish) and Sarcopterygii (fleshy fin:
+lungfish, coelacanths). Two of the most successful
+groups of vertebrates ever known, with some species
+adapted to breathe air. Their endoskeleton is made of
+bone.
+
+osteoporosis A decrease in bone mass and bone density with associated increased risk of fracture, especially of wrists, hips, and spines. Of the 10 million
+Americans estimated to have osteoporosis, 8 million
+are women and 2 million are men.
+
+ovarian cycle Determines the menstrual cycle in
+the ovary; a regular cyclic event that comprises two
+phases and ovulation: the follicular phase (before
+ovulation), ovulation itself, and the luteal phase
+(after ovulation but before a new follicular phase). It
+normally lasts for 11 to 16 days and is regulated by
+hormones.
+
+ovary The female organ or gonad, located on each
+side of the uterus, that produces oocytes that develop
+into mature eggs. The ovaries are connected by the
+fallopian tubes, also called the oviducts. They also
+produce female estrogens (estradiol and progesterone) that are responsible for secondary sexual
+characteristics.
+
+oviduct Another name for fallopian tubes, hollow
+organs about 12 centimeters long (about 6 inches) that
+join the ovary to the uterus and that transport the
+ovum.
+
+ostracoderm A primitive and extinct fish without
+jaws and encased in an armor of bony plates and dermal scales. It lived from the early Ordovician to the late
+Devonian (470 to 370 million years ago). Also known
+as agnathans, fossils have been found in both North
+America and Europe. Pteraspids, cyathaspids, and
+amphiaspids are examples.
+
+oviparous Refers to a process in which a female animal produces eggs that develop and hatch outside the
+body. In oviparous species, fertilization occurs when
+the sperm meet the ova as they pass through the
+oviduct. Insects such as butterflies and moths are
+oviparous. They lay their eggs on leaves in which the
+larvae hatch.
+
+ostracods
+
+Aquatic crustaceans with seven pairs of
+appendages, each specialized for different tasks, that
+live inside a calcified carapace made of two valves.
+Sexually dimorphic, i.e., males and females are different shapes. There are more than 50,000 named
+species.
+
+ovotransferrin An iron-binding protein from eggs,
+structurally similar to the TRANSFERRINs.
+
+ovoviviparous
+outgroup During a phylogenetic analysis, an outgroup is any group that is not included in the study
+group but is related to the group under study. Used for
+comparative purposes. An outgroup is chosen because
+
+Animals that reproduce by eggs that
+remain in the mother’s uterus until they are ready to
+hatch. The young emerge alive with only a membrane
+to break away from. There is no umbilical cord
+attached to a placenta. Some fish and reptiles are
+ovoviviparous.
+
+oxidoreductase
+
+ovulation The process in which a mature ovary follicle opens and releases an egg (secondary oocyte)
+enclosed in a mucouslike material. In mammals, one
+egg is released each menstrual cycle.
+See also OVARY.
+
+ovule A protective structure in seed plants where the
+female gametophyte develops, and where fertilization
+occurs. The integument, a layer of tissue, surrounds the
+ovule and it becomes a seed.
+
+ovum
+
+Alternative term for egg. It is the secondary
+oocyte in mammals. Unfertilized haploid nonmotile
+egg cell.
+
+257
+
+charge number is a number in parentheses written
+without a space immediately after the name of an ion,
+and whose magnitude is the ionic charge. Thus the
+number may refer to cations or anions, but never to
+neutral species. The charge is written in Arabic
+numerals and followed by the sign of the charge.
+In a COORDINATION entity, the oxidation number
+of the CENTRAL ATOM is defined as the charge it would
+bear if all the LIGANDs were removed along with the
+electron pairs that were shared with the central atom.
+Neutral ligands are formally removed in their closedshell configurations. Where it is not feasible or reasonable to define an oxidation state for each individual
+member of a group or CLUSTER, it is again recommended that the overall oxidation level of the group be
+defined by a formal ionic charge, the net charge on the
+coordination entity.
+See also MIXED VALENCY.
+
+oxidase An ENZYME that catalyzes the oxidation of
+SUBSTRATEs by O2.
+
+oxidative addition The INSERTION of a metal of a
+COORDINATION entity into a covalent bond involving
+
+oxidation A process where one or more electrons are
+lost, and the oxidation state of some atom increases. It
+can occur only in combination with reduction, a process where electrons are gained and the oxidation state
+of some atom decreases.
+
+oxidation number The oxidation number of an
+element in any chemical entity is the number of
+charges that would remain on a given atom if the
+pairs of electrons in each bond to that atom were
+assigned to the more electronegative member of the
+bond pair. The oxidation number of an element is
+indicated by a roman numeral placed in parentheses
+immediately following the name (modified if necessary by an appropriate ending) of the element to
+which it refers. The oxidation number can be positive,
+negative, or zero. Zero, not a roman numeral, is represented by the usual cipher, 0. The positive sign is
+never used. An oxidation number is always positive
+unless the minus sign is explicitly used. Note that it
+cannot be nonintegral. Nonintegral numbers may
+seem appropriate in some cases where a charge is
+spread over more than one atom, but such a use is not
+encouraged. In such ambiguous cases, the charge
+number, which designates ionic charge, can be used. A
+
+formally an overall two-electron loss on one metal or a
+one-electron loss on each of two metals.
+
+oxidative phosphorylation An aerobic process of
+energy harnessing by the production of ATP (energy)
+in mitochondria by enzymatic phosphorylation of
+ADP coupled to an electron transport chain (ETC).
+The ETC is a series of mitochondrial enzymes (protein carrier molecules) in the mitochondrial membranes. As high-energy electrons are shuttled down
+the chain via NADH and FADH2 (flavin adenine dinucleotide) to oxygen molecules, they produce ATP
+and water.
+
+oxidizing agent An atom or ion that causes another
+to be oxidized, and therefore the agent to become
+reduced. It is a reactant that accepts electrons from
+another reactant. Oxygen, chlorine, ozone, and peroxide compounds are examples of oxidizing agents.
+
+oxidoreductase An ENZYME of EC class 1, which
+catalyzes an oxidation-reduction reaction.
+See also EC NOMENCLATURE FOR ENZYMES.
+
+258
+
+oxygen
+
+oxygen One of the most important elements for
+biological systems and for other processes, such as
+reacting with other substances to release energy. One
+tree can produce enough oxygen in one week to meet
+the demands of a person’s daily oxygen need. Oxygen
+is needed in oxidation-reduction reactions within
+cells. Cellular respiration is the process that releases
+energy by breaking down food molecules in the presence of oxygen. Atomic symbol is O; atomic number
+is 8.
+
+oxygen-evolving complex (OEC) The
+
+ENZYME
+
+that catalyzes the formation of O2 in PHOTOSYNTHESIS. Contains a CLUSTER of probably four manganese
+ions.
+
+ozone (O3) A form of oxygen containing three atoms
+instead of the common two; formed by ultraviolet radiation reacting with oxygen. Ozone accounts for the distinctive odor of the air after a thunderstorm or around
+electrical equipment, first reported as early as 1785;
+ozone’s chemical constitution was established in 1872.
+The ozone layer in the upper atmosphere blocks harmful
+ultraviolet radiation that normally causes skin cancer.
+Ozone is an oxidizer and a disinfectant, and it forms
+hydrogen peroxide when mixed with water. The Earth’s
+ozone layer protects all life from the sun’s harmful radiation, but human activities have damaged this shield. The
+United States, in cooperation with over 140 other countries, is phasing out the production of ozone-depleting
+substances in an effort to safeguard the ozone layer.
+See also OXYGEN.
+
+P
+pacemaker Another name for the sinoatrial (SA)
+node.
+See also SA NODE.
+
+to 248 million years ago) through the JURASSIC PERIOD
+(206 to 144 million years ago). Pangaea began to break
+apart during the Jurassic, forming two more large continents, GONDWANALAND and LAURASIA. Gondwanaland,
+or Gondwana, formed the southern supercontinent, and
+its remnants are now the continents South America,
+Africa, India, Australia, and Antarctica. Laurasia, the
+northern supercontinent, has as its remnants current
+North America, Europe, Asia, Greenland, and Iceland.
+
+paedogenesis The ability to reproduce while still in
+immature or larval stage; acceleration of reproductive
+ability.
+
+paedomorphosis
+
+Retainment of ancestral juvenile characteristics in the adult form. Can occur
+through neoteny or progenesis (acceleration of gonad
+development).
+
+paraphyletic Refers to a group of individuals
+(taxon) that includes the most recent common ancestor
+of all of its members, but does not include all of the
+descendants of that most recent common ancestor.
+
+paleontology The scientific study of past life forms,
+both plant and animal, in their geological and paleoenvironmental context. It can be in the form of study of
+fossils of organisms or their by-products. The field has
+several subdisciplines, including micropaleontology,
+paleobotany, palynology, invertebrate and vertebrate
+paleontology, human paleontology or paleoanthropology, taphonomy, and ichnology. James Hall (1811–98),
+New York State’s first paleontologist, is considered the
+father of American paleontology.
+See also GEOLOGICAL TIME.
+
+parasite Any plant or animal that lives on or in
+another organism, the host, to obtain its nutrients and
+eventually harming or killing the host; only the parasite
+benefits. Examples of parasites are ticks, fleas, trematodes, lice, Giardia lamblia, Sacculina, and plants such
+as rafflesia and dodder (Cuscuta sp.) Parasites can be
+ectoparasites (living on the host, e.g., tick) or endoparasites (living within the host, e.g., tapeworm).
+
+parasitism The symbiotic relationship between two
+organisms where one species, the parasite, benefits, but
+the other, the host, is harmed. If the parasite kills the
+host it endangers its own survival.
+
+Pangaea The name given to the one huge landmass,
+or supercontinent, that existed during the Permian (280
+259
+
+260
+
+parasitoid
+
+parasitoid An organism that lives in or on the body
+of a single host individual during its development and
+eventually kills the host. Falls between a predator and a
+true parasite.
+
+parasympathetic division
+
+(craniosacral division)
+One of two divisions of the autonomic nervous system.
+The parasympathetic deals with conserving energy,
+digestion of food, and excretory functions; encourages
+sedentary functions as opposed to the sympathetic division; increases the nutrient content in the blood, which
+stimulates growth and storage of energy reserves. Other
+responses include a decreased heart rate and airway
+and pupil diameters.
+
+parathyroid glands A set of four glands, two in the
+left lobe of the thyroid gland and two in the right lobe.
+They function to control blood calcium levels by secreting parathyroid hormone (PTH). If too much calcium
+is allowed in the blood, a condition known as hyperparathyroidism occurs; if the blood calcium is too low,
+a condition known as hypoparathyroidism can exist.
+The parathyroid hormone also stimulates absorption of
+food by the intestines and conservation of calcium by
+the kidneys.
+
+cells of a plant’s “ground tissue,” composed of
+parenchyma cells that function in assimilation and
+storage, are called assimilates. Parenchyma tissues
+are the mesophyll, an important assimilation tissue;
+the palisade parenchyma, directly beneath the epidermis of the upper part of a leaf; and the spongy
+parenchyma, which fills the spaces beneath the palisade parenchyma. Parenchyma are the only cells
+that can engage in mitosis and are the only type of
+cell found in apical meristems. Parenchyma found in
+the air-filled floating leaves of aquatic plants are
+called aerenchyma.
+
+parthenogenesis A form of reproduction in many
+lower animals in which the egg develops into a new
+individual without fertilization. In certain social
+insects, such as ants and honeybees, the unfertilized
+eggs develop into male drones.
+
+partial agonist An AGONIST that is unable to induce
+maximal activation of a RECEPTOR population, regardless of the amount of DRUG applied.
+See also INTRINSIC ACTIVITY.
+
+partial
+
+Parazoa The animal subkingdom of sponges, the
+phylum Porifera. Mostly mouthless marine multicellular sessile animals that feed by drawing in microorganisms through their pores (suspension feeders). Four
+classes of sponges exist: Calcarea (calcareous sponges),
+Hexactinellida (glass sponges), and Demospongiae (the
+largest and most diverse, 90 percent of known species),
+and Sclerospongiae (mostly fossil records). There are
+about 5,000 species of sponges.
+
+parenchyma One of the three types of plant tissue; unspecialized, composed of large thin-walled
+cells forming the greater part of leaves, roots, the
+pulp of fruit, and the pith of stems; Has an abundance of plastids, chloroplast-containing cells able to
+perform photosynthesis in leaves and stems (when
+filled with chloroplasts, called chlorenchyma). The
+
+pressure
+
+Each gas in a mixture of
+gases exerts a pressure called the partial pressure. It
+is the pressure exerted by one gas in a mixture of
+gases.
+
+passive transport (diffusion) A molecule or ion
+that crosses a biological membrane by moving down a
+concentration or electrochemical gradient with no
+expenditure of metabolic energy. Passive transport, in
+the same direction as a concentration gradient, can
+occur spontaneously, or proteins can mediate passive
+transport and provide the pathway for this movement
+across the lipid bilayer without supplying energy for
+the action. These proteins are called channels if they
+mediate ions and permeases if they mediate large
+molecules. This type of transport always operates from
+regions of greater concentration to regions of lesser
+concentration.
+See also ACTIVE TRANSPORT.
+
+Pavlov, Ivan Petrovich
+
+pattern formation The direction given to cells to
+form a specific three-dimensional structure in shaping
+the development of an organism and its parts.
+
+pattern recognition The identification of patterns in
+large data sets using appropriate mathematical methodologies.
+
+Pavlov, Ivan Petrovich (1849–1936) Russian Physiologist Ivan Petrovich Pavlov was born on September
+14, 1849, in Ryazan, to Peter Dmitrievich Pavlov, a village priest. He was educated first at the church school
+in Ryazan, the Ryazan Ecclesiastical High School, and
+then at the local theological seminary.
+Pavlov abandoned religion for science when he
+was inspired by the progressive ideas of the Russian
+literary critic D. I. Pisarev, by Ivan M. Sechenov, the
+father of Russian physiology, and by the works of
+Charles Darwin. In 1870 he enrolled in the physics
+and mathematics faculty to take the course in natural
+science.
+Pavlov became interested in physiology. While taking the course in natural science, he and a fellow student wrote a treatise on the physiology of the
+pancreatic nerves that won wide acclaim, and Pavlov
+was awarded a gold medal.
+In 1875 Pavlov received the degree of candidate of
+natural sciences. However, his overwhelming interest in
+physiology forced him to continue his studies and
+attend the Academy of Medical Surgery. Pavlov won a
+fellowship at the academy, and with a position as director of the physiological laboratory at the clinic of the
+famous Russian clinician, S. P. Botkin, he was able to
+continue his research work. In 1881 Pavlov married
+Seraphima (Sara) Vasilievna Karchevskaya, a teacher,
+the daughter of a doctor. They had four sons and a
+daughter. In 1883 he presented his thesis, entitled “The
+centrifugal nerves of the heart,” and laid down the
+basic principles on the trophic function of the nervous
+system. Pavlov showed that there existed a basic pattern in the reflex regulation of the activity of the circulatory organs.
+In 1890 Pavlov organized and directed the department of physiology at the Institute of Experimental
+Medicine and spent the next 45 years making it one of
+
+261
+
+the most important centers of physiological research.
+Also, in 1890 he was appointed professor of pharmacology at the Military Medical Academy, and five years
+later he was appointed to the then-vacant chair of
+physiology, which he held until 1925.
+Between the years 1891 and 1900, Pavlov did
+the bulk of his research on the physiology of digestion at the Institute of Experimental Medicine and
+demonstrated that the nervous system played the
+dominant part in regulating the digestive process.
+Pavlov promoted his research in lectures that he
+delivered in 1895 and published under the title Lektsii o rabote glavnykh pishchevaritelnyteh zhelez
+(Lectures on the function of the principal digestive
+glands) in 1897.
+His research on the physiology of digestion led to
+the development of the first experimental model of
+learning, called classical conditioning. Pavlov’s research
+into the physiology of digestion led to the study of conditioned reflexes. In a now-classic experiment, he
+trained a hungry dog to salivate at the sound of a bell,
+which was previously associated with the sight of food.
+He implanted small stomach pouches in dogs to measure the secretion of gastric juices produced when the
+dogs began to eat.
+In 1901 he was elected a corresponding member of
+the Russian Academy of Sciences, and in 1904 he was
+awarded a Nobel Prize for his work in digestion. In
+1907 he was elected academician of the Russian Academy of Sciences, and in 1912 he was given an honorary
+doctorate at Cambridge University. He held many other
+honorary memberships of various scientific societies
+abroad. Finally, upon the recommendation of the Medical Academy of Paris, he was awarded the Order of
+the Legion of Honor (1915).
+After the Russian Revolution, a special government
+decree signed by Lenin on January 24, 1921, noted
+“the outstanding scientific services of Academician I. P.
+Pavlov, which are of enormous significance to the
+working class of the whole world.”
+The Communist Party and the Soviet government
+gave Pavlov and his collaborators unlimited scope for
+scientific research and built him a laboratory. Pavlov
+summarized his discoveries in his book, Conditioned
+Reflexes. Pavlov died in Leningrad on February 27,
+1936.
+
+262
+
+pedigree
+
+male
+
+affected male
+
+deceased male
+
+female
+
+affected female
+
+deceased female
+
+A simplified diagram of a family’s genealogy that shows family members’ relationships to each other and how a particular trait or
+disease has been inherited. (Courtesy Darryl Leja, NHGRI, National Institutes of Health)
+
+pedigree
+
+The line of descent; a documented list or
+table of ancestors, as in a genealogical record of an animal or person.
+
+pelagic zone The ocean is divided into zones. The
+whole mass of water is called the pelagic. This is divided into two major subzones: the neritic zone, which
+covers all water to a depth of 600 feet, and the oceanic
+zone, which covers all water below 600 feet. The
+oceanic zone is further divided into subzones. The
+mesopelagic (semidark waters) covers the depths from
+650 feet to 3,200 feet, which is the middle layer
+between the upper (sunlit 650 feet) epipelagic and the
+lower (cold and dark) bathypelagic.
+
+peptidoglycan
+
+A thick, rigid-layer, cross-linked
+polysaccharide-peptide complex that is found in the
+walls of bacteria. It is composed of an overlapping
+lattice of two sugars, N-acetyl glucosamine (NAG)
+and N-acetyl muramic acid (NAM), that are crosslinked by amino acid bridges that are found only in
+the cell walls of bacteria. This elaborate, covalently
+cross-linked structure provides great strength of the
+cell wall.
+
+peptidomimetic A compound containing nonpep-
+
+peptide bond The bond that links amino acids
+
+tidic structural elements that is capable of mimicking or
+antagonizing the biological action(s) of a natural parent peptide. A peptidomimetic no longer has classical
+peptide characteristics, such as enzymatically scissille
+peptidic bonds.
+See also PEPTOID.
+
+together. Created by a condensation reaction between
+the alpha-amino group of one amino acid and the
+alpha-carboxyl group of another amino acid; a covalent bond.
+
+peptoid A PEPTIDOMIMETIC that results from the
+oligomeric assembly of N-substituted glycines.
+
+peripheral nervous system 263
+
+perception The brain’s interpretation of a sensory
+stimulus; conscious mental awareness.
+
+perennial A plant that lives through many seasons,
+such as a tree.
+
+pericycle Plant cells just inside the endodermis of the
+root that remain meristematic, allowing new lateral
+roots to grow (only the pericycle cells nearest the internal xylem poles perform this function). Located between
+the endodermis and phloem. One of four outer layers of
+the root (the others being epidermis, cortex, endodermis)
+that surround the vascular tissue in the middle of a root.
+
+periderm Secondary tissue produced by the cork
+cambium that, when mature, is made up of dead cells
+(called cork) that are composed of a waterproof substance called suberin. Acts as a protective shield against
+water loss, extreme temperatures, and as a pathogen
+barrier. Usually called bark.
+
+peripheral nervous system
+
+Part of the nervous
+system that consists of (a) sensory neurons composed
+of stimulus receptors that notify the central nervous
+system that stimuli have occurred and (b) motor
+neurons, called effectors, that travel from the central
+nervous system to make muscles and glands react.
+The peripheral nervous system is subdivided into the
+
+growing polypeptide
+chain of amino acids
+
+amino acid
+
+tRNA
+peptide bond
+
+anti-codon
+codon
+mRNA
+
+translation
+
+ribosome
+
+Two or more amino acids joined by a peptide bond. (Courtesy Darryl Leja, NHGRI, National Institutes of Health)
+
+264
+
+periplasm
+
+sensory-somatic nervous system and the autonomic
+nervous system.
+
+periplasm The fluid occupying the space between the
+inside and outside cellular membranes of bacteria.
+
+peristalsis Involuntary rhythmic waves or movements of longitudinal and circular muscles in the digestive tract (stomach, intestines, esophagus) in short or
+long duration.
+peroxidase A heme protein (donor: hydrogen peroxide OXIDOREDUCTASE, EC class 1.11.1) that catalyzes
+the one-electron oxidation of a SUBSTRATE by dihydrogen peroxide. Substrates for different peroxidases
+include various organic compounds, CYTOCHROME-c,
+halides, and Mn2+.
+See also EC NOMENCLATURE FOR ENZYMES.
+peroxisome A single-membrane enzyme-containing
+organelle present in most eukaryotic cells. The peroxisome is involved in metabolic processes such as the
+ß-oxidation of long- and very-long-chain fatty acids,
+bile acid synthesis, cholesterol synthesis, plasmalogen
+synthesis, amino acid metabolism, and purine
+metabolism.
+petiole A leaf stalk that attaches to the stem.
+
+Scanning electron micrograph (SEM) of a macrophage, a white
+blood cell (upper right), engulfing a protozoan, Leishmania mexicana (lower left). This parasitic protozoan causes the disease
+leishmaniasis. Here, the macrophage has extended part of its body
+to surround and capture the Leishmania. This process is called
+phagocytosis. Leishmaniasis is transmitted by the bites of infected
+sandflies, causing a skin ulcer at the site of the bite. The more
+serious form, kala-azar, can be fatal. Macrophages are part of the
+immune system that keep the body free of invading organisms.
+Magnification unknown. (Courtesy © Science Photo
+Library/Photo Researchers, Inc.)
+
+phagocytosis The act of ingestion and digestion of
+
+POTENCY of the EUTOMER.
+
+microorganisms, insoluble particles, damaged or dead
+host cells, and cell debris by specific types of cells
+called phagocytes (e.g., macrophages, neutrophils); a
+form of endocytosis.
+See also ENDOCYTOSIS.
+
+phage (bacteriophage) A type of virus that attacks
+
+pharmacokinetics The study of absorption, distri-
+
+bacteria.
+See also BACTERIA.
+
+bution, METABOLISM, and excretion (ADME) of bioactive compounds in a higher organism.
+See also DRUG DISPOSITION.
+
+Pfeiffer’s rule States that in a series of chiral compounds the EUDISMIC RATIO increases with increasing
+
+phagocyte A cell that is able to ingest, and often to
+digest, large particles such as bacteria and dead tissue
+cells.
+
+pharmacophore (pharmacophoric pattern)
+The
+ensemble of steric and electronic features that is neces-
+
+phospholipase A
+sary to ensure the optimal supramolecular interactions
+with a specific biological target structure and to trigger
+(or to block) its biological response.
+A pharmacophore does not represent a real
+molecule or a real association of functional groups
+but, rather, is a purely abstract concept that accounts
+for the common molecular interaction capacities of a
+group of compounds toward their target structure.
+The pharmacophore can be considered as the largest
+common denominator shared by a set of active
+molecules. This definition discards a misuse often
+found in the MEDICINAL CHEMISTRY literature, which
+consists of naming as pharmacophores simple chemical functionalities such as guanidines, sulfonamides,
+or dihydroimidazoles (formerly imidazolines), or typical structural skeletons such as flavones, phenothiazines, prostaglandins, or steroids.
+
+265
+
+represented a nonphylogenetic approach to biological
+classification.
+
+phenotype The outward observable features, functions, or behaviors of an organism, based on the coding
+of the genotype.
+See also GENOTYPE.
+
+pheromone A volatile chemical secreted and sent
+externally by an organism to send information to members of the same species via olfactory senses that induce
+a physiological or behavioral response, such as sexual
+attraction.
+
+phloem The principal food-conducting living tissue
+pharmacophoric descriptors Used to define a
+PHARMACOPHORE, including H-bonding and hydropho-
+
+bic and electrostatic interaction sites, defined by atoms,
+ring centers, and virtual points.
+
+pharynx A short section of fibromuscular tube that
+is the common opening for the digestive and respiratory systems. Located in the throat at the convergence
+of the nasal passage and oral cavity it opens to the
+larynx (respiratory system) and the esophagus (digestive system). Composed of three parts: the nasopharynx (behind the nose and above the soft palate;
+tonsils), the oropharynx (back of the mouth and soft
+palate, tonsils, and posterior third of the tongue wall
+of the throat), and the hypopharynx or laryngopharynx (lower part of the throat behind the larynx and
+above the esophagus). The pharynx receives air from
+the nasal cavity, while air, food, and water enter from
+the mouth.
+
+phenetics (numerical taxonomy) A former school of
+taxonomy that classified organisms on the basis of
+overall morphological or genetic similarity that
+involved observable similarities and differences without considering whether or not the organisms were
+related. It involved clustering groups into types and
+
+of vascular plants; one of the vascular tissues in plants,
+the other being the xylem, that make up the vascular
+bundle. Composed of food-conducting sieve elements:
+sieve cells and sieve-tube members. Sieve cells are found
+in gymnosperms, while angiosperms have sieve-tube
+members.
+See also XYLEM.
+
+phosphatase An ENZYME that catalyzes the hydrolysis
+of orthophosphoric monoesters. Alkaline phosphatases
+(EC 3.1.3.1) have an optimum pH above 7 and are zinccontaining proteins. Acid phosphatases (EC 3.1.3.2)
+have an optimum pH below 7, and some of these contain a dinuclear center of iron, or iron and zinc.
+See also EC NOMENCLATURE FOR ENZYMES;
+NUCLEARITY.
+
+phosphate group Oxygenated phosphorus (–PO4)
+that is attached to a carbon chain; important in energy
+transfer from ATP in cell signal transduction, the biochemical communication from one part of the cell to
+another; also part of a DNA nucleotide.
+
+phospholipase A (phosphatide acylhydrolase) Catalyzes the hydrolysis of one of the acyl groups of phosphoglycerides or glycerophosphatidates. Phospholipase
+
+266
+
+phospholipases
+
+A1 hydrolyzes the acyl group attached to the 1-position, while phospholipase A2 hydrolyzes the acyl group
+attached to the 2-position.
+
+phospholipases A class of enzymes that catalyze the
+hydrolysis of phosphoglycerides or glycerophosphatidates.
+
+phospholipids The main component of cell walls; an
+amphiphilic molecule (lipid). A glycerol skeleton is
+attached to two fatty acids and a phosphate group, and
+onto the phosphate is attached one of three nitrogen
+groups, so both phosphate and nitrogen groups make
+the “polar head” larger and more polar. The phosphate
+part of the molecule is water soluble, while the fatty
+acid chains are fat soluble. The phospholipids have a
+polar hydrophilic head (phosphate) and nonpolar
+hydrophobic tail (fatty acids). When in water, phospholipids sort into spherical bilayers; the phosphate groups
+point to the cell exterior and interior, while the fatty
+acid groups point to the interior of the membrane.
+Examples include lecithin, cephalin and sphingomyelin, phosphatidic acid, plasmalogen. Two types
+of phospholipids exist: glycerophospholipid and sphingosyl phosphatide. A synthetic phospholipid,
+alkylphosphocholine, has been used in biological and
+therapeutic areas.
+Structurally, phospholipids are similar to triglycerides, except that a phosphate group replaces one of
+the fatty acids.
+
+phosphorylation A process involving the transfer
+of a phosphate group (catalyzed by ENZYMEs) from
+a donor to a suitable acceptor; in general, an ester linkage is formed, for example: ATP + alcohol ➔ ADP +
+phosphate ester
+
+photoautotroph An organism that uses sunlight to
+provide energy and uses carbon dioxide as the chief
+source of carbon, such as photosynthetic bacteria,
+cyanobacteria, algae. Green plants are photoautotrophs.
+
+photoheterotroph Like photoautotrophs, any organism that uses light as a source of energy but must use
+organic compounds as a source of carbon, for example,
+green and purple nonsulfur bacteria.
+
+photolysis A light-induced bond cleavage. The term is
+often used incorrectly to describe irradiation of a sample.
+
+photon Name given to a quantum or packet of energy emitted in the form of electromagnetic radiation. A
+particle of light and gamma and X rays are examples.
+
+photoperiodism The physiological response to
+length of day and night in a 24-hour period, such as
+the flowering or budding in plants.
+
+photophosphorylation The process of creating
+adenosine 5-triphosphate (ATP) from ADP and phosphate by using the energy of the sun. Takes place in the
+thylakoid membrane of chloroplasts.
+
+photorespiration A process that decreases photosynthesis and occurs when carbon dioxide levels are
+low inside a plant’s leaves; a process that uses oxygen,
+releases carbon dioxide, and generates no ATP in the
+process. Occurs on hot days when oxygen concentrations in leaves exceed carbon dioxide levels due to
+closed stomata.
+
+photic zone The upper layer within bodies of water,
+reaching down to about 200 meters, where sunlight
+penetrates and promotes the production of photosynthesis; the richest and most diverse area of the ocean. A
+region where photosynthetic floating creatures (phytoplankton) are primary producers as well as a major
+food source. The littoral zone and much of the sublittoral zone fall within the photic zone.
+
+photosynthesis A metabolic process in plants and
+certain bacteria that uses light energy absorbed by
+CHLOROPHYLL and other photosynthetic pigments for
+the reduction of CO2, followed by the formation of
+organic compounds.
+See also METABOLISM; PHOTOSYSTEM.
+
+pineal gland
+
+photosystem A membrane-bound protein complex
+in plants and photosynthetic bacteria, responsible for
+light harvesting and primary electron transfer. Comprises light-harvesting pigments such as CHLOROPHYLL;
+a primary electron-transfer center and a secondary
+electron carrier. In green-plant photosynthesis, photosystem I transfers electrons from PLASTOCYANIN to
+a [2FE-2S] FERREDOXIN and contains IRON-SULFUR
+PROTEINS. Photosystem II transfers electrons from the
+OXYGEN-EVOLVING COMPLEX to plastoquinone and
+contains an iron center.
+See also PHOTOSYNTHESIS.
+
+phototropism Growth movement by plants that is
+induced by light. If growth is toward the light source it
+is called positive phototropism; if it is away from the
+source it is termed negative phototropism.
+
+pH scale The concentration of hydrogen ions in a
+solution, based on a scale from 0 to 14. Low pH corresponds to high hydrogen ion concentration, and high
+pH refers to low hydrogen concentration. A substance
+added to water that increases the concentration of
+hydrogen ions (i.e., lowers the pH) is called an acid,
+while a substance that reduces the concentration of
+hydrogen ions (i.e., raises the pH) is called a base. Acid
+in the stomach has a pH of 1, while a liquid drainer
+has a pH of 14. Pure water is neutral with a pH of 7.
+Compounds called buffers can be added to a solution
+that will resist pH changes when an acid or base is
+added.
+See also ACID; BASE.
+
+267
+
+that would otherwise infect them; e.g., pisatin (produced by peas), phaseollin (produced by beans [Phaseolus]), camalexin (produced by Arabidopsis thaliana),
+resveratrol (grapes).
+
+phytochelatin A peptide of higher plants consisting
+of polymers of 2–11 glutathione (γ, glutamyl, cysteinyl,
+glycine) groups, which binds heavy metals.
+
+phytochrome (red-light-sensitive system) Photoreceptor proteins that regulate light-dependent growth
+processes; absorbs red and far-red light in a reversible
+system; one of the two light-sensing systems involved
+in photoperiodism and photomorphogenesis. Plant
+responses regulated by phytochrome include
+photoperiodic induction of flowering, chloroplast
+development (minus chlorophyll synthesis), leaf
+senescence, leaf abscission, seed germination, and
+flower induction.
+
+picket-fence porphyrin A PORPHYRIN with a protective enclosure for binding oxygen at one side of the
+ring that is used to mimic the dioxygen-carrying properties of the HEME group.
+See also BIOMIMETIC.
+
+pilus A hairlike projection, composed of a protein
+pilin and found on the surface of certain gram-negative
+bacteria, that functions to adhere to carbohydrate
+receptors on host cells. Specialized sex pili conjugate
+with other bacteria to transfer DNA. Also called fimbriae.
+
+phylogeny The evolutionary tree that connects a
+group of organisms.
+
+phylum A taxonomic category between kingdom
+and class.
+See also TAXON.
+
+phytoalexin A toxic substance that acts like an
+antibiotic that is produced by plants to inhibit or kill
+the growth of microorganisms, such as certain fungi
+
+pineal gland
+(pineal body; epiphysis) A small
+endocrine gland shaped like a pine cone and located in
+the middle of the brain. It functions as a regulator of the
+biological clock. At night, the hormone serotonin converts into melatonin (n-acetyl-5-methoxy-tryptamine
+[NA-5-MT]) by enzymatic interaction. Melatonin is a
+neurotransmitter and neurohormone.
+The pineal helps to regulate the function of all
+organs of the endocrine system in the body (pituitary
+gland, thyroid + parathyroid glands, thymus, pancreas,
+
+268
+
+pinocytosis
+
+and ovaries/testes) that secrete their hormones to the
+blood. The pituitary gland stimulates the secretion of
+these hormones, but the pineal gland stops it via melatonin. If there is too much hormone, the pineal releases
+melatonin to counteract; too much stress in the body,
+serotonin triggers the release of adrenaline. The pineal
+is also sensitive to light, and it releases melatonin at
+night and is inhibited during the day.
+New studies regarding the effect of electromagnetic
+frequency (EMF) on the body (from cell phones, high
+voltage lines, etc.) also relates to the pineal gland,
+which is sensitive to EMF and seems to suppress the
+activity of the pineal gland by reducing melatonin production.
+The pineal gland is suspected to play a role in a
+number of problems including cancer, sexual dysfunction, hypertension, and the decline in melatonin has
+been suggested to be a trigger for the aging process.
+
+placebo An inert substance or dosage form that is
+identical in appearance, flavor, and odor to the active
+substance or dosage form. It is used as a negative control in a BIOASSAY or in a clinical study.
+
+placenta A structure that develops in the uterus during pregnancy that provides a blood supply and nutrients for the fetus and eliminates waste; formed from
+the uterine lining and embryonic membranes. In
+humans, it is also referred to as the afterbirth because it
+is ejected after the baby in a normal vaginal birth. If the
+placenta is abnormally low in the uterus and covering
+the uterus, a pregnancy-related condition called placenta praevia occurs and usually necessitates delivery by a
+cesarean section.
+
+placental mammal Any mammals that bear their
+pinocytosis An active transport process by which
+liquids or very small particles are ingested into the cell
+by endocytosis. The cytoplasmic membrane invaginates
+(forms “pockets”), fills with liquid or material, and
+pinches off into a pinocytic vesicle or vacuole that can
+then be transported.
+
+pith The core of plant stems; location of vascular systems containing parenchyma cells and ground tissue.
+Also to kill by severing the spinal cord.
+
+young live and are nourished before birth in the mother’s uterus through a placenta. There are about 4,000
+species, from bats to cats to humans.
+
+placoderm A member of an extinct class of early
+hinged-jaw fishlike vertebrates covered with a tough
+outer body armor of bony plates with paired fins; lived
+during the Silurian and Devonian periods (438 to 360
+million years ago). Examples include the antiarchs and
+dinichthyids.
+
+plankton
+pituitary gland A two-lobed, pea-size gland at the
+base of the brain and attached to the hypothalamus
+that controls the endocrine system. The major divisions
+of the gland are the anterior lobe, or adenohypophysis,
+and the posterior lobe, the neurohypophysis. Each lobe
+produces hormones. The anterior lobe produces
+growth hormone, thyroid-stimulating hormone,
+adrenocorticotropic hormone, prolactin, luteinizing
+hormone (LH), and follicle-stimulating hormone
+(FSH), the last two called gonadotropins because they
+stimulate the gonads. The posterior lobe releases antidiuretic hormone (vasopressin) and oxytocin. These
+hormones regulate many body functions from growth
+to birth contractions.
+
+Plankton includes mostly small-sized
+plants called phytoplankton (e.g., diatoms) and animals called zooplankton (e.g., radiolarians) that drift
+and float along with the tides and currents of water
+bodies. Their name comes from the Greek meaning
+“drifter” or “wanderer.” Phytoplankton produce their
+own food by photosynthesis and are primary producers and food supply for a host of other organisms.
+Plankton are also an oxygen producer, generating
+according to some estimates as much as 80 percent of
+the Earth’s oxygen supply.
+
+planula The free-swimming, flat, ciliated larvae of
+the coelenterates.
+
+pleated sheet
+
+269
+
+plasma In biology, this term has the following three
+
+plasmolysis A process caused by diffusion when the
+
+meanings:
+
+cell membrane shrinks away from its cell wall, with
+the resulting vacuole and cytoplasm shrinking due to
+the presence of a foreign material, like salt, becoming
+too abundant; water is drawn from the cell into the
+extracellular area, and the cell becomes flaccid after
+losing its internal turgor.
+
+1. Fluid component of blood in which the blood cells
+and platelets are suspended (blood plasma). Note
+the distinction between plasma, which describes a
+part of the blood (the fluid part of blood, outside
+the blood cells), and serum, which describes a fraction derived from blood by a manipulation (the fluid
+that separates when blood coagulates).
+2. Fluid component of semen produced by the accessory glands, the seminal vesicles, the prostate, and the
+bulbourethral gland.
+3. Cell substance outside the nucleus (CYTOPLASM).
+
+plasma cell An antibody-producing B cell that has
+reached the end of its differentiation pathway. B cells
+are white blood cells that develop from B stem cells
+into plasma cells that produce immunoglobulins (antibodies).
+
+plastid A type of plant cytoplasmic organelle that
+develops from a precursor small and colorless undifferentiated organelle, the proplastid. During cell differentiation, proplastids differentiate into particular plastid
+types according to the type of cell in which they are
+located in response to the particular metabolic demands.
+Plastids are essential components for plant cell function.
+Plastids develop into specialized functional types.
+They divide by binary fission or budding. Several types
+of plastids exist: amyloplast or leucoplast (starch synthesis and storage), chloroplast (photosynthesis), chromoplast (plant color), etioplast (night plants, can
+develop chloroplasts), proteoplast or proteinoplast
+(storage), elaioplast (oil storage).
+
+plasma membrane An interface and permeabilitylimiting membrane composed of lipids and proteins
+that act as a selective barrier for the cell’s interior cytoplasm.
+
+plastocyanin An ELECTRON TRANSFER PROTEIN, containing a TYPE 1 COPPER site, involved in plant and
+cyanobacterial PHOTOSYNTHESIS, which transfers electrons to PHOTOSYSTEM I.
+
+plasmid An extrachromosomal
+
+GENETIC element
+consisting generally of circular double-stranded DNA,
+which can replicate independently of chromosomal
+DNA. R plasmids are responsible for the mutual transfer of antibiotic resistance among microbes. Plasmids
+are used as vectors for CLONING DNA in bacteria or
+yeast host cells.
+See also CLONING VECTOR.
+
+platelet (thrombocyte) Disk-shaped, colorless blood
+cells produced by the bone marrow (from megakaryocytes); contains numerous proinflammatory mediators
+and functions to stop bleeding and allow damaged
+areas to clot. A normal platelet count is
+150,000–400,000 mm3 (millimeters cubed).
+See also BLOOD.
+
+plasmodesma Living bridges between cell walls;
+small tubes or openings lined with plasma membrane
+between cell walls that connect each cell to one another
+and are believed to allow molecules to pass through.
+
+platelet-activating factor (PAF) A cytokine mediator of immediate hypersensitivity, perhaps even the
+most important, which produces inflammation.
+
+plasmogamy A process of cytoplasm fusion between
+two cells; the first step in syngamy (sexual reproduction).
+
+pleated sheet (beta pleated sheet) One type of several secondary structures, the three-dimensional arrange-
+
+270
+
+pleiotropy
+
+ments (folding, twisting, coiling) of polypeptide chains
+in a protein. They can be in the form of a helix, random coil, or pleated sheet; linked by hydrogen bonds in
+the peptide backbone; sheets are formed when the
+polypeptide chains fold back and forth, or when two
+parts are parallel to each other and bonded; also called
+the beta pleated sheet.
+
+pleiotropy The ability of a single gene to affect many
+phenotypic traits. Jonathan Hodgkin from the MRC
+Laboratory of Molecular Biology, in Cambridge, United Kingdom, has characterized several types of
+pleiotropy:
+Artefactual Adjacent but functionally unrelated genes
+affected by the same mutation, e.g., claret.
+Secondary Simple primary biochemical disorder leading to complex final phenotype, e.g., phenylketonurea.
+Adoptive One gene product used for quite different
+chemical purposes in different tissues, e.g., e-crystallin.
+Parsimonious One gene product used for identical
+chemical purposes in multiple pathways, e.g., gpb-1.
+Opportunistic One gene product playing a secondary
+role in addition to its main function, e.g., sisB/
+AS-C.
+Combinatorial One gene product employed in various ways, and with distinct properties, depending on
+its different protein partners, e.g., unc-86.
+Unifying One gene, or cluster of adjacent genes,
+encoding multiple chemical activities that support a
+common biological function, e.g., cha-1 unc-17.
+
+plesiomorphic character The ancestral character of
+a homologue; the descendant character is termed the
+apomorphic character. Two characters in two taxa are
+homologues if they are the same as the character that is
+found in the ancestry of the two taxa, or if they have
+characters that have an ancestor/descendant relationship described as preexisting or novel (plesiomorphic
+and apomorphic character).
+All taxa are mixtures of ancestral and derived characters. Ancestral character states are those similar to
+the remote ancestor, while derived characters are those
+that have undergone recent change. Taxa can show
+
+either the ancestral (or plesiomorphic) character state
+or the derived (apomorphic) character state for a particular character.
+
+pluripotent stem cell (stem cell) Primitive blood
+cells found in the bone marrow, circulating bloodstream, and umbilical cord that are capable of reproducing and differentiating to make all varieties of
+mature blood cells (white blood cells, red blood cells,
+and platelets). This means that all blood cells originate
+from this single type of cell. Pluripotent stem cells are
+usually referred to as stem cells.
+
+pneumatophore (breathing roots) A specialized root
+structure that has numerous pores or lenticels over its
+surface, allowing gas exchange, and that grows up into
+the air, e.g., mangroves.
+
+pocosin A swamp on the coastal plain of the southeastern United States.
+
+poikilotherm An organism (e.g., fish or reptile)
+whose body temperature varies or fluctuates with the
+temperature of its surroundings; an ectotherm.
+
+point mutation When the base sequence of a codon
+is permanently changed. Four types exist:
+Missense A change in base sequence converts a codon
+for one amino acid to a codon for a different amino
+acid.
+Nonsense A codon for a specific amino acid is
+converted to a chain-terminating codon.
+Silent Conversion of a codon for an amino acid to
+another codon that specifies the same amino acid.
+Frameshift A nucleotide is deleted or added to the
+coding portion of a gene.
+
+poison plants (poison ivy; poison oak; poison sumac)
+The poison ivy plant is known as Toxicodendron radicans in the eastern United States and T. rydbergii in
+the midwestern United States. Historically it has been
+
+polydentate
+called Rhus toxicodendron. Western poison oak is
+known as Toxicodendron diversilobum.
+These plants can cause a skin reaction. No reaction
+usually occurs the first time the skin is exposed to the
+plant. Subsequent contact with the plant or plant resin,
+however, can result in an allergic skin reaction that
+usually appears seven to 14 days after contact. Subsequent contact results in a more rapid reaction, usually
+within two to five days postcontact. The severity of the
+reaction is related to the amount of plant material that
+comes in contact with the skin, as well as to the degree
+of allergic sensitivity of the individual. The allergen
+(irritant from the plant) is often transferred from the
+hands or clothing to other parts of the body.
+The poison ivy plant and its relatives are common
+throughout the United States. Poison ivy leaves are coated with a mixture of chemicals called urushiol. When
+people get urushiol on their skin, it causes allergic contact dermatitis. The body’s immune system treats urushiol as foreign and attacks the complex of urushiol
+derivatives with skin proteins. The irony is that urushiol,
+in the absence of the immune attack, would be harmless.
+Poison ivy can affect two out of three Americans,
+and of these, 15 percent may have severe allergic reactions that require medical treatment. Millions of Americans yearly seek remedies for the irritation caused by
+poison ivy, oak, and sumac.

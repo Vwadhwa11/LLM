@@ -1,0 +1,1304 @@
+Encyclopedia of Biology (Don Rittner & Timothy L. McCabe) — Part 18 of 21
+Subject: Biology | Reference encyclopedia entries A–Z
+
+magnetically coupled dinuclear copper unit (TYPE 3-like
+site) that oxygenates the tyrosine group to catechol and
+further oxidizes this to the quinone.
+See also FERROMAGNETIC; NUCLEARITY.
+
+type 1,2,3 copper
+
+Different classes of copper-
+
+tyrosine kinase (PTKs) Protein enzymes that modu-
+
+BINDING SITEs in proteins, classified by their spectro-
+
+late a wide variety of cellular events, including differentiation, growth, metabolism, and apoptosis. Protein
+kinases add phosphate groups to proteins. Enzymes
+that add phosphate groups to tyrosine residues are
+called protein tyrosine kinases. These enzymes have
+important roles in signal transduction and regulation of
+cell growth, and their activity is regulated by a set of
+molecules called protein tyrosine phosphatases that
+remove the phosphate from the tyrosine residues. A
+tyrosine kinase is an enzyme that specifically phosphorylates (attach phosphate groups to) tyrosine residues
+in proteins and are critical in T- and B-cell activation.
+
+scopic properties as Cu(II). In type 1, or BLUE COPPER
+centers, the copper is coordinated to at least two imidazole nitrogens from histidine and one sulfur from
+cysteine. They are characterized by small copper
+HYPERFINE couplings and a strong visible absorption
+in the Cu(II) state. In type 2, or non-blue copper
+sites, the copper is mainly bound to imidazole nitrogens from histidine. Type 3 copper centers comprise
+two spin-coupled copper ions bound to imidazole
+nitrogens.
+See also COORDINATION.
+
+type species Refers to a species that was selected as
+the representative of a genus.
+
+type specimen The actual specimen from which a
+new species is named. If the original author does not
+designate an individual, a single specimen from the
+original series can be selected as the lectotype.
+
+tyrosinase A copper protein containing an antiferro-
+
+tyrosine kinase receptor Proteins found in the plasma membrane of the cell that can phosphorylate
+(attach phosphate groups to) on a tyrosine residue in a
+protein. Insulin is an example of a hormone whose
+receptor is a tyrosine kinase. Following binding of the
+hormone, the receptor undergoes a conformational
+change, phosphorylates itself, then phosphorylates a
+variety of intracellular targets.
+
+U
+ubiquitous Existing or having presence everywhere
+
+but not all of them have beneficial results. There are
+five major fatty acids types: saturated (SAFA), unsaturated (UFA), monounsaturated (MUFA), polyunsaturated (PUFA), and essential (EFA).
+An unsaturated fatty acid is a long-chain carboxylic acid that contains one or more carbon
+C=C double bonds. They occur when all of the
+carbons in a chemical chain are not saturated with
+hydrogen, so that the fat molecule contains one or
+more double bonds and produces a fat that is fluid at
+room temperature.
+There are three types of unsaturated fatty acids:
+monounsaturates such as oleic acid found in olive and
+sesame oils that contain one double bond; polyunsaturated fats such as corn, soybean, and sunflower oils
+that contain more than one double bond; and essential
+fatty acids (EFA) that, while they cannot be created in
+the body, are important. EFAs include linoleic acid
+(LA) and alpha-linolenic acid (LNA).
+The double bonds in a molecule of an unsaturated
+fatty acid can be found in two forms known as cis and
+trans.
+Cis double bonds produce a kink, or a bend of
+about 30 degrees for each double bond into the backbone and can flip over to the trans form under high
+temperatures. Trans double bonds allow the molecule
+to lie in a straight line. However, the human body cannot convert the trans form into nutrients and thus cannot activate the metabolic activities required to convert
+to the active cis forms. This can lead to a deficiency in
+essential fatty acids. The more double bonds, and
+
+at the same time. For example, ribonuclease, an enzyme
+that degrades RNA, is ubiquitous in living organisms.
+
+ultimate causation An explanation for why a behavior has evolved and its context within the environment.
+Identifies the evolutionary factors responsible for the
+behavior and its purpose within a biological system.
+
+ultrasound The use of sound with a frequency higher than 20,000 Hz. Used to obtain images for medical
+diagnostic purposes, especially during pregnancy.
+
+umwelt The total sensory and perceptual world of
+an animal.
+
+uniformitarianism A doctrine that states that current
+geological and biological processes, occurring at the same
+rates and in the same manner observed today, account
+for all of Earth’s geological and biological features. “The
+present is the key to the past.” The doctrine of uniformitarianism was advanced by James Hutton (1726–97) in
+his publication, Theory of the Earth (1785).
+
+unsaturated fatty acids Fatty acids are the essential
+building blocks of all fats in our food supply and body,
+333
+
+334
+
+urea
+
+therefore the more kinks, the more beneficial it is to
+human health. The kinks, by completely changing the
+physical and chemical properties, allow it to form
+essential protein associations more easily, disperse
+more saturated fatty acids, and interact with water or
+blood.
+See also SATURATED FATTY ACID.
+
+urea A nitrogen-containing waste product; a result of
+the normal breakdown of protein in the liver in mammals. It is created in liver cells from ammonia and carbon dioxide, and carried via the bloodstream to the
+kidneys, where it is excreted in the urine along with
+nitrogen. Urea accumulates in the body of people with
+renal failure. Urea is also a synthetic source of nitrogen
+made from natural gas.
+
+urease A nickel ENZYME, urea amidohydrolase, that
+catalyzes the HYDROLYSIS of urea to ammonia and carbon dioxide. The ACTIVE SITE comprises two Ni(II) ions
+bridged by a carbamate.
+
+ureter Tubes, about eight to 12 inches in length, that
+run from the kidney to the bladder on each side and
+carry urine from the kidneys to the bladder.
+
+urethra A narrow tube or canal that carries urine
+from the bladder, and semen from the prostrate and
+other sex glands, out via the tip of the penis to the outside of the body.
+
+uric acid The end results of urine breakdown, a
+product of protein metabolism, which is the major
+form of excreting metabolic nitrogen out of the body.
+Too much uric acid in the blood and its salts in joints
+lead to gout, which causes pain and swelling in the
+joints. When urine contains too much uric acid, “kidney” or uric acid stones can develop.
+
+urochordate A chordate (organism having a notochord at some stage of development) without a back-
+
+Colored scanning electron micrograph (SEM) of crystals of calcium carbonate on the surface of an otolith, found in the utricle. An
+otolith or otoconium is a calcified stone that is found in the otolith
+organs of the inner ear. They are attached to sensory hairs, and,
+when the head tilts, the stones’ movements cause nerve impulses
+that allow a sense of balance and orientation to be maintained. In
+humans, otoconia range from 3 to 30 microns (millionths of a
+meter) across. Magnification unknown. (Courtesy © Susumu
+Nishinaga/Photo Researchers, Inc.)
+
+bone, also called a tunicate or sea squirt; a sessile
+marine animal composed of a sack with two siphons in
+which water enters and exits, filtered inside by the
+sack-shaped body.
+
+urticating The act of causing itching or burning sensation to the skin or eyes as a result of being inflicted
+by the entry of poison-filled spines (tips often break
+off) or setae that contain venom capable of causing
+pain and irritation. Found on the abdomen of tarantulas, some caterpillars, and the Urticaceae, plants of the
+nettle family.
+
+utricle
+
+uterus A pear-shaped hollow female reproductive
+organ in the pelvis area, at the top of the vagina, where
+eggs are fertilized and/or development of the young
+occurs.
+
+utricle The larger of two membranous sacs (the other
+is the saccule) within the vestibule, the cavity at the
+
+335
+
+entrance to the bony labyrinth of the inner ear. The
+utricle contains receptors for balance and a macula that
+is responsive to linear acceleration. The macula is a
+group of hair cells residing in either the saccule or the
+utricle and covered with gelatinous material containing
+otoliths, which are small granules of calcium carbonate. The ear’s semicircular canals lead to and from the
+utricle.
+
+V
+vaccination Injection of a killed or weakened infec-
+
+vacuole A large membrane-bound, fluid-filled space
+
+tious organism (virus, bacterium) in order to prevent
+the disease. Vaccinations are administered via needles,
+orally, or by aerosol spray.
+
+within a cell. In plant cells, there usually is a single
+large vacuole filling most of the cell’s volume, which
+helps maintain the shape of the cells. Vacuoles can contain food, gas, ingested bacteria, and other debris. In
+species such as the paramecium, two vacuoles are
+important: the contractile vacuole is used in osmoregulation, which is the removal of excess water; the food
+vacuole contains recently ingested food, where it eventually combines or fuses with the cell’s lysosomes,
+which contain enzymes for digestion.
+
+vaccine A preparation that stimulates an immune
+response in the body that can prevent an infection or
+create resistance to an infection or disease. Vaccines are
+administered via needles, orally, or by aerosol spray.
+There are several types of vaccines, ranging from
+monovalent types that contain only one antigen to
+combinational vaccines where several antigens are combined into one. Vaccines can be live or attenuated, i.e.,
+a weakened strain, to induce the immune response
+while bypassing the severe effects of the disease. Common vaccines include measles, mumps, polio, and others. A live-vector vaccine uses a nondisease virus or
+bacterium to deliver a foreign substance to develop
+immunity. An inactive vaccine contains dead viruses or
+bacteria and cannot cause disease but will trigger a
+response.
+There are acellular vaccines that contain only a
+partial amount of cellular material; DNA vaccines
+that inject genes with coding for a specific antigen
+protein; bacterial vaccines that use bacteria; intracellular vaccines within a cell; and conjugate vaccines
+that are made with polysaccharide (carbohydrate)
+antigens bound to proteins to improve the effect of
+immunity.
+
+vagility Free to move about, ability to move or
+migrate. A vagile species is one whose distribution can
+vary widely from year to year.
+
+valence shell Valence electrons are the electrons
+located in the outermost, highest energy orbits or
+“shell” of an atom. The “shell” is more of a field
+density and indicates the region where the electrons are
+located. The valence electrons determine the chemical
+properties of an element, since it is these valence electrons that are gained or lost during a chemical reaction.
+
+van der Waals forces Weak forces, such as seen in
+hydrogen bonding, that contribute to intermolecular
+bonding.
+
+337
+
+338
+
+vascular cambium
+
+vascular cambium A secondary meristem, i.e., a
+
+cent) of the native U.S. vascular plants are considered
+globally rare.
+Vascular plants first appear in the fossil record during the mid-Silurian period, about 410 million years
+ago. Rhyniophyta is the earliest known division of
+these plants, represented by several genera. Vascular is
+from Latin vasculum, meaning a vessel or duct.
+Nonvascular plants, like mosses and liverworts,
+have poorly developed fluid transportation systems.
+
+thin layer of undifferentiated plant cells that divide
+indefinitely, which gives rise to secondary xylem and
+phloem, leading to an increase in stem girth. Tissue
+external to the vascular cambium is bark.
+
+vascular plants
+
+The plant kingdom comprises
+algae, bryophytes, seedless vascular plants, and seed
+vascular plants (gymnosperms and angiosperms). Most
+of the familiar flora in the United States such as trees,
+shrubs, herbs, vines, grasses, ferns, and most other
+land plants belong to the Tracheophyta, or vascular
+plants.
+These plants have systems for transporting water,
+sugars, and nutrients and are differentiated into stems,
+leaves, and roots. They have an elaborate system of
+conducting cells, consisting of xylem, where water and
+minerals are transported, and phloem, where carbohydrates are transported. This method of rigid internal
+support enables them to stand and grow erect and distribute nutrients against gravity.
+There are about 17,000 species of vascular plants
+native to the United States, along with several thousand
+additional native subspecies, varieties, named natural
+hybrids, and about 5,000 exotic species known outside
+cultivation. More than 4,850 species (about 28 per-
+
+vascular system A network of specialized cells; the
+vascular tissue that transports water and nutrients from
+the roots throughout a plant’s body. In animals, it is a
+specialized network of vessels—arteries, veins, and capillaries—for the circulation of fluids throughout the
+body tissue of an animal.
+vascular tissue The collective name given to the
+xylem and phloem, both tissues that carry food, water,
+and minerals through the plant for the nourishment of
+the cells in vascular plants.
+vas deferens (sperm duct) The excretory duct or
+tube that carries sperm from the epididymis, a long
+coiled tube in which spermatozoa are stored, to the
+
+*Plant
+
+L ycopodophyta
+(clubmosses)
+Bryophyta
+
+Sphenophyta
+(horsetails)
+
+Filicinophyta
+(ferns)
+
+Cycadophyta
+(cycads)
+
+Ginkgophyta
+(ginkgo)
+
+Coniferophyta
+(conifers)
+
+gymnosperms
+Hepaticae
+(liverworts)
+
+Angiospermophyta
+(flowering plants)
+
+Musci
+(mosses)
+
+Monocotyledonae
+(e.g. grasses,
+orchids, lilies)
+
+Dicotyledonae
+(e.g. oak, rose,
+daisies)
+
+*Extinct and mostly extinct groups are excluded
+
+The plant kingdom comprises algae, bryophytes, seedless vascular plants, and seed vascular plants (gymnosperms and angiosperms).
+
+vertebrates
+ejaculatory duct and urethra. The tube connects the
+testes with the urethra and has thick muscles to move
+the sperm down the tract.
+See also SPERM.
+
+vector A vector can be a bacterium or virus that does
+not cause disease in humans. It is often used in genetically engineered vaccines to transport antigen-encoding
+genes into the body to initiate an immune response.
+Additionally, a vector can be an organism, usually an
+insect, that transmits an infectious agent to its alternate
+host. Examples are malaria, where the vector of the
+parasite is mosquitoes, and the hosts are humans.
+
+vegetative reproduction Asexual reproduction in
+plants from vegetative parts (stems, leaves, or roots) or
+from modified stems (bulbs, tubers, rhizomes, and
+stolons). There is no exchange of gametes, and unless
+mutations occur, each new generation of plants is
+genetically identical to the parent plant.
+
+339
+
+aorta. The tricuspid valve separates the right atrium and
+the right ventricle and prevents backflow from the ventricle to the atrium. The mitral valve separates the left atrium and the left ventricle and prevents backflow from the
+ventricle to the atrium. The aortic valve prevents backflow of blood from the aorta into the left ventricle.
+There are four brain ventricles. The right and left
+lateral ventricles lie within the cerebral cortex and connect with the very narrow third ventricle by way of
+openings called interventricular foramina. This third
+ventricle lies between the two halves of the thalamus
+and connects to the fourth ventricle via a long, thin
+tube called the cerebral aqueduct. The fourth ventricle
+lies in the hindbrain, under the cerebellum and dorsal
+to the pons and medulla.
+
+vernalization A required chilling period leading to
+the breaking of dormancy in plants. Flowering can be
+accelerated or induced by exposure to a long period of
+near-freezing temperatures.
+
+vertebra One of the segments of bone or cartilage
+vein A thin-walled blood vessel that carries blood to
+the heart. Smaller veins called venules connect veins to
+capillaries.
+In plants, they are the vascular bundles in leaves that
+consist of xylem and phloem. The veins are large along
+the leaf midvein and petiole and get smaller as they radiate out into the leaf, becoming known as veinlets.
+See also ARTERY.
+
+ventilation Ventilation is the passage of air into and
+out of the respiratory tract. Ventilation exchange (VE)
+is the exchange of oxygen and carbon dioxide and
+other gases during the passage of air into and out of
+the respiratory passages.
+
+ventricle The chamber of the heart that receives blood
+from the atrium (chamber that collects blood returning
+from the rest of the body) and contracts and pumps
+blood away from the heart. There are two ventricles in
+mammals and birds. The right ventricle pumps deoxygenated blood to the lungs via the pulmonary artery; the
+left ventricle pumps oxygenated blood to the body via the
+
+composing the spinal column of vertebrates. In the
+spinal column of adult humans, there are 33 vertebrae:
+seven cervical vertebrae in the neck, 12 thoracic vertebrae that support the ribs, five lumbar vertebrae in the
+lower back, and other fused vertebrae forming the
+sacrum and the coccyx, beneath the sacrum.
+
+vertebral bodies The oval segments of bone on the
+spine that support most of the axial load of the spine
+and consist mostly of the thoracic and lumbar vertebrae. The lumbar part of the spine—consisting of five
+lumbar vertebral bodies that sit on top of the sacrum—
+is above the coccyx, the tailbone. The lumbar spine
+supports most of the weight of the body, and its vertebral bodies are larger than the rest. The thoracic part
+of the spine consists of 12 bodies. The thoracic region
+supports the cervical spine (neck), which has seven
+bodies and supports the head.
+
+vertebrates Chordate animals that have a spinal column or backbone (with the exception of hagfish and
+the rudimentary form of lampreys). The category
+
+340
+
+vesicle
+
+View of the spine and pelvis of a human skeleton. The spine is a
+column of 33 roughly cylindrical bones called vertebrae. Between
+each vertebra is a disc-shaped pad of cartilage. At the top of the
+image, seven cervical vertebrae support the skull. The 12 thoracic
+vertebrae are below this, and each of these supports an attached
+rib (not seen). The lumbar spine is five vertebrae that support the
+lower back, and these take most of the strain when lifting. At the
+bottom, the sacrum consists of 5 fused vertebrae that connect to
+the pelvic bone. The pelvic bone protects and supports abdominal
+organs. (Courtesy © James Stevenson/Photo Researchers, Inc.)
+
+includes fish, amphibians, reptiles, birds, and mammals; a member of the phylum Chordata.
+Three subphyla exist: Urochordata (sea squirts, larvaceans), Cephalochordata (amphioxus, lancelets), and
+
+Craniata (hagfish plus all the vertebrates). Another
+smaller phylum Hemichordates, the sawblades and
+acorns, are important in the study of vertebrate evolution. Although they contain only a few hundred
+species, they seem to share some of the chordate characteristics: brachial openings, or “gill slits,” into the
+pharynx; a rudimentary structure called the stomochord that is similar to a notochord; and a dorsal nerve
+cord and a smaller ventral nerve cord. However, DNA
+studies are showing that hemichordates may be closer
+to echinoderms.
+There are approximately 50,000 living species of
+vertebrates, with slightly fewer total fish vertebrates
+(25,988), the oldest group, than all others combined
+(4,500 mammals, 9,100 birds, 7,082 reptiles, 4,880
+amphibians). They range in size from 0.1 gram to
+100,000 kilograms. The Cephalochordata have the
+fewest number of living species with 45, followed by
+the Urochordata with 2,000 species, and the Craniata
+with 43,000 species.
+Vertebrates are chordates with a distinct head and
+contain sense organs and a brain. Other characteristics
+include a segmented vertebral rod of cartilage/bone, a
+closed circulatory system, true coelom, and a bilaterally
+symmetrical body.
+Vertebrates first appeared on Earth some 500 million years ago when continents were fragmented. Then
+the continents combined into the supercontinent Pangaea, which included most of the Earth’s crust, some
+300 million years ago, fragmenting again 100 million
+years ago into Laurasia (the northern continents) and
+Gondwanaland (the southern continents). Vertebrates
+live in almost every conceivable habitat on earth.
+See also INVERTEBRATES.
+
+vesicle A small, membrane-enclosed sac, cyst, or bubble found in the cytosol, the semifluid inside the cell
+membrane of eukaryotic cells. Vesicles are used to transport proteins and lipids to various destinations in the
+cell, including the sites of glycolysis (the first stage of
+energy production by the cell), and fatty acid synthesis.
+Vesicles can import particles in a process called endocytosis or export waste in a process called exocytosis.
+In botanical terms, a vesicle is a small bladderlike
+body in the substance of a vegetable or on the surface
+of a leaf. In medical terms, a vesicle is a small and
+more-or-less circular elevation of the cuticle, skin
+
+vitalism
+lesion, or blister containing a clear watery fluid; a cavity or sac, especially one filled with fluid. Anatomy
+refers to the umbilical vesicle, while zoology defines a
+vesicle as a small, convex, hollow prominence on the
+surface of a shell or a coral. In geological terms, a vesicle is a small cavity, nearly spherical in form and the
+size of a pea or smaller, common in some volcanic
+rocks and produced by the liberation of watery vapor
+in the molten mass.
+
+vessel element Individual, short, wide, or fat cells
+arranged end to end, forming a system of tubes in the
+xylem. The cell walls are pitted and contain lignin,
+which gives them strength. They function to carry
+water and minerals upward in the stem and root.
+
+vestigial organ Nonfunctional remains of organs
+that were previously functional and served a purpose in
+ancestral species, that no longer serve that purpose, but
+that remain part of the body and may still be functional in related species; e.g., the dewclaws of dogs, tails in
+human embryos, wisdom teeth in adults, wings of the
+ostrich, rudimentary legs in snakes, and whales with
+hip bones.
+
+341
+
+the protein coat that defines a virus; a naked unencapsulated strand of RNA. Viroids are known to cause
+plant diseases. For example, potato spindle tuber viroid
+(PSTV) can cause a destructive disease of potatoes.
+
+virus A small microorganism that contains RNA or
+DNA and is surrounded by a protein coat. Viruses
+infect cells and then replicate new viruses after invasion
+using the protein of the infected cells to reproduce.
+Viruses can cause many human diseases, including
+chicken pox, measles, mumps, rubella, pertussis, and
+hepatitis, and they are not affected by common drugs
+such as antibiotics, which are effective against bacteriabased disease. Instead, vaccines are used to prevent or
+fight off virus attacks.
+See also BACTERIA.
+
+visceral (visceral muscle) Pertaining to the internal
+organs of the body, especially those within the abdominal cavity such as the digestive tract, bladder, and the
+heart; smooth muscle, as opposed to the two other
+muscle types, skeletal and cardiac.
+
+visible light The portion of the electromagnetic specvetch (Vicia sativa) An annual forage legume, 40 to
+80 cm in height. Chiefly pollinated by bees because it
+produces much nectar. Also, the maximum surface of a
+lake exposed to prevailing winds.
+
+vicariance The separation of a group of organisms
+caused by a geographic barrier (e.g., mountain, lake,
+sea, etc.), resulting in the original group differentiating
+into new varieties or species.
+
+viremia The presence of virus in the bloodstream.
+
+trum that humans perceive. This excludes radio waves,
+microwaves, infrared light, ultraviolet light, X rays,
+and gamma rays. The human eye perceives the visiblelight spectrum as a continuum of colors (red, orange,
+yellow, green, blue, indigo, and violet, along with various combinations and shades of these colors), with the
+perceived color depending on the wavelength. The
+spectrum of visible light ranges in wavelength from
+about 400 nm to about 700 nm. Visible light travels at
+the same speed as all other radiation, i.e., at 186,000
+miles per second, and its wavelength is longer than
+ultraviolet light but shorter than X rays. Violet has the
+shortest wavelength, while red has the longest.
+See also ENERGY.
+
+Often associated with malaise, fever, and aching in the
+back and extremities.
+
+vitalism Attributed to the teachings of Aristotle, the
+viroid (satellite RNA) Once thought to be a virus, a
+viroid is an infectious, pathogenic entity similar to a
+virus but having only one strand of nucleic acid without
+
+concept of vitalism, in its many forms, is the belief that
+life forms and natural phenomena cannot be explained
+by simple explanations of matter and processes. Vitalism posits that there must be another force, perhaps a
+
+342
+
+vitamin
+
+A transmission electron micrograph of smallpox viruses. Smallpox is a serious, highly contagious, and sometimes fatal infectious disease. There is no specific treatment for smallpox, and the only prevention is vaccination. (Courtesy of Fred Murphy and Sylvia Whitfield,
+Centers for Disease Control and Prevention)
+
+soul or spirit, that must be added to the equation that
+brings us life as we know it. This was one of the central
+interests of scientists and scholars during the latter part
+of the 19th century, and many spent time investigating
+the relationship between human beings and nature by
+studying the physiology of perception, as opposed to
+the mechanistic theory that all living organisms are
+inanimate and mechanical. Most of the biologists of
+that era believed in the existence of a life force of some
+kind. It was opposed in the 19th century by meteorologist/scientist Hermann von Helmholtz (1821–94), who
+spent many years trying to prove it wrong.
+
+vitamin An essential organic nutrient that is needed
+in small amounts by an organism for metabolism and
+other processes. Organisms either synthesize them or
+obtain them in other ways. Examples of vitamins are
+vitamin C and vitamin E, both antioxidants. A vitamin usually functions as a coenzyme or a component
+of a coenzyme and is soluble in either water or organic solvent. The lack of certain vitamins can lead to
+disease such as in rickets (vitamin D), tooth decay
+(vitamin K), bone softening (vitamin D), or night
+blindness (vitamin A). Other vitamins include vitamin
+B1 (thiamin), vitamin B2 (riboflavin), niacinamide
+
+voltage-gated channel 343
+(niacin-vitamin B3), vitamin B6 (pyridoxine), vitamin
+B12 (cobalamin), pantothenic acid (vitamin B5), pyridoxal (vitamin B6), phylloquinone (vitamin K), biotin,
+folic acid, inositol, choline, and PABA (para amino
+benzoic acid). Vitamin supplements are a billion dollar per year industry.
+
+vitamin B12
+
+See COBALAMIN.
+
+vitiligo A skin condition of unpigmented spots determined by a dominant gene that destroys special skin
+cells (melanocytes). These skin cells produce the pigment melanin in the skin along with tissues (mucus
+membranes) that line the inside of the mouth, nose, genital and rectal areas, and the retina of the eyes. About
+40 to 50 million people worldwide have vitiligo, and in
+the United States alone, 2 to 5 million people have it.
+
+viviparous Animals that are viviparous are born live
+after being nourished by blood from the placenta while
+in the uterus, and do not hatch from eggs.
+
+voltage-gated channel
+
+Ion channels are pores in
+cell membranes that allow the passage of ions in and
+out of cells. There are two types, voltage-gated and
+chemically gated channels. The opening and closing of
+the voltage-dependent ion channels is regulated by
+voltage, the electrical charge or potential difference
+between the inside and outside of the membrane,
+while chemical stimuli are responsible for opening and
+closing the chemically gated channels. Neurons use
+these channels to pass sodium and potassium ions
+through them.
+
+W
+Wagner-Jauregg, Julius (1857–1940) Austrian Neurologist, Psychiatrist Julius Wagner was born on
+March 7, 1857, in Wels, Austria, to Adolf Johann Wagner. He attended the Schotten gymnasium in Vienna
+and in 1880 received his medical degree at the Institute
+of General and Experimental Pathology, where he
+stayed for two years.
+In 1889 he was appointed extraordinary professor
+at the medical faculty of the University of Graz. Here
+he started his investigations on the connections
+between goiter and cretinism, and, based on his
+research, the government started selling salt laced with
+iodine in the areas most affected by goiter. From 1893
+to 1928 he was professor at the University of Vienna.
+Wagner’s life work was to cure mental disease by
+inducing a fever, after observing that mental patients
+improve after surviving certain infections that have
+high fevers. In 1917, using malaria inoculation, he was
+able to cure syphilis patients of dementia paralytica, or
+paresis, caused by syphilis, bringing the disease under
+control. He attributed the success of the procedure to
+the induced malarial fever, and this discovery earned
+him the Nobel Prize in 1927. This is considered the
+first example of “shock therapy.”
+His main publication was a book titled Verhütung
+und Behandlung der progressiven Paralyse durch Impfmalaria (Prevention and treatment of progressive paralysis by malaria inoculation) in the memorial volume of
+the Handbuch der experimentellen Therapie (Handbook of experimental therapy) (1931). His other works
+include Myxödem und Kretinismus in the Handbuch
+
+der Psychiatrie (1912) and Lehrbuch der Organotherapie (Textbook of organotherapy) with G. Bayer (1914).
+He published more than 80 papers after he retired in
+1928.
+Later in life, he devoted himself to research in
+forensic medicine and the legal aspects of insanity, and
+he assisted in formulating the law regarding certification of the insane in Austria. He died on September 27,
+1940.
+
+Waksman, Selman Abraham (1888–1973) American Biochemist Selman Abraham Waksman was born
+in Priluka, near Kiev, Russia, on July 22, 1888, to
+Jacob Waksman and Fradia London. He received his
+early education from private tutors and school training
+in Odessa in an evening school, also with private
+tutors.
+In 1911 he entered Rutgers College, having won a
+state scholarship the previous spring, and received a
+B.S. in agriculture in 1915. He was appointed research
+assistant in soil bacteriology at the New Jersey Agricultural Experiment Station, and continued graduate work
+at Rutgers, obtaining an M.S. in 1916, the year he
+became a naturalized U.S. citizen. In 1918 he was
+appointed a research fellow at the University of California, where he received his Ph.D. in biochemistry the
+same year.
+He was invited back to Rutgers, and by 1930 was a
+professor. When the Department of Microbiology was
+organized in 1940, he became professor of microbiology
+345
+
+346
+
+Wallace’s line
+
+and head of the department, and nine years later he
+was appointed director of the Institute of Microbiology.
+He retired in 1958.
+Waksman brought medicine from the soil. By
+studying soil-based acintomycetes, he was able to
+extract a number of antibiotics such as actinomycin
+(1940), clavacin, streptothricin (1942), streptomycin
+(1943), grisein (1946), neomycin (1948), fradicin, candicidin, candidin, and more. His discovery of streptomycin, which was the first effective treatment against
+tuberculosis, brought him the 1952 Nobel Prize in
+physiology or medicine.
+He published more than 400 scientific papers and
+has written, alone or with others, 18 books, including
+Principles of Soil Microbiology (1927) and My Life
+with the Microbes (1954), an autobiography. He was a
+member of numerous scientific organizations. In 1950
+he was made commander of the French Légion d’Honneur, and in 1952 was voted as one of the most outstanding 100 people in the world today. He died on
+August 16, 1973, in Hyannis, Massachusetts.
+
+warm-blooded Refers to organisms that maintain a constant body temperature. Also known as
+HOMEOTHERMIC.
+
+Wallace’s line An imaginary line drawn by A. R.
+
+water potential Direction of water flow based on
+
+Wallace that passes between the Philippines and the
+Moluccas in the north and between Sulawesi and Borneo and between Lombok and Bali in the south (the
+Mariana Trench). It separates the Oriental and Australian biogeographical regions. It marks the limits of
+distribution for many major animal groups that appear
+on one side of the line but are absent on the other side.
+
+solute concentration and pressure. An example is
+osmosis, which is the diffusion of water across a
+semipermeable barrier, such as a cell membrane, from
+high water potential to lower water potential.
+Also a measure of the moisture stress in plants or
+soil, measured in megapascals. A more negative value
+indicates greater moisture stress. Soils with no moisture
+stress have a water potential of 0 to –1 mPa. The measurement of soil water potential involves the use of sensors that determine the energy status of the water in
+soil. The energy state describes the force that holds the
+water in the soil. Two methods of measuring soil water
+potential are the heat dissipation method or the electrical resistance method.
+
+Warburg, Otto Heinrich (1883–1970) German Biochemist Otto Heinrich Warburg was born on October
+8, 1883, in Freiburg, Baden, to physicist Emil Warburg.
+He studied chemistry under Emil Fischer and received
+his doctor of chemistry from the University of Berlin in
+1906, and a doctor of medicine from the University of
+Heidelberg in 1911.
+In 1918 he was appointed professor at the Kaiser
+Wilhelm Institute for Biology, Berlin-Dahlem, and from
+1931 to 1953 he was director of the Kaiser Wilhelm
+Institute for Cell Physiology (now Max Planck Institute) in Berlin.
+He specialized in the investigation of metabolism in
+tumors and respiration of cells. He discovered that
+flavins and the nicotinamide were the active groups of
+
+the hydrogen-transferring enzymes, and early discovery
+of iron–oxygenase provided details of oxidation and
+reduction (redux reactions) in the living organisms. For
+his discovery of the nature and mode of action of the
+respiratory enzymes that enable cells to process oxygen, he was awarded the Nobel Prize in 1931. He was
+offered a second Nobel Prize in 1944 for his enzyme
+work, but he was not allowed to accept it, since he was
+living under the Hitler regime. He later discovered how
+the conversion of light energy to chemical energy is
+activated in photosynthesis. During the 1930s he
+showed the carcinogenic nature of food additives and
+cigarette smoke and demonstrated how cancer cells are
+destroyed by radiation.
+Warburg is the author of New Methods of Cell
+Physiology (1962). He died on August 1, 1970.
+
+water table The level below the earth’s surface at
+which the ground becomes saturated with water; usually mimics the surface contour and is set where hydrostatic pressure equals atmospheric pressure.
+
+water vascular system An internally closed network
+of watery canals in echinoderms (e.g., starfish, sand
+
+Weller, Thomas Huckle
+dollars, sea urchins) that draws water from the surrounding sea and passes it through a perforated plate
+called the madreporite, which is used for locomotion
+and food gathering. Extensions of the water vascular
+system are called tube feet, which protrude from the
+body, usually ending in suckers, and are used for locomotion and for holding on to the sea bottom or prey.
+
+wavelength The physical distance between points of
+corresponding phase of two consecutive cycles of a
+wave.
+
+Wegener, Alfred Lothar (1880–1930) German Geophysicist, Meteorologist, Climatologist Alfred Wegener was born in Berlin on November 1, 1880, the son of
+a minister who ran an orphanage. He obtained his doctorate in planetary astronomy in 1904 at the University
+of Berlin. In 1905 Wegener took a job at the Royal
+Prussian Aeronautical Observatory near Berlin, studying the upper atmosphere with kites and balloons.
+Wegener was an expert balloonist, as proved the following year when he and his brother Kurt set a world
+record of 52 consecutive hours in an international balloon contest.
+In 1911, at the age of 30, Wegener collected his
+meteorology lectures and published them as a book
+titled The Thermodynamics of the Atmosphere. It
+became a standard in Germany, and Wegener received
+acclaim. He also noticed the close fit between the coastlines of Africa and South America. He was formulating
+his theory of continental drift and began to search for
+paleontological, climatological, and geological evidence
+in support of his theory.
+On January 6, 1912, at a meeting of the Geological
+Association in Frankfurt, he spoke about his ideas of
+“continental displacement” (continental drift), and presented his theory again days later at a meeting of the
+Society for the Advancement of Natural Science in
+Marburg.
+In 1914 he was drafted into the German army, was
+wounded, and served out the war in the army weatherforecasting service. While recuperating in a military
+hospital, he further developed his theory of continental
+drift, which he published the following year as Die
+Entstehung der Kontinente und Ozeane (The origin of
+continents and oceans). Expanded versions of the book
+
+347
+
+were published in 1920, 1922, and 1929. Wegener
+wrote that around 300 million years ago, the continents had formed a single mass, called Pangaea (Greek
+for “all the Earth”), which split apart, and its pieces
+had been moving away from each other ever since.
+While he was not the first to suggest that the continents
+had once been connected, he was the first to present
+the evidence, although he was wrong in thinking that
+the continents moved by “plowing” into each other
+through the ocean floor. His theory was soundly rejected, although a few scientists did agree with his premise.
+In November 1930 he died while returning from a
+rescue expedition that brought food to a party of his
+colleagues camped in the middle of the Greenland ice
+cap. His body was not found until May 12, 1931, but
+his friends allowed him to rest forever in the area that
+he loved.
+The theory of continental drift continued to be
+controversial for many years, but by the 1950s and
+1960s, plate tectonics was all but an accepted fact and
+taught in schools. Today, we know that both continents
+and ocean floor float as solid plates on underlying rock
+that behaves like a viscous fluid due to being under
+such tremendous heat and pressure. Wegener never
+lived to see his theory proved. Had he lived, most scientists believe he would have been the champion of
+present-day plate tectonics.
+
+Weller, Thomas Huckle (1915– ) American Microbiologist Thomas Huckle Weller was born in Ann
+Arbor, Michigan, on June 15, 1915, to Carl Vernon
+Weller, who was in the pathology department of the
+medical school at the University of Michigan. He
+attended this university in 1932 and received a B.A. in
+1936 and an M.S. in 1937.
+In 1936 he attended Harvard Medical School in
+Boston and worked in the facilities in the department
+of comparative medicine and tropical medicine. In
+1939 he began research on viruses and tissue culture
+techniques to study infectious disease. He received an
+M.D. in 1940 and began training at the Children’s
+Hospital in Boston. After a stint with the Army Medical Corps during the war, he returned to Boston and
+the Children’s Hospital. In 1947 he joined John ENDERS
+in the organization of the new research division of
+infectious diseases at the Children’s Medical Center. In
+1949 he became assistant director of this division and
+
+348
+
+West Nile disease or fever
+
+later became an instructor in the department of comparative pathology and tropical medicine and an associate professor in the Harvard Medical School of Public
+Health. In July 1954 he was appointed Richard Pearson Strong Professor of Tropical Public Health and
+head of the department at the Harvard School of Public
+Health. From 1966 to 1981 he was director of Harvard’s Center for the Prevention of Infectious Diseases.
+He contributed a great deal of research on the
+helminthes parasites of humans, particular on the
+nematode Trichirella spiralis and schistosome trematodes, which cause schistosomiasis. He isolated the
+viruses of varicella and herpes zoster, showing that one
+caused both diseases. In 1955 he also isolated a virus
+that causes cytomegalic inclusion disease in infants.
+Together with J. F. Enders and F. C. ROBBINS, he was
+awarded the 1954 Nobel Prize in physiology or
+medicine for work in growing polio viruses in cultures
+of different tissues.
+
+West Nile disease or fever A mosquito-borne disease that can cause encephalitis, or inflammation of the
+brain, and caused by a flavivirus. West Nile fever is a
+disease that has occurred before in Egypt, Asia, Israel,
+South Africa, and parts of Europe, but it had never
+before been found in the Western Hemisphere until
+recently, appearing in America in 1999. In 2003, West
+Nile virus had killed 223 people in the United States,
+and there were 9,122 confirmed human cases of the
+disease worldwide. Closely related to the St. Louis
+encephalitis.
+
+Whipple,
+
+George Hoyt (1878–1976) American
+Pathologist George Hoyt Whipple was born on
+August 28, 1878, in Ashland, New Hampshire, to Dr.
+Ashley Cooper Whipple and Frances Hoyt. Whipple
+was educated at Phillips Academy in Andover and
+received a B.A. at Yale University in 1900. He then
+completed course work at Johns Hopkins University
+and received his M.D. degree in 1905, when he was
+appointed assistant in pathology at the Johns Hopkins
+Medical School. In 1914 he was appointed professor
+of research medicine at the University of California
+Medical School and was named director of the Hooper
+Foundation for Medical Research at that university,
+serving as dean of the medical school during the years
+
+1920 and 1921. In 1921 he was appointed professor
+of pathology and dean of the School of Medicine and
+Dentistry at the University of Rochester and became
+the founding dean of the university’s School of
+Medicine (1921–53) and chair of the pathology
+department.
+Whipple’s main researches were concerned with
+anemia and the physiology and pathology of the liver.
+In 1908 he began a study of bile pigments that led to
+his interest in the body’s manufacture of the oxygencarrying hemoglobin, an important element in the production of bile pigments. His studies dealt with the
+effect of foods on the regeneration of blood cells and
+hemoglobin in 1918. Between 1923 and 1925, his
+experiments in artificial anemia were instrumental in
+determining that iron is the most potent inorganic factor in the formation of red blood cells.
+For his work on liver research and treatment of
+anemia, he was awarded, together with GEORGE R.
+MINOT and WILLIAM P. MURPHY, the Nobel Prize in
+physiology or medicine in 1934. Whipple published
+many scientific papers in physiological journals.
+He died on February 2, 1976, in Rochester, New
+York. His birthplace home on Pleasant Street in Ashland was listed on the National Register in 1978.
+
+wild type The normal form, genotype, or phenotype
+of an organism found or first seen in nature. It can
+refer to the particular whole organism or to a particular mutation. It is the most frequently encountered
+genotype in natural breeding populations.
+
+Wilson’s disease An inherited condition in which
+copper fails to be excreted in the bile. Copper accumulates progressively in the liver, brain, kidney, and red
+blood cells. As the amount of copper accumulates,
+hemolytic anemia, chronic liver disease, and a neurological syndrome develop.
+See also CHELATION THERAPY.
+
+winterbottom’s sign Swelling of the posterior cervical lymph nodes at the base of the skull that is symptomatic of having African trypanosomiasis (African
+sleeping sickness). Caused by a parasite and transmitted by the bite of the tsetse fly. West African trypanoso-
+
+wobble
+miasis is caused by the parasite Trypanosoma brucei
+gambiense. East African trypanosomiasis is caused by
+Trypanosoma brucei rhodesiense. It is confined mainly
+to tropical Africa and is located between 15 degrees
+north and 20 degrees south latitude.
+
+349
+
+wobble The ability of certain bases at the third position of an anticodon in tRNA to form hydrogen bonds
+in various ways, causing alignment with several possible codons. The third base position within a codon is
+called the wobble position.
+
+X
+XANES (X-ray absorption near edge structure) See
+
+conserving features such as thick cuticles and sunken
+stomatal pits.
+
+EXTENDED X-RAY ABSORPTION FINE STRUCTURE.
+
+X chromosome The nuclei of human cells contain
+
+XO Sex is determined by genes, called sex-linked
+genes. An XO individual has only one chromosome,
+and the Y or X is missing. An XO human is viable
+and develops ovaries but fails to produce steroid hormones, and so the individual has no puberty and is
+infertile. Those with Turner’s syndrome are missing
+or have a damaged X chromosome, a condition that
+affects about one in every 2,500 females. Certain
+organisms, such as caddis, butterflies and moths,
+birds, and some fish, have XO sex determination. A
+male is produced when two X chromosomes are
+present, and a female is produced when only one
+X chromosome is present. Thus XY produces a
+female and XX produces a male in Lepidoptera, the
+heterogametic sex being the female in this select
+group of organisms.
+
+22 autosomes (any chromosome that is not a sex chromosome) and two sex chromosomes. In females, the
+sex chromosomes are the two X chromosomes, and in
+males there is one X chromosome and one Y chromosome.
+
+xenobiotic A xenobiotic (Greek xenos “foreign”
+bios “life”) is a compound that is foreign to a living
+organism. Principal xenobiotics include drugs, carcinogens, and various compounds that have been introduced into the environment by artificial means.
+
+xenodiagnosis A way to test, using laboratory-bred
+organisms, the diagnosis of certain parasitic diseases
+(like Trypanosoma cruzi [Chagas’ disease] and
+Trichinella spiralis [trichinosis] infection) when it is not
+possible to identify the infecting organism.
+
+X-ray absorption near edge structure (XANES)
+See EXTENDED X-RAY ABSORPTION FINE STRUCTURE.
+
+xeric Dry and hot habitat, desertlike.
+
+xylem A tissue found in a plant’s vascular bundle
+(above the phloem) and in the center of the plant,
+where secondary growth occurs. Its purpose is to bring
+water and minerals (nutrients) from the roots upward
+throughout the plant.
+
+xerophytes Plants that grow under arid conditions
+with low levels of soil and water and have water351
+
+352
+
+xylem
+
+annular
+
+spiral
+
+reticulate
+
+scalariform
+
+pitted
+
+A tissue found in a plant’s vascular bundle (above the phloem)
+and in the center of the plant where secondary growth occurs.
+
+There is a primary and secondary xylem. Xylem is
+made up of tracheids (long, dead cells that function as
+conductors), vessel elements (individual short, wide
+cells that make up the vessel, also responsible for water
+transport), fibers, and parenchyma cells (act as storage
+cells and help in assimilation or wound healing). Both
+tracheids and vessels have stiff lignin-containing secondary cell walls that give them rigidity.
+Primary xylem comes from the plants procambium
+and contains protoxylem (annular and spiral vessels)
+and metaxylem (scalariform, reticulate, and pitted vessels). The secondary xylem comes from the vascular
+cambium in plants exhibiting secondary growth, such
+as wood.
+See also PHLOEM.
+
+Y
+Y chromosome The nuclei of human cells contain 22
+autosomes (any chromosome that is not a sex chromosome) and two sex chromosomes. In females, the sex
+chromosomes are the two X chromosomes, and in males
+there is one X chromosome and one Y chromosome.
+The presence of the Y chromosome leads to a baby boy.
+
+mosquitoes Aedes aegypti and Haemagogus capricorni, among others.
+
+yolk sac An extraembryonic tissue (membranous
+sac) that is attached to an embryo and contains the
+nutritive food yolk. In fish larvae, the alevin-stage
+embryos swim with the yolk sac attached until it is
+absorbed. In placental mammals, it is vestigial (contains no nutrients). The primitive yolk sac divides into
+two parts: one portion becomes the fetal gastrointestinal tract, while the second portion connects to the fetal
+body via the vitelline duct and is located in the fluid
+space outside the amnion, the extraembryonic coelom.
+It produces the embryo’s first blood cells and germ cells
+that develop into gonads; is the source of the mucous
+membrane of almost the entire intestinal tract; and
+deals with the transfer of nutritive fluid to the embryo
+from the trophoblast, primary mesenchyme, and
+extraembryonic coelom.
+
+yeast Considered to be the oldest “plant” cultivated
+by humans. Yeast is a unicellular fungus that belongs to
+the family Saccharomycetaceae. It lives in the soil, on
+plants, and is airborne, and it has been used in the production of bread, beer, and wine because it drives the
+process of fermentation. It produces carbon dioxide
+and alcohol when in the presence of sugar.
+
+yellow fever
+
+A tropical mosquito-borne viral hepatitis caused by an arbovirus (yellow fever virus) from
+the Flaviviridae family. It is transmitted by the
+
+353
+
+Z
+Z-DNA (zigzag DNA) A region of DNA that is
+“flipped” into a left-handed helix. DNA adopts the Z
+configuration when purines and pyrimidines alternate
+on a single strand. It may be important in regulating
+gene expression in eukaryotes.
+
+zones of vegetation occurred with both increasing latitude and increasing elevation. He named them ArcticAlpine, Hudsonian, Canadian, Transition, Upper
+Sonoran, and Lower Sonoran.
+
+zoological nomenclature
+
+See BINOMIAL.
+
+zinc finger A DOMAIN, found in certain DNA-binding
+proteins, comprising a HELIX-loop structure in which a
+zinc ion is coordinated to two to four cysteine sulfurs,
+the remaining LIGANDs being histidines. In many proteins of this type the domain is repeated several times.
+See also COORDINATION.
+
+zooplankton Small floating or weakly swimming
+invertebrates that are transported by water currents
+and eat other plankton. Zooplankton are foraminifera
+and radiolarians, tiny crustaceans (Daphnia), as well as
+the larval or immature stages of animals like mollusks
+(snails and squid), crustaceans (crabs and lobsters),
+fish, jellyfish, and sea cucumbers.
+
+zoned reserve system An ecosystem preservation
+concept where certain lands are preserved and managed
+as wild or natural, while areas around it are used and
+altered by human activity. Several nations, such as Costa
+Rica, have adopted this strategy. Municipal zoning in the
+United States is another approach where undeveloped
+lands within a community are zoned for various uses
+such as industrial, residential, and conservation.
+
+zoospore An asexually produced flagellated, swimming spore.
+
+zwitterionic compound A neutral compound having electrical charges of opposite sign, delocalized or
+not, on adjacent or nonadjacent atoms.
+
+zones A series of life zones developed in 1889 by
+mammalogist Clinton Hart Merriam, who studied the
+distribution patterns of plants and animal. His developed
+the concept of a life zone. He recognized that similar
+
+zygodactyl The trait of having two toes pointing
+forward and two toes pointing backward, found in
+
+355
+
+356
+
+zygomorphic
+climbing birds (e.g., parrots, woodpeckers). The first
+and fourth toes are directed backward, while it is the
+second and third that are forward.
+
+zygomorphic Flowers that are bilaterally symmetrical; can be bisected into similar halves in only one
+plane, thereby forming mirror images.
+
+zygospore A structure that forms in fungi from the
+diploid zygote. It forms sporangia, where meiosis takes
+place and forms spores.
+
+zygote When male (sperm) and female (ovum)
+gametes combine, they form a zygote that develops into
+an embryo. The zygote is a diploid cell created by the
+fusion of the mature male and female gametes, each of
+which has a haploid set of chromosomes (23 in
+human). Upon fusion, the zygote has two copies of
+chromosomes, one from each parent. It is the fertilized
+egg before it starts to divide and grow.
+
+Viola cordata, an example of a zygomorphic flower from Virginia.
+(Courtesy of Tim McCabe)
+
+APPENDIX I
+
+BIBLIOGRAPHY
+Abbott, Derek, and Laszlo B. Kish. In Unsolved Problems of
+Noise and Fluctuations: Upon’99, Second International
+Conference, Adelaide, Australia. Melville, N.Y.: American
+Institute of Physics, 2000.
+Aktories, K., and T. C. Wilkins. Clostridium Difficile: Current Topics in Microbiology and Immunology. New York:
+Springer, 2000.
+Andow, D. A., R. J. Baker, and C. P. Lane, eds. Karner Blue
+Butterfly: A Symbol of a Vanishing Landscape. Miscellaneous Publication 84-1994, [viii]. St. Paul: Minnesota
+Agricultural Experiment Station, 1994.
+Baddeley, Roland, Peter J. B. Hancock, and Peter Földiák.
+Information Theory and the Brain. New York: Cambridge
+University Press, 2000.
+Balkwill, Frances R. The Cytokine Network. Frontiers in
+Molecular Biology. Vol. 25. New York: Oxford University
+Press, 2000.
+Barash, David P., and I. Barash. The Mammal in the Mirror:
+Understanding Our Place in the Animal World. New
+York: W.H. Freeman, 2000.
+Barlow, Connie C. The Ghosts of Evolution: Nonsensical
+Fruit, Missing Partners, and Other Ecological Anachronisms. New York: Basic Books, 2000.
+Barrows, Edward M. Animal Behavior Desk Reference: A
+Dictionary of Animal Behavior, Ecology, and Evolution.
+2d ed. Boca Raton, Fla.: CRC Press, 2001.
+Beckerle, Mary C. Cell Adhesion. Frontiers in Molecular Biology, Vol. 39. New York: Oxford University Press, 2001.
+Benedek, George Bernard, and Felix Villars. Physics, with
+Illustrated Examples from Medicine and Biology. 2d ed.
+Biological Physics Series. New York: AIP Press, 2000.
+
+Beurton, Peter J., Raphael Falk, and Hans-Jörg Rheinberger.
+The Concept of the Gene in Development and Evolution:
+Historical and Epistemological Perspectives, Cambridge
+Studies in Philosophy and Biology. New York: Cambridge
+University Press, 2000.
+Bonner, John Tyler. First Signals: The Evolution of Multicellular Development. Princeton, N.J.: Princeton University
+Press, 2000.
+Boorman, Kathleen E., Barbara E. Dodd, and P. J. Lincoln.
+Blood Group Serology Theory, Techniques, Practical,
+Applications. New York: Churchill Livingston, 1977.
+Boulter, Michael Charles. Extinction: Evolution and the End
+of Man. New York: Columbia University Press, 2002.
+Brier, B. Ancient Egyptian Magic. New York: Perennial,
+2001.
+———. Egyptian Mummies: Unraveling the Secrets of an
+Ancient Art. New York: Quill, William Morrow, 1994.
+Brinkmann, Bernd. “Overview of PCR-Based Systems in
+Identity Testing,” Methods in Molecular Biology 98:
+105–117.
+Brock, James P. The Evolution of Adaptive Systems. San
+Diego, Calif.: Academic Press, 2000.
+Brooks, D. R., and Deborah A. McLennan. The Nature of
+Diversity: An Evolutionary Voyage of Discovery. Chicago:
+University of Chicago Press, 2002.
+Brown, A. Genesis of the United States. Vol. 1. New York:
+Russell & Russell, 1890.
+Bryant, J. A., John M. Garland, and S. G. Hughes. Programmed Cell Death in Animals and Plants. Oxford,
+U.K.: BIOS Scientific, 2000.
+Budowle, Bruce. DNA Typing Protocols: Molecular Biology
+and Forensic Analysis. Natick, Mass.: Eaton Pub.,
+2000.
+
+357
+
+358
+
+Appendix I
+
+Butler, John M. Forensic DNA Typing: Biology & Technology
+behind STR Markers. San Diego, Calif.: Academic Press,
+2001.
+Chiueh, Chuang C., and Daniel L. Gilbert. Reactive Oxygen
+Species: From Radiation to Molecular Biology. A
+Festschrift in Honor of Daniel L. Gilbert. Annals of the
+New York Academy of Sciences. Vol. 899. New York:
+New York Academy of Sciences, 2000.
+Clark, Robert P. Global Life Systems: Population, Food, and
+Disease in the Process of Globalization. Lanham, Md.:
+Rowman & Littlefield Publishers, 2000.
+Clote, Peter, and Rolf Backofen. Computational Molecular
+Biology: An Introduction. Wiley Series in Mathematical
+and Computational Biology. New York: John Wiley &
+Sons, 2000.
+Cockell, Charles, and Andrew R. Blaustein. Ecosystems, Evolution, and Ultraviolet Radiation. New York: Springer,
+2001.
+Coleman, William B., and Gregory J. Tsongalis. The Molecular
+Basis of Human Cancer. Totowa, N.J.: Humana Press,
+2002.
+Collins, M. M., and R. D. Weast. Wild Silk Moths of the
+United States. Cedar Rapids, Iowa: Collins Radio Company, 1961.
+Covell, C. V. A Field Guide to the Moths of Eastern North
+America. Boston: Houghton Mifflin Co., 1984.
+Cowlishaw, Guy, and R. I. M. Dunbar. Primate Conservation
+Biology. Chicago: University of Chicago Press, 2000.
+Crellin, J. K., and J. Philpott. Herbal Medicine Past and Present. Durham, N.C.: Duke University Press, 1990.
+Cronk, J. K., and M. Siobhan Fennessy. Wetland Plants: Biology and Ecology. Boca Raton, Fla.: Lewis Publishers, 2001.
+Crotch, W. A Silkmoth Rearer’s Handbook. London: The
+Amateur Entomologists Society, 1956.
+Czech, Brian, Paul R. Krausman, and Center for American
+Places. The Endangered Species Act: History, Conservation Biology, and Public Policy. Baltimore, Md.: Johns
+Hopkins University Press, 2001.
+David, Rosalie, and Rick Archbold. Conversations with
+Mummies. New York: HarperCollins, 2000.
+Davies, Geoffrey. Forensic Science. Rev ed. ACS Symposium
+Series. Washington, D.C.: American Chemical Society,
+1986.
+DeForest, Peter R., R. E. Gaensslen, and Henry C. Lee.
+Forensic Science: An Introduction to Criminalistics. New
+York: McGraw-Hill Book Co., 1983.
+DePamphilis, Melvin L. Gene Expression at the Beginning of
+Animal Development. Advances in Developmental Biology
+and Biochemistry. Vol. 12. New York: Elsevier, 2002.
+DeWan, Amielle A. “The Ecological Effects of Carnivores on
+Small Mammals and Seed Predation in the Albany Pine
+Bush.” M. S. thesis, SUNY at Albany, N.Y., 2002.
+
+Dirig, R. “Karner Blue, Sing Your Purple Song.” American
+Butterflies 5, 1 (spring 1997): 14–20.
+———. “Theme in Blue: Vladimir Nabokov’s Endangered
+Butterfly.” In Nabokov at Cornell. G. Shapiro, ed. Ithaca,
+N.Y.: Cornell University Press, 2003.
+Dirig, R., and J. F. Cryan. “The Karner Blue Project: January
+1973 to December 1976.” Atala 4 (1976): 22–26.
+Doerfler, Walter. Foreign DNA in Mammalian Systems. New
+York: Jossey-Bass, 2001.
+Dunand, Françoise, Roger Lichtenberg, and Ruth Sharman.
+Mummies: A Voyage through Eternity. New York:
+Abrams, 1994.
+Elgin, Sarah C. R., and Jerry L. Workman. Chromatin Structure and Gene Expression. 2d ed. Frontiers in Molecular
+Biology. Vol. 35. New York: Oxford University Press,
+2000.
+Eliot, I. M., and C. G. Soule. Caterpillars and Their Moths.
+New York: The Century Co., 1902.
+Emini, Emilio A. The Human Immunodeficiency Virus: Biology, Immunology, and Therapy. Princeton, N.J.: Princeton
+University Press, 2002.
+Entwistle, Abigail, and N. Dunstone. Priorities for the
+Conservation of Mammalian Diversity: Has the Panda
+Had Its Day? New York: Cambridge University Press,
+2000.
+Evans, Peter G. H., and Juan Antonio Raga. Marine Mammals:
+Biology and Conservation. New York: Kluwer Academic/
+Plenum Publishers, 2001.
+Ferson, S., and Mark A. Burgman. Quantitative Methods for
+Conservation Biology. New York: Springer, 2000.
+Fini, M. Elizabeth. Vertebrate Eye Development, Results and
+Problems in Cell Differentiation. Vol. 31. New York:
+Springer, 2000.
+Flint, S. Jane. Principles of Virology: Molecular Biology,
+Pathogenesis, and Control. Washington, D.C.: ASM Press,
+2000.
+Forbes, W. T. M. The Lepidoptera of New York and Neighboring States. Memoirs 68. Ithaca, N.Y.: Cornell University Experimental Station, 1923.
+Fox, Charles W., Derek A. Roff, and Daphne J. Fairbairn.
+Evolutionary Ecology: Concepts and Case Studies. New
+York: Oxford University Press, 2001.
+Freinkel, Ruth K., and David Woodley. The Biology of the
+Skin. New York: Parthenon Pub. Group, 2001.
+French, L. G. “The Sassafras Tree and Designer Drugs.”
+Journal of Chemical Education 72, 6 (1995): 484–491.
+Freund, Jan A., and Thorsten Pöschel. Stochastic Processes in
+Physics, Chemistry, and Biology, Lecture Notes in Physics.
+Vol. 557. New York: Springer, 2000.
+Gaensslen, R. E. Sourcebook in Forensic Serology, Immunology, and Biochemistry. Washington, D.C.: National Institute of Justice, U.S. Department of Justice, 1983.

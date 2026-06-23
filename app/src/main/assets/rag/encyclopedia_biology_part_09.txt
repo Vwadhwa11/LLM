@@ -1,0 +1,1297 @@
+Encyclopedia of Biology (Don Rittner & Timothy L. McCabe) — Part 9 of 21
+Subject: Biology | Reference encyclopedia entries A–Z
+
+Gullstrand, Allvar (1862–1930) Swedish Ophthalmologist Allvar Gullstrand was born on June 5,
+1862, in Landskrona and was the eldest son of Dr. Pehr
+Alfred Gullstrand, principal municipal medical officer,
+and his wife Sofia Mathilda Korsell. He was educated
+at schools in Landskrona and Jönköping, and he
+attended Uppsala University, but left in 1885 to spend
+a year at Vienna. He then continued his medical studies
+at Stockholm and presented his doctorate thesis in
+1890. He was appointed lecturer in ophthalmology in
+
+153
+
+1891 and was appointed the first professor of ophthalmology at Uppsala University in 1894. He stayed in
+that position until 1914, when he was given a personal
+professorship in physical and physiological optics at
+Uppsala University, becoming an emeritus professor in
+1927.
+Gullstrand contributed a great deal to the knowledge of clinical and surgical ophthalmology and of the
+structure and function of the cornea of the eye, as well
+as research on astigmatism, and was self-taught in this
+area. He laid out his ideas in his doctoral thesis in
+1890, Bidrag till astigmatismens teori (Contribution
+to the theory of astigmatism) and further refined them
+in Allgemeine Theorie der monochromatischen Aberrationen und ihre nächsten Ergebnisse für die Ophthalmologie (General theory of monochromatic
+aberrations and their immediate significance for ophthalmology), 1900; Die reelle optische Abbildung
+(The true optical image), 1906; and Die optische
+Abbildung in heterogenen Medien und die Dioptrik
+der Kristallinse des Menschen (The optical image in
+heterogeneous media and the dioptrics of the human
+crystalline lens), 1908. Further important works
+included Tatsachen und Fiktionen in der Lehre von
+der optischen Abbildung (Facts and fictions in the theory of the optical image), 1907; and Einführung in die
+Methoden der Dioptrik der Augen des Menschen
+(Introduction to the methods of the dioptrics of the
+human eyes), 1911.
+In 1911 he invented the slit lamp and the reflexfree ophthalmoscope to help study the eye. He introduced a surgical technique for the treatment of
+symblepharon (a fibrous tract that connects the bulba
+conjunctiva to conjunctiva on the eyelid) and redefined
+the theory of accommodation. In 1911 he received the
+Nobel Prize for his research on dioptrics of the eye,
+although at first he declined it. Gullstrand died in
+Stockholm on July 28, 1930. Gullstrand is seen as one
+of the founders of modern ophthalmology.
+
+guttation A way for plants to expel water in excess
+of transpiration—principally through hydathodes, a
+special epidermal structure at the terminations of veins
+around the margins of the leaves—and especially under
+conditions of relatively high humidity. The expelled
+water appears on the ends of leaves mostly on moist
+cool nights and resembles dew.
+
+154
+
+gymnosperm
+
+gymnosperm A group of flowerless plants that
+includes pines, conifers, redwoods, firs, yews, and
+cycads. Gymnosperm means “naked seed.” Their ovules
+and the seeds, which develop in them, are born unprotected on the surface of megasporophylls, and are often
+arranged on cones instead of being enclosed in ovaries
+as in the flowering plants. They release pollen directly
+into the air, which finds its way to female ovules and
+fertilizes them. The earliest examples of gymnosperms
+appeared during the Devonian period some 408 million
+years ago and were seed ferns. Gymnosperms have
+reached as high as 350 feet to as small as 4 inches in
+height. Worldwide there are 20 plant families with at
+least 50 percent of their species threatened. Of these,
+eight are gymnosperm families (including cycads and
+
+conifers). This may be due to the fact that many of their
+species are widely exploited for both timber and horticultural purposes, and, because they are an ancient
+group, they may not adapt easily to the rapidly changing environment around them. There are only 720
+species compared with 250,000 species of angiosperms.
+See also ANGIOSPERM.
+
+gynandromorphism A female that develops partly
+or completely male characteristics. A lateral gynandromorph on one side has the external characters of the
+male, and the other side has those of the female. Common in bees and silkworms.
+See also HERMAPHRODITE.
+
+H
+Haber-Weiss reaction The Haber-Weiss cycle con-
+
+half-life For a given reaction the half-life, t1/2, of a
+
+sists of the following two reactions:
+
+reactant is the time required for its concentration to
+reach a value that is the arithmetic mean of its initial
+and final (equilibrium) value. For a reactant that is
+entirely consumed, it is the time taken for the reactant
+concentration to fall to one-half of its initial value. For
+a first-order reaction, the half-life of the reactant can be
+called the half-life of the reaction. In nuclear chemistry,
+(radioactive) half-life is defined, for a simple radioactive decay process, as the time required for the activity
+to decrease to half its value by that process.
+See also BIOLOGICAL HALF-LIFE; GEOLOGICAL TIME.
+
+H2O2 + OH. ➔ H2O + O2– + H+ and
+H2O2 + O2– ➔ O2 + OH– + OH.
+The second reaction achieved notoriety as a possible source of hydroxyl radicals. However, it has a negligible rate constant. It is believed that iron(III)
+complexes can catalyze this reaction: first Fe(III) is
+reduced by superoxide, followed by oxidation by dihydrogen peroxide.
+See also FENTON REACTION.
+
+haloperoxidase A PEROXIDASE that catalyzes the
+habituation Reaction to the repeated presentation of
+
+oxidative transformation of halides to XO– (X being
+Cl, Br, or I) or to organic halogen compounds. Most
+are HEME proteins, but some bromoperoxidases from
+algae are vanadium-containing ENZYMEs.
+
+the same stimulus that has no special significance and
+that causes reduced attention to the stimulus. Shortterm habituation lasts for only minutes, while longerterm habituation could last for weeks.
+
+halophyte A plant that has adapted to grow in saltrich soils or salt-rich air, e.g., glassworts (Salicornia virginica). Obligatory halophytes need salt, whereas
+facultative halophytes can live in freshwater conditions
+as well.
+
+Haeckelian recapitulation (embryonic recapitulation)
+A clade goes through, in its development, an ontogenetic stage that is present in the adults of its sister
+group. Named for Ernst Haeckel (1834–1919), who
+promoted the idea that the development of the human
+embryo in the womb is a rerun (recapitulation) of the
+steps in humanity’s rise from a primitive creature.
+Haeckel’s views about evolution have been refuted by
+most scientists.
+
+hansch analysis The investigation of the quantitative
+relationship between the biological activity of a series
+of compounds and their physicochemical substituent or
+155
+
+156
+
+haploid cell
+
+global parameters representing hydrophobic, electronic, steric, and other effects using multiple regression
+correlation methodology.
+
+acid possesses an acceptor center of high polarizability
+and exhibits the reverse preference for a partner for
+COORDINATION.
+
+haploid cell A cell containing one set of chromosomes. Sperm and egg cells are haploid.
+
+hard base A LEWIS BASE with a donor center of low
+polarizability; the converse applies to soft bases.
+See also HARD ACID.
+
+haplozoans Extinct echinoderms of the Cambrian
+era that include two classes, Cycloidea and Cyamoidea.
+Cyamoids have bilateral symmetry, and cycloids are
+dome-shaped with radial symmetry. They are quite
+uncharacteristic of echinoderms, although they have a
+skeletal structure that relates them. Otherwise, they
+have uncertain affinities to all other echinoderms and
+may provide a link between echinoderms and fish.
+
+hapten A molecule (usually a small organic molecule)
+that can be bound to an ANTIGENic determinant/epitope. Usually they are too small to give a response of
+their own. They become antigenic if they are coupled to
+a suitable macromolecule, such as a protein.
+
+hapto The hapto symbol, η (Greek eta), with numerical superscript, provides a topological description for the
+bonding of hydrocarbons or other π-electron systems to
+metals by indicating the connectivity between the LIGAND
+and the CENTRAL ATOM. The symbol is prefixed to
+the ligand name or to that portion of the ligand name
+most appropriate. The superscript numerical index on
+the right indicates the number of COORDINATING atoms
+in the ligand that bind to the metal. Examples:
+[PtCl2(C2H4)(NH3)] amminedichloro
+(η2-ethene)platinum
+[Fe(η5-C5H5)2] bis (η5-cyclopentadienyl)iron
+(ferrocene)
+See also COORDINATION.
+
+hard drug A nonmetabolizable compound, characterized either by high lipid solubility and accumulation in adipose tissues and organelles, or by high
+water solubility. In the lay press, the term hard drug
+refers to a powerful DRUG of abuse such as cocaine or
+heroin.
+
+Hardy-Weinberg theorem A mathematical theorem
+that describes a population that is not evolving under
+certain conditions. First proposed in 1908 by G. H.
+Hardy, an English mathematician, and B. W. Weinberg,
+a German physician, although both were working independently of each other. The theory describes the frequencies of various genotypes in a population and the
+ability to predict how the frequencies will change in
+future generations based on certain assumptions not
+being violated, such as the absence of mutation, the
+absence of migration or selection, random mating, and
+an infinite population size. In other words, in the
+absence of any of these factors, the allele frequencies
+and the frequencies of the different genotypes will
+remain the same from one generation to the next, and
+genetic recombination due to sexual reproduction will
+not result in any changes in allele frequencies or genotype frequencies.
+
+harelip (cleft lip) A congenital (birth) deformity
+caused by a failure of developing tissues to fuse; a cleft
+in the upper lip, found on one or both sides of the midline. Often associated with a cleft palate.
+
+hard acid A LEWIS ACID with an acceptor center of
+
+haustorium A specialized structure of a parasitic
+
+low polarizability. It preferentially associates with
+HARD BASEs rather than with soft bases, in a qualitative
+sense (sometimes called HSAB rule). Conversely, a soft
+
+plant or entophyte, an organism that lives at least part
+of its life cycle within a host plant, that penetrates the
+living host and absorbs nutrients. In parasitic fungi, it
+
+hectare
+
+157
+
+is a hyphal tip that penetrates the host but not the cell
+membrane.
+
+Haversian system (osteon) A structural composition
+of compact bone that contains a Haversian canal, a
+longitudinally arranged vascular channel in the center
+of the osteon containing blood vessels and nerves;
+Haversian lamella, the circumferentially arranged layers of osteoid and osteocytes surrounding the canal;
+and the canaliculi, fine channels through the bone that
+provide a link between osteocytes.
+
+heart A muscular organ composed of cardiac muscle
+that pumps blood throughout the body.
+
+heat Kinetic energy in the process of being transferred from one object to another due to a temperature
+difference. It moves in one of three ways: radiation,
+conduction, or convection.
+
+heath hen Along with the passenger pigeon, the
+heath hen (Tympanuchus cupido cupido), a relative of
+the prairie chicken, is an example of extinction by
+human disturbance. Last observed on March 11, 1932,
+at James Green’s farm in West Tisbury, Martha’s Vineyard, Massachusetts, it became the victim of habitat
+conversion to crops and pastureland, as well as being
+hunted as game and for sport. It was a grounddwelling/nesting meadows seedeater ranging from
+Maine to Chesapeake Bay.
+See also EXTINCT SPECIES.
+
+heat-shock proteins (HSPs) A family of closely
+related proteins, widely distributed in virtually all
+organisms (plants, animals, microorganisms, and
+humans). Even though they are found in widely different sources, they show structural similarity. HSP
+expression increases in response to physiological
+stresses such as rise in temperature, pH changes, and
+oxygen deprivation. Many of these stresses can disrupt
+the three-dimensional structure, or folding, of a cell’s
+proteins, and so HSPs bind to those damaged proteins,
+helping them refold back into their proper shapes.
+
+Illustration of a section through a whole human heart showing
+the internal organization of chambers, valves, connecting arteries, and veins. The heart can be regarded as being two pumps:
+the right side (left on image) serving the lungs and the left side
+pushing blood around the general circulation. Oxygenated blood
+entering the heart from the lungs passes through the left atrium
+into the left ventricle (bottom right) before being distributed
+via the aorta (top, center). Deoxygenated blood enters the right
+atrium through the venae cavae (top left) prior to being pumped
+to the lungs from the right ventricle. (Courtesy © David Gifford/
+Photo Researchers, Inc.)
+
+They also help newly synthesized polypeptides fold
+and prevent premature interactions with other proteins. HSPs, also called chaperones, aid in the transport of proteins throughout the cell’s various
+compartments and aid in the destruction of peptides
+specific to tumors or pathogens.
+
+hectare A unit of land measurement. One hectare
+(ha) is equal to 2.5 acres.
+
+158
+
+hectare
+
+Insects and Man—An Exotic Dilemma
+By Timothy L. McCabe, Ph.D.
+Insects have long been recognized for their benefits as pollinators, honey producers, predators, and parasitoids, as
+well as for pure aesthetics, such as admiring the grace and
+beauty of a butterfly. They have also been recognized as
+vectors of disease, agricultural pests, defoliators of forests,
+bloodsuckers, and as having other characteristics unwanted or not admired by humans.
+Insects have only recently come to be appreciated by
+the scientific community and public for what they can tell us
+about the health of the environment. Their sheer diversity,
+estimated at 30 million species, and numbers (the world’s
+ant biomass equals the total human biomass) are evidence
+of their significance. In recent times, insects have been
+used for biocontrol, i.e., using one species to control the
+population of another. Klamath weed (Hypericum perforatum, also known as St. John’s-wort) control by a leaf beetle
+is a famous example. The Klamath weed leaf beetle,
+Chrysolina quadrigemina, intentionally introduced in 1946,
+feeds on the foliage of this weed in both the adult and larval
+stages. The Klamath weed leaf beetle has dramatically
+reduced the abundance and density of this weed in areas
+where fall temperatures are mild. This biological control
+agent is responsible for contributing to the impressive
+decline in St. John’s-wort on the Pacific coast.
+Introductions have led to mistakes that are equally
+dramatic. Another leaf beetle, the Colorado potato beetle
+(Leptinotarsa decemlineata), was introduced from the United States to Europe in the late 1920s, where it has become a
+serious potato pest. A parasitic fly (Compsilura) was intentionally introduced to the United States in the 1920s to control a newly established and very serious forest threat, the
+gypsy moth (Lymantria dispar). It took a long time for the fly
+to become established, and now it is an integral part of our
+fauna. However, this species of fly has five broods per year,
+while the gypsy moth only has one. The fly survives for the
+remainder of the year by attacking hundreds of species of
+native moths and butterflies, unrelated to the gypsy moth,
+and has suppressed their numbers to unprecedented low
+levels. The population of this fly has been estimated at
+16,000 individuals per acre in Connecticut. Clearly this
+“cure” for the gypsy moth was worse than the “disease,”
+having totally unexpected side effects.
+The honeybee is widely acclaimed for its ability to pollinate and for its honey production. However, this introduced bee, originally an Old World species, has displaced
+and probably caused the extinction of several bees native
+to the New World. The tracheal bee mite, a recent acciden-
+
+tal introduction, possibly from the Philippines, has had a
+catastrophic effect on the honeybee and honey production.
+The secondary impact of tracheal mites on native bees is an
+ongoing concern. The “killer” bee, an introduced strain of
+the honeybee, is another matter entirely.
+Not all introductions need be derived from another continent. Geographic barriers, such as the Rocky Mountains
+and the Great Plains, prevent the natural spread east and
+west on the North American continent. The western conifer
+seed bug (Leptoglossus occidentalis) was accidentally introduced from the West to a tree nursery in Iowa in 1956. From
+Iowa, the bug spread throughout the northeastern United
+States, reaching New York in 1992, where it has become a
+nuisance due to its proclivity to overwinter in houses.
+Insects are continually on the move. Even native populations exhibit periodic instability and can rapidly expand (or
+contract) a range that had been stable for decades, even
+centuries. The plain ringlet butterfly (Coenonympha tullia)
+has been moving south from Canada at a pace of nearly 40
+miles per year with no end in sight (except eventually an
+ocean).
+Even exotic plants have a profound impact on native
+plants and consequently on the associated insects. Glaciers
+“erased” the flora and fauna of the northern states thousands of years ago. Species with poor dispersal mechanisms have still not reinvaded since the glacial retreat
+15,000 years ago. Glaciers wiped out earthworms, but introduced earthworms have filled the void. One exotic earthworm species is so adept at removing organics that it
+actually mineralizes the soil in the process of feeding. Garlic
+mustard, also an introduction, loves mineralized soils and
+follows the earthworms. The Virginia white butterfly (Pieris
+virginiensis), a species threatened by competition with the
+introduced cabbage white butterfly (Pieris rapae), has a
+caterpillar that feeds on a native mustard, but the adult butterfly demonstrates an ovipositional preference for the
+introduced garlic mustard. Its caterpillar cannot survive on
+the garlic mustard, and as a consequence of this ovipositional preference, this species is disappearing in the wake
+of the encroaching garlic mustard. As an added insult, the
+diminished quality of the forest litter beneath the garlic
+mustard has led to a dramatic (more than 90 percent)
+decline in ground beetles, native denizens of the forest
+floor. This impact makes its way up the food chain as we
+witness declines in red-backed salamanders that feed on
+insects in the forest litter.
+Ladybugs have been intentionally introduced with wild
+abandon because of their reputation as voracious aphid
+eaters. Nearly half of North America’s ladybugs are not
+natives, but introductions. Our native nine-spotted ladybug
+
+hemichordates
+
+159
+
+(Coccinella novemnotata), the “official” New York State
+insect, was eradicated from New York by the seven-spotted
+ladybug (Coccinella septempunctata), an intentionally introduced European species. No nine-spotted ladybug has
+been collected in New York State since the 1940s, yet it had
+been a dominant species before the introduction of this
+competitor. Another exotic introduction, the Asian ladybug
+(Harmonia axyridis), made its way to the Northeast in the
+1990s and has partially displaced the previously introduced
+seven-spotted ladybug.
+It is now somewhat of a rarity to see a native ladybug
+in New York State. The level at which the various ladybugs
+compete is not that well understood. The nine-spotted and
+the seven-spotted are very close relatives, so the fact that
+they compete directly should not have surprised scientists.
+What is more surprising is that the distantly related Asian
+ladybug displaced the nine-spotted and many others,
+despite the lack of any close relationship. Parasites and
+diseases of introduced insects are some of the baggage
+that comes with these introductions. The introductions
+have evolved a resistance or at least a tolerance to these
+
+coevolved agents to which our native species have never
+been exposed. It is smallpox at an insect level.
+All the aforementioned ladybugs eat aphids, but they
+can be particular about which species and in what habitats.
+The diversity of native ladybug species was achieved
+through natural selection. Introductions upset the balance.
+We can never take back the dozens of introduced ladybugs.
+If all life (not just ladybugs) from all of the earth’s continents were mixed together tomorrow, it would result in a
+die-off of diversity that would parallel that of the Devonian
+extinction that occurred millions of years ago. This is what
+we are doing, albeit slowly, with accidental and purposeful
+introductions. Once an undesirable exotic has gained a
+foothold, we are caught up in a cycle of introducing predators, parasitoids, and diseases in an attempt to suppress or
+eradicate the original introduction. As shown by these
+examples, it often backfires.
+
+helium An inert gas; an element with atomic
+number 2. Helium is produced in stars and is the
+second most abundant element in the universe. Its
+atom contains two protons, two neutrons, and two
+electrons.
+See also ELEMENT.
+
+helper T cell A type of T cell needed to turn on antibody production by activating cytotoxic T cells and
+causing other immune responses in the body. They aid
+in helping B cells to make antibodies against thymusdependent antigens. TH1 and TH2 helper T cells
+secrete materials (interleukins and gamma interferon)
+that help cell-mediated immune response.
+
+—Timothy L. McCabe, Ph.D., is curator of
+entomology at New York State Museum in
+Albany, New York.
+
+helix A particular rigid left- or right-handed arrangement of a polymeric chain, characterized by the number of strands, the number (n) of units per turn, and its
+pitch (p), the distance the helix rises along its axis per
+full turn. Examples of single-stranded helices are the
+protein helices: α-helix: n = 3.6, p = 540 picometer;
+310-helix: n = 3.0, p = 600 picometer; π-helix: n = 4.4,
+p = 520 picometer.
+See also DOUBLE HELIX.
+
+helminth A worm or wormlike organism. Three
+major helminths exist that affect humans: the nematodes (roundworm), trematodes (flukes), and cestodes
+(tapeworms).
+See also PLATYHELMINTHES.
+
+heme A near-planar COORDINATION complex obtained
+from iron and the dianionic form of PORPHYRIN. Derivatives are known with substitutes at various positions on
+the ring named a, b, c, d, etc. Heme b, derived from PROTOPORPHYRIN IX, is the most frequently occurring heme.
+
+hemerythrin A
+
+dioxygen-carrying protein from
+marine invertebrates, containing an oxo-bridged dinuclear iron center.
+See also NUCLEARITY.
+
+hemichordates Consisting of only a few hundred
+species, the hemichordates include the acorn worms
+
+160
+
+hemochromatosis
+
+(e.g., Saccoglossus), which burrow in sand and mud,
+and pterobranchs (e.g., Rhabdopleura), tiny colonial
+animals. The hemichordates have a tripartite (threefold) division of the body, pharyngeal gill slit, a form of
+dorsal nerve cord, and a similar structure to a notochord. Graptolites, which comprise the class Graptolithina, are common fossils in Ordovician and
+Silurian rocks and are now considered hemichordates.
+
+hemochromatosis A genetic condition of massive
+iron overload leading to cirrhosis and/or other tissue
+damage attributable to iron.
+
+hemocyanin A dioxygen-carrying protein (from
+invertebrates, e.g., arthropods and mollusks), containing dinuclear TYPE 3 COPPER sites.
+See also NUCLEARITY.
+
+Hench, Philip Showalter (1896–1965) American
+Physician Philip Showalter Hench was born in
+Pittsburgh, Pennsylvania, on February 28, 1896, to
+Jacob Bixler Hench and Clara Showalter. After
+attending local schools he attended Lafayette College, Easton, Pennsylvania, and received a B.A. in
+1916. The following year he enlisted in the U.S.
+Army Medical Corps but was transferred to the
+reserve corps to finish his medical training. In 1920
+he received his doctorate in medicine from the University of Pittsburgh.
+He became the head of the Mayo Clinic Department of Rheumatic Disease in 1926, and by 1947 was
+professor of medicine. During World War II he
+became a consultant to the army surgeon general.
+During this period with the Mayo Clinic he isolated
+several steroids from the adrenal gland cortex and,
+working with Edward KENDALL, successfully conducted trials using cortisone on arthritic patients. Hench
+also treated patients with ACTH, a hormone produced by the pituitary gland that stimulates the
+
+hemoglobin A dioxygen-carrying heme protein of
+red blood cells, generally consisting of two alpha and
+two beta SUBUNITs, each containing one molecule of
+PROTOPORPHYRIN IX.
+See also BLOOD.
+
+hemolymph The body circulatory fluid found in
+invertebrates, functionally equivalent to the blood and
+lymph of the vertebrate circulatory system.
+
+hemophilia An inherited clotting problem that
+occurs, with few exceptions, in males. It delays coagulation of the blood, making hemorrhage difficult to control. Hemophilia A, called classical or standard
+hemophilia, is the most common form of the disorder
+and is due to a deficiency of a factor called factor VIII
+(FVIII). Hemophilia B, also called Christmas disease, is
+due to a deficiency of factor IX (FIX). A person with
+hemophilia does not bleed any faster than a normal person, but the bleeding continues for a much longer time.
+See also BLOOD.
+
+hemorrhoids (piles) Abnormally enlarged or dilated
+veins around the anal opening.
+
+Scanning electron micrograph of a human erythrocyte, or red
+blood cell, tangled in fibrin. Fibrin is the insoluble form of
+fibrinogen, a coagulation factor found in solution in blood plasma.
+Fibrinogen is converted to the insoluble protein fibrin when
+acted upon by the enzyme thromboplastin. Fibrin forms a fibrous
+meshwork, the basis of a blood clot, which is the essential
+mechanism for the arrest of bleeding. Red blood cells contain the
+pigment hemoglobin, the principal function of which is to transport
+oxygen around the body. Magnification: ×6900 (at 10 × 8 in. size).
+(Courtesy © Dr. Tony Brain/Photo Researchers, Inc.)
+
+heterochromatin
+adrenal gland. He shared with Edward C. Kendall and
+Tadeus REICHSTEIN the 1950 Nobel Prize in physiology or medicine for this pioneering work in the treatment of rheumatoid arthritis with cortisone and
+ACTH.
+He authored many papers in the field of rheumatology, received numerous awards, and belonged to
+several scientific organizations throughout his life. He
+died on March 30, 1965, in Ocho Rios, Jamaica.
+
+hepatic portal vessel A system of veins that delivers
+blood from glands and organs of the gastrointestinal
+tract (GIT) to the liver. A portal vein enters the liver at
+the porta hepatis and distributes venules and sinusoids,
+capillarylike vessels where blood becomes purified,
+before it goes into the inferior vena cava. The hepatic
+artery carries oxygen-rich blood to the liver from the
+heart and mixes with the portal vein in the sinusoids.
+Thus two filtering systems, the capillaries of the GIT
+and sinusoids of the liver, perform their tasks on the
+blood.
+
+herb Part of a plant that is used for medicinal, food,
+or aromatic properties.
+
+herbivore An animal that only eats plants to obtain
+its necessary nutrients for survival.
+See also CARNIVORE.
+
+hermaphrodite
+
+An individual with both male and
+female sexual reproductive organs and that functions
+as both male and female, producing both egg
+and sperm. The individual can be a simultaneous
+hermaphrodite, having both types of organs at the
+same time, or a sequential or successive hermaphrodite that has one type early in life and the other
+type later. If the female part forms first it is called protogynous hermaphroditism; it is called protandrous
+hermaphroditism if the male forms first.
+Some examples of hermaphrodites are most flukes,
+tapeworms, gastrotriches, earthworms, and even some
+humans.
+In plants, it is when male and female organs occur
+in the same flower of a single individual.
+
+161
+
+hernia A protrusion of a tissue or organ or a part of
+one through the wall of the abdominal cavity or other
+area. A hiatal hernia has part of the stomach protruding through the diaphragm and up into the chest and
+affects about 15 percent of the human population.
+
+Herodotus A Greek who lived ca. 400 B.C.E. and
+observed fossil seashells in the rocks of mountains. He
+interpreted these remains as once-living marine organisms and concluded that these areas must have been
+submerged in the past.
+
+Hess, Walter Rudolf (1881–1973) Swiss Physiologist Walter Rudolf Hess was born in Frauenfeld, in
+Aargau Canton, Switzerland, on March 17, 1881, to a
+teacher of physics. He received a doctor of medicine in
+1906 from the University of Zurich.
+Originally he began his career as an ophthalmologist for six years (1906–12), but dropped his practice
+and turned to the study of physiology at the University
+of Bonn. In 1917 he was nominated director of the
+Physiological Institute at Zurich, with corresponding
+teaching responsibilities, and later director of the Physiological Institute (1917–51) at the University of
+Zürich.
+He spent most of his life investigating the responses
+of behavior, respiration, and blood pressure by stimulating the diencephalon of cats using his own techniques. He was awarded the Nobel Prize in 1949 for
+his work related to the diencephalon.
+Among Hess’s books is The Biology of Mind
+(1964). He died on August 12, 1973.
+
+heterochromatin Most cell nuclei contain varying
+amounts of functional (active) and nonfunctional (inactive) DNA. Functional DNA is called euchromatin,
+while nonfunctional or inactive is called heterochromatin. The latter is DNA that is so tightly packaged it
+cannot transcript. Two forms exist: constitutive heterochromatin, where portions of the chromosome are
+always inactive, and facultative heterochromatin,
+where portions of the chromosome are active in some
+cells at one time but are inactive now (such as the Y
+chromosome and Barr bodies). A gene is closed or inaccessible and not expressed if it is heterochromatin.
+
+162
+
+heterochrony
+
+heterochrony An evolutionary change in developmental timing in the relative time or rate of appearance
+or development of a character. The morphological outcomes of changes in rates and timing of development
+are paedomorphosis (less growth) or peramorphosis
+(more growth). Peramorphosis is the extended or exaggerated shape of the adult descendant relative to the
+adult ancestor; its later ontogenetic stages retain characteristics from earlier stages of an ancestor. Paedomorphosis is where the adult descendant retains a more
+juvenile looking shape or looks more like the juvenile
+form of its adult ancestor; its development goes further
+than the ancestor and produces exaggerated adult
+traits. Paedomorphosis can happen as a result of beginning late (postdisplacement), ending early (progensis),
+or slowing in the growth rate (neoteny). Likewise, peramorphosis can result from starting early (predisplacement), ending late (hypermorphosis), or having a
+greater growth rate (acceleration).
+
+Heteroptera A suborder known as true bugs. They
+have very distinctive front wings, called hemelytra. The
+basal half is leathery and the apical half is membranous.
+They have elongate, piercing-sucking mouthparts.
+Worldwide in distribution, there are more than 50,000
+species. Two families are ectoparasites. The Cimicidae
+(bed bugs) live on birds and mammals including
+humans, and the Polyctenidae (bat bugs) live on bats.
+
+heteroreceptor A RECEPTOR regulating the synthesis
+and/or the release of mediators other than its own ligand.
+See also AUTORECEPTOR.
+
+heterosexual Having an affection for members of
+the opposite sex, i.e., male attracted to female.
+See also HOMOSEXUAL.
+
+heterosis Vigorous, productive hybrids that result from
+heterocyst A large, thick-walled, specialized cell
+working in anoxic (oxygen absent) conditions that
+engages in nitrogen fixation from the air on some filamentous cyanobacteria; an autotrophic organism.
+
+heteroecious A parasite that starts its life cycle on one
+
+a directed cross between two pure-breeding plant lines.
+
+heterosporous Producing two types of spores differing in size and sex. Plant sporophytes that produce two
+kinds of spores that develop into either male or female
+gametophytes.
+
+organism and then affects a second host species to complete the cycle, e.g., peach-potato aphid (Myzus persicae).
+
+heterogamy Producing gametes of two different
+types from unlike individuals, e.g., egg and sperm. The
+tendency for unlike types to mate with unlike types.
+
+heterotrophic organisms Organisms that are not
+able to synthesize cell components from carbon dioxide
+as a sole carbon source. Heterotrophic organisms use
+preformed oxidizable organic SUBSTRATEs such as glucose as carbon and energy sources, while energy is
+gained through chemical processes (chemoheterotrophy) or through light sources (photoheterotrophy).
+
+heterolysis (heterolytic cleavage or heterolytic fission)
+The cleavage of a bond so that both bonding electrons
+remain with one of the two fragments between which
+the bond is broken.
+
+heterozygote A diploid organism or cell that has
+inherited different alleles, at a particular locus, from each
+parent (i.e., Aa individual); a form of polymorphism.
+
+heteromorphic Having different forms at different
+periods of the life cycle, as in stages of insect metamorphosis and the life cycle of modern plants, where the
+sporophyte and gametophyte generations have different
+morphology.
+
+heterozygote advantage (overdominance) The evolutionary mechanism that ensures that eukaryotic heterozygote individuals (Aa) leave more offspring than
+homozygote (AA or aa) individuals, thereby preserving
+
+Hill, Archibald Vivian
+genetic variation; condition in which heterozygotes
+have higher fitness than homozygotes.
+
+163
+
+slows the heart and breathing, and reduces the need for
+food for extended periods of time, usually during periods of cold. Examples of hibernators are bears, bats,
+snakes, frogs, squirrels, turtles, and some birds.
+
+heterozygous Two different alleles of a particular
+gene present within the same cell; a diploid individual
+having different alleles of one or more genes producing
+gametes of different genotypes.
+
+high-spin See LOW-SPIN.
+
+Hill, Archibald Vivian (1886–1977) British PhysiolHeymans, Corneille Jean-François (1892–1968)
+Belgian Physiologist Corneille Jean-François Heymans
+was born in Ghent, Belgium, on March 28, 1892, to
+J. F. Heymans, a former professor of pharmacology and
+rector of the University of Ghent, and who founded the
+J. F. Heymans Institute of Pharmacology and Therapeutics at the same university.
+Corneille received his secondary education at the
+St. Lievens College (Ghent), St. Jozefs College (Turnhout), and St. Barbara College (Ghent). He pursued his
+medical education at the University of Ghent and
+received a doctor’s degree in 1920. After graduation he
+worked at various colleges until 1922, when he became
+lecturer in pharmacodynamics at the University of
+Ghent. In 1930 he succeeded his father as professor of
+pharmacology and was appointed head of the department of pharmacology, pharmacodynamics, and toxicology; at the same time he became director of the J. F.
+Heymans Institute, retiring in 1963.
+His research was directed toward the physiology
+and pharmacology of respiration, blood circulation,
+metabolism, and pharmacological problems. He discovered chemoreceptors in the cardio-aortic and carotid
+sinus areas, and made contributions to knowledge of
+arterial blood pressure and hypertension. He was awarded the Nobel Prize in physiology or medicine in 1938 for
+his work on the regulatory effect of the cardio-aortic and
+the carotid sinus areas in the regulation of respiration.
+He wrote more than 800 scientific papers, was
+active in a number of professional organizations, and
+was publisher and editor-in-chief of the Archives Internationales de Pharmacodynamie et de Thérapie, founded in 1895 by his father and Professor E. Gley in Paris.
+He died on July 18, 1968, in Knokke.
+
+hibernation A physiological state of dormancy, a
+sleeplike condition, that lowers body temperature,
+
+ogist Archibald Vivian Hill was born in Bristol on
+September 26, 1886. After an early education at Blundell’s School, Tiverton, he entered Trinity College,
+Cambridge, with scholarships. He studied mathematics
+but was urged to go into physiology by one of his
+teachers, Walter Morley Fletcher.
+In 1909 he began study on the nature of muscular
+contraction and the dependence of heat production on
+the length of muscle fiber. From 1911 to 1914, until
+the start of World War I, he continued his work on the
+physiology of muscular contraction at Cambridge as
+well as other studies on nerve impulse, hemoglobin,
+and calorimetry.
+In 1926 he was appointed the Royal Society’s
+Foulerton research professor and was in charge of
+the biophysics laboratory at University College until
+1952.
+His work on muscle function, especially the observation and measurement of thermal changes associated
+with muscle function, was later extended to similar
+studies on the mechanism of the passage of nerve
+impulses. He coined the term oxygen debt to describe
+the process of recovery after exercise.
+He discovered and measured heat production associated with nerve impulses and analyzed physical and
+chemical changes associated with nerve excitation,
+among other studies. In 1922 he won the Nobel Prize
+in physiology or medicine (with Otto MEYERHOF) for
+work on chemical and mechanical events in muscle
+contraction such as the production of heat in muscles.
+This research helped establish the origin of muscular
+force in the breakdown of carbohydrates while forming
+lactic acid in the muscle.
+His important works include Muscular Activity
+(1926), Muscular Movement in Man (1927), Living
+Machinery (1927), The Ethical Dilemma of Science
+and Other Writings (1960), and Traits and Trials in
+Physiology (1965).
+
+164
+
+hill topping
+
+He was a member of several scientific societies and
+was elected a fellow of the Royal Society in 1918, serving as secretary for the period 1935–45, and foreign
+secretary in 1946. Hill died on June 3, 1977.
+
+hill topping A behavior exhibited by butterflies
+where males and females congregate at a high point in
+the landscape, increasing each individual butterfly’s
+chance of finding a mate.
+
+histone A basic unit of chromatin structure; several
+types of protein characteristically associated with the
+DNA in chromosomes in the cell nucleus of eukaryotes.
+They function to coil DNA into nucleosomes, which
+are a combination of eight histones (a pair each of
+H2A, H2B, H3, and H4) wrapped by two turns of a
+DNA molecule. A high number of positively charged
+amino acids bind to the negatively charged DNA.
+
+HIV See AIDS.
+hilum The area where blood vessels, nerves, and
+ducts enter an organ.
+
+HiPIP Formerly used abbreviation for high-potential
+IRON–SULFUR PROTEIN, now classed as a FERREDOXIN.
+
+holoblastic cleavage A complete and equal division
+of the egg in an early embryo that has little yolk. Characteristic of amphibians, mammals, nonvertebrate
+chordates, echinoderms, most mollusks, annelids, flatworms, and nematodes.
+
+An ELECTRON TRANSFER PROTEIN from photosynthetic
+and other bacteria, containing a [4FE-4S] CLUSTER that
+undergoes oxidation-reduction between the [4Fe-4S]2+
+and [4Fe-4S]3+ states.
+See also PHOTOSYNTHESIS.
+
+holocene The present epoch of geological time start-
+
+hirudin A nonenzymatic chemical secreted from the
+
+holoenzyme An ENZYME containing its characteristic
+
+leech that prevents blood clotting. Today, the genetically engineered lepirudin and desirudin and the synthetic
+bivalirudin are used as anticoagulants.
+
+PROSTHETIC GROUP(s) and/or metal(s).
+
+histamine A hormone and chemical transmitter
+found in plant and animal tissues. In humans it is
+involved in local immune response that will cause blood
+vessels to dilate during an inflammatory response; also
+regulates stomach acid production, dilates capillaries,
+and decreases blood pressure. It increases permeability
+of the walls of blood vessels by vasodilation when
+released from mast cells and causes the common symptoms of allergies such as running nose and watering
+eyes. It will also shut the airways in order to prevent
+allergens from entering, making it difficult to breath.
+Antihistamines are used to counteract this reaction.
+
+histology The study of the microscopic structure of
+plant and animal tissue.
+
+ing approximately 10,000 years ago to the present.
+See also GEOLOGICAL TIME.
+
+holotype The exact specimen of a new animal or
+plant representing what is meant by the new name and
+designated so by publication. The holotype specimen
+does not have to be the first ever collected, but it is the
+official one with which all others are compared.
+
+homeobox (HOX genes) A short stretch of similar or
+identical 180-base-pair (nucleotide) sequences of DNA
+within a homeotic gene in most eukaryotic organisms
+that plays a major role in controlling body development by regulating patterns of differentiation. Homeotic genes create segments in an embryo that become
+specific organs or tissues. Homeoboxes determine positional cell differentiation and development. Mutations
+in these genes will cause one body part to convert into
+a totally different one.
+See also HOMEOTIC GENE.
+
+homosexual
+
+165
+
+homeosis The replacement of one body part by
+
+homologue Used to describe a compound belonging
+
+another caused by mutations or environmental factors
+initiating developmental anomalies.
+
+to a series of compounds differing from each other by a
+repeating unit, such as a methylene group, a peptide
+residue, etc. Also refers to one member of a chromosome pair.
+
+homeostasis The ability of an organism to automatically maintain a constant internal condition regardless
+of the external environment.
+
+homology The similarity of characteristics that
+
+stant body temperature.
+
+result from a shared ancestry; the relationship between
+structures in different organisms that are united by
+modification of the same structure, gene, or set of genes
+of a common ancestor.
+
+homeotic gene Controls the overall body plan of ani-
+
+homolysis (homolytic cleavage or homolytic fission)
+
+mals by controlling the developmental fate of groups of
+cells. A homeotic mutation results in the replacement of
+one type of body part in place of another.
+See also HOMEOBOX.
+
+The cleavage of a bond so that each of the molecular
+fragments between which the bond is broken retains
+one of the bonding electrons.
+
+homeothermic The process of maintaining a con-
+
+hominoids A collective term used for humans and
+apes.
+
+homogamy The tendency for similar types to mate
+with similar types.
+
+homologous chromosomes A pair of chromosomes
+(homologues); contains the same length, gene position,
+centromere location, and same characters at corresponding loci, with one homologue coming from the
+mother and another from the father. Homologous
+chromosomes line up with each other and then separate during meiosis.
+See also CHROMOSOME.
+
+homologous structures Characteristics or parts in
+different animals that may have served the same general function and are shared with related species and
+inherited from a common ancestor. In related species,
+they may have the same evolutionary origin, but their
+functions may differ. Examples include the front fins of
+a whale, forelimb of a bat or horse, and human and
+chimp arm bones.
+
+homonomy (serial homology) Organs that are identical or of similar construction within the same organism (e.g., segments in annelid worms).
+
+homoplasy The possession by two or more species
+of a similar characteristic that has not evolved in those
+species from a common ancestor. Instead, these characteristics derive from convergent evolution, parallel evolution, or character reversal. An example is the wings
+of insects and the wings of the flying dinosaurs, the
+pterosaurs.
+
+Homoptera An order of insects with beaklike piercing-sucking mouthparts that include cicadas, aphids,
+tree and leaf hoppers, and scale insects. The forewings
+are either wholly membranous or wholly leathery. The
+wings rest on the back in the shape of a tent, e.g.,
+cicadas, frog-hoppers, and aphids. They are found
+worldwide and are plant feeders.
+
+homosexual Having an affection for members of the
+same sex, i.e., male attracted to male or female attracted to female (lesbianism).
+See also HETEROSEXUAL.
+
+166
+
+homosporous
+
+homosporous Plants that produce a single type of
+spore that develops into a bisexual gametophyte and
+has both male and female sex organs.
+
+homozygous Having two identical forms of a particular gene.
+
+Hooke,
+
+Robert (1635–1703) English Physicist,
+Astronomer Considered one of the greatest scientists of
+the 17th century, and second only to Sir Isaac Newton,
+Robert Hooke was born in Freshwater, Isle of Wight, on
+July 18, 1635, the son of John Hooke, a clergyman.
+He entered Westminster School in 1648 at the age
+of 13, and then attended Christ College, Oxford, in
+1653, where many of the best English scientists were
+congregating, such as Robert Boyle, Christopher Wren
+(astronomer), John Wilkins (founder of the Royal Society), and William Petty (cartographer). He never
+received a bachelor’s degree, was nominated for the
+M.A. in 1663 by Lord Clarendon, the chancellor of the
+university, and given an M.D. at Doctors’ Commons in
+1691, also by patronage.
+Hooke’s first publication of his own work in 1661
+was a small pamphlet on capillary action. Shortly after,
+in 1662, he was appointed the first curator of experiments at the newly founded Royal Society of London.
+The society, also known as The Royal Society of London for Improving Natural Knowledge, was founded
+on November 28, 1660, to discuss the latest developments in science, philosophy, and the arts. The founding fathers, consisting of 12 men, began after a lecture
+by Christopher Wren at Gresham College. The group
+included Wren, Boyle, John Wilkins, Sir Robert Moray,
+and William Brouncker. This position gave Hooke a
+unique opportunity to familiarize himself with the latest progress in science.
+Part of Hooke’s job was to demonstrate and lecture
+on several experiments at the Royal Society at each
+weekly meeting. This led him to many observations
+and inventions in a number of fields, including astronomy, physics, and meteorology. He excelled at this job,
+and in 1663 Hooke was elected a fellow of the society,
+becoming not just an employee but on equal footing
+with the other members.
+Hooke took advantage of his experience and position. He invented the first reflecting telescope, the spi-
+
+ral spring in watches, an iris diaphragm for telescopes
+(now used in cameras instead), the universal joint, the
+first screw-divided quadrant, a compound microscope,
+an odometer, a wheel-cutting machine, a hearing aid, a
+new type of glass, and carriage improvements. Despite
+all of these accomplishments, he remains one of the
+most neglected scientists, due to his argumentative style
+and the apparent retribution by his enemies such as
+Newton.
+Hooke became a professor of physics at Gresham
+College in 1665 and stayed there for his entire life. It
+was also where the Royal Society met until after his
+death. Hooke also served as the society’s secretary from
+1677 to 1683.
+The year 1665 is another milestone year for
+Hooke, since that is when he published his major work
+Micrographia, the first treatment on microscopy, and
+where he demonstrated his remarkable powers of
+observation and his skillful microscopic investigation in
+the fields of botany, chemistry, and meteorology. Within this work, he made many acute observations, illustrated with intricate drawings, and proposed several
+theories.
+Hooke was the first to discover plant cells and he
+coined the word cell, which he attributed to the porous
+structure of cork, although he failed to realize that cells
+were the basic units of life. He made detailed observations, some of the first, on insects, sponges, bryozoans,
+foraminifera, and even birds. He was the first to examine fossils under a microscope and concluded that
+many fossils represented organisms that no longer
+existed on Earth.
+Because of his controversies—he had competing
+claims with Christian Huyghens over the invention of
+the spring regulator and with Newton, first over optics
+(1672) and, second, over the formulation of the inverse
+square law of gravitation (1686)—Hooke fell out of
+favor in the scientific community. He died in London on
+March 3, 1703, and was buried in Bishopsgate. However, sometime in the 19th century his bones were
+removed, and no one knows where he is buried today.
+
+hookworms Tiny parasitic nematode worms belonging to the family Ancylostomatidae. They attach themselves to the intestinal walls of humans with hooked
+mouthparts. Hookworms (Necator and Ancylostoma
+spp.) are responsible for ancylostomiasis.
+
+Human Genome Project
+
+Hopkins, Frederick Gowland (1861–1947) English
+Biochemist Frederick Gowland Hopkins was born on
+June 20, 1861, in Eastbourne, England, to a bookseller
+in Bishopsgate Street, London, who died when Frederick was an infant.
+In 1871 he attended the City of London School,
+and at the early age of 17, he published a paper in The
+Entomologist on the bombardier beetle. He went to
+University College, London, where he became the assistant to Sir Thomas Stevenson, an expert on poisoning.
+In 1888 he became a medical student at Guy’s Hospital, London.
+In 1894 he graduated in medicine and taught physiology and toxicology at Guy’s Hospital for four years,
+and in 1898 he moved to Cambridge. He was appointed fellow and tutor at Emmanuel College, Cambridge.
+Hopkins established biochemistry as a field in
+Great Britain. He discovered how to isolate the amino
+acid tryptophan and identified its structure, discovered
+enzymes, and isolated glutathione. For his research on
+discovering growth-stimulating vitamin, which he
+called “accessory substances,” he was awarded the
+Nobel Prize in 1929 in medicine or physiology. He
+actually isolated vitamins C, A, and D.
+Hopkins was knighted in 1925 and received the
+Order of Merit in 1935. Hopkins died in 1947 at the
+age of 86. The Sir Frederick Gowland Hopkins Memorial Lecture of the Biochemical Society, named in his
+honor, is presented by a lecturer to assess the impact of
+recent advances in his or her particular field on developments in biochemistry. The award is made every two
+to three years and the lecturer is presented with a
+medal and £1,000.
+
+hormone A substance produced by endocrine glands,
+released in very low concentration into the bloodstream, and which exerts regulatory effects on specific
+organs or tissues distant from the site of secretion.
+See also GLANDs.
+
+Houssay, Bernardo Alberto (1887–1971) Argentine
+Physiologist Bernardo Alberto Houssay was born in
+Buenos Aires, Argentina, on April 10, 1887, to Dr.
+Albert and Clara Houssay (née Laffont), who had
+come to Argentina from France. His father was a barrister. Houssay’s early education was at a private
+
+167
+
+school, the Colegio Británico. He then entered the
+School of Pharmacy of the University of Buenos Aires
+at the age of 14, graduating in 1904. He had already
+begun studying medicine and, in 1907, before completing his studies, took up a post in the department of
+physiology and began research that resulted in his
+receiving an M.D. in 1911.
+In 1910 he was appointed professor of physiology
+in the university’s school of veterinary medicine. In
+1919 he became professor of physiology in the medical
+school at Buenos Aires University and also organized
+the Institute of Physiology at the medical school, making it a center with an international reputation. He
+remained professor and director of the institute until
+1943, when the government then in power deprived
+him of his post, the result of his voicing the opinion
+that there should be effective democracy in the country. In 1955 a new government reinstated him in the
+university.
+He demonstrated that a hormone secreted by the
+pituitary prevented metabolism of sugar and that injections of pituitary extract induced symptoms of diabetes. He was awarded the 1947 Nobel Prize in
+physiology or medicine for this work on the functions
+of the pituitary gland.
+In 1949 he came to the United States as a special
+research fellow at the National Institutes of Health.
+During his lifetime, Houssay authored more than 500
+papers and several books and won many scientific
+prizes and awards. He died on September 21, 1971.
+
+Human Genome Project The Human Genome Project (HGP) is an international research effort to determine the DNA sequence of the entire human genome.
+Contributors to the HGP include the National Institutes of Health (NIH); the U.S. Department of Energy
+(DOE); numerous universities throughout the United
+States; and international partners in the United Kingdom, France, Germany, Japan, and China.
+Begun in 1990, the U.S. Human Genome Project is
+a long-term effort coordinated by the Department of
+Energy and the National Institutes of Health. The goals
+of the project are to identify all of the approximately
+30,000 genes in human DNA; determine the sequences
+of the 3 billion chemical base pairs that make up human
+DNA; store this information in databases; improve
+tools for data analysis; transfer related technologies to
+
+168
+
+humoral immunity
+
+the private sector; and address the ethical, legal, and
+social issues (ELSI) that may arise from the project.
+See also GENE.
+
+humoral immunity A form of immune reaction that
+attacks bacteria and viruses found in body fluids using
+antibodies synthesized by the B lymphocytes that circulate in blood plasma and lymph. These fluids were once
+called “humors.”
+
+Huxley, T. H. A 19th-century evolutionist who dis-
+
+contact and form hybrids. Where two geographical
+races of a single species overlap, hybrids and intermediates can outnumber the pure forms in the overlap
+region. What determines whether there will be two
+species or one is the balance between gene flow and
+selection against hybrids.
+
+hydration Addition of water or the elements of
+water (i.e., H and OH) to a molecular entity. The term
+is also used in a more restricted sense for the process: A
+(gas) ➔ A (aqueous solution).
+See also AQUATION and SOLVATION.
+
+covered the unbroken horse lineage from the Eocene to
+the Holocene (recent) epochs, perhaps the longest and
+most complete evolutionary sequence in the fossil
+record.
+
+hydrogen.
+
+hyaline A clear or transparent structure such as a
+
+hydrocephalus A condition in which the head
+
+wing of a dragonfly (e.g., Aeshna canadensis and Sympetrum vicinum), or an amorphous texture due to
+accumulation of intra- or extracellular material.
+
+becomes enlarged and expanded beyond normal size
+due to congenital or other causes.
+
+hydrocarbon A compound made of only carbon and
+
+hydrogenase An ENZYME, dihydrogen acceptor OXIhybrid The offspring produced by genetically distinct
+different parents. Mating can be within species
+(intraspecific) as well as between species (interspecific).
+
+hybridization Producing hybrids from interbreeding
+two species. In genetics, it is the annealing of two complementary strands of DNA, or an RNA strand to a
+complementary DNA strand.
+
+DOREDUCTASE, that catalyzes the formation or oxidation of H2. Hydrogenases are of various types. One
+class ([Fe]-hydrogenases) contains only IRON–SULFUR
+CLUSTERs. The other major class ([NiFe]-hydrogenases)
+has a nickel-containing center and iron–sulfur clusters;
+a variation of the latter type ([NiFeSe]-hydrogenases)
+contains selenocysteine.
+
+hydrogen bond
+hybridoma The fusion of two different cells to create a hybrid cell that secretes a single specific antibody,
+e.g., the fusion of a spleen cell and a cancer cell, or a T
+lymphocyte with a lymphoma cell.
+
+hybrid vigor Increased vitality or success of a hybrid
+over its inbred parents.
+
+hybrid zone A geographical territory where previously isolated or genetically distinct populations make
+
+A form of association between an
+electronegative atom and a hydrogen atom attached to
+a second, relatively electronegative atom. It is best
+considered as an electrostatic interaction, heightened
+by the small size of hydrogen, that permits proximity
+of the interacting dipoles or charges. Both electronegative atoms are usually (but not necessarily) from the
+first row of the periodic table, e.g., N, O, or F. Hydrogen bonds can be intermolecular or intramolecular.
+With a few exceptions, usually involving fluorine, the
+associated energies are less than 20–25 kJ mol–1 (5–6
+kcal mol–1).
+A type of bond formed when the partially positive
+hydrogen atom of a polar covalent bond in one
+
+hyperfine
+molecule is attracted to the partially negative atom of a
+polar covalent bond in another.
+
+hydrogen ion (hydron) A single proton with a
+
+169
+
+hydrophobicity The association of nonpolar groups
+or molecules in an aqueous environment that arises
+from the tendency of water to exclude nonpolar
+molecules.
+See also LIPOPHILICITY.
+
+charge of +1.
+See also HYDRON; ION.
+
+hydrostatic skeleton A skeletal system created by
+hydrolase An ENZYME of EC class 3, also known
+as a hydro-LYASE, that catalyzes the HYDROLYSIS of a
+SUBSTRATE.
+See also EC NOMENCLATURE FOR ENZYMES.
+
+hydrolysis
+
+SOLVOLYSIS by water.
+
+the pressure caused by fluid-filled closed areas that support rigidity in an organism or one of its parts. Many
+invertebrates have hydrostatic skeletons. Earthworms
+are an example.
+
+hydroxyl group A functional group that has a
+hydrogen atom joined to an oxygen atom by a polar
+covalent bond (–OH). When put in solution with
+water, they form alcohols.
+
+hydron General name for the ion H+, either in natural abundance or where it is not desired to distinguish
+between the isotopes, such as proton for 1H+, deuteron
+for 2H+, and triton for 3H+.
+
+hydroxyl ion (–OH). One atom each of oxygen and
+hydrogen bonded into an ion that carries a negative
+charge.
+See also ION.
+
+hydrophilic “Water loving.” The capacity of a
+molecular entity or of a substituent to interact with
+polar solvents, in particular with water, or with other
+polar groups. Hydrophilic molecules dissolve easily in
+water, but not in fats or oils.
+
+Hymenoptera A large order of insects having two
+pairs of membranous wings (hymen means “membrane”) coupled by a row of tiny hooks. Examples
+include ants, bees, sawflies, and wasps.
+
+hydrophilicity The tendency of a molecule to be solvated by water.
+
+hydrophobic A molecule or substance that does not
+associate, bond, or dissolve in water. Hydrophobic
+molecules dissolve easily in fats and oils.
+
+hyperactive A state of excessive muscular activity or
+a condition when a particular portion of the body is
+excessively active, e.g., a gland that produces too much
+of its particular hormone. Often referred to in attention
+deficit hyperactivity disorder (ADHD) in children.
+
+hyperendemic Disease organisms that exist in a host
+hydrophobic interaction The tendency of hydrocarbons (or of lipophilic hydrocarbonlike groups in
+solutes) to form intermolecular aggregates in an aqueous medium as well as analogous intramolecular interactions. The name arises from the attribution of the
+phenomenon to the apparent repulsion between water
+and hydrocarbons. Use of the misleading alternative
+term hydrophobic bond is discouraged.
+
+population at very high rates. The human papillomavirus is a large group of viruses that are hyperendemic in humans. They cause common warts, such as
+plantar and genital warts.
+
+hyperfine See ELECTRON PARAMAGNETIC RESONANCE
+SPECTROSCOPY.
+
+170
+
+hyperparasitoid
+
+Science and the Spiritual Factor
+By John McConnell
+For the most part, the scientific community has avoided
+questions that cannot be measured, analyzed, and evaluated using their present tools and procedures. An example
+of this is the scientist who stated that she would consider
+the possible existence of a soul—as soon as they determined the part of the brain that provided communication
+with the soul.
+Most people believe that they have a soul and consider the issues of life after death, the existence and
+nature of God, and the meaning of life. Religious beliefs
+and values enable them to relate to the unknown with benefit to their personal values, conduct, and happiness.
+However, most scientists by their indifference and skepticism have tended to undermine the value of faith and treat
+it as superstition.
+In these matters, hypotheses that cannot be proved or
+disproved should be judged, or at least acknowledged of
+value, by the results in the lives of individuals who practice
+their faith.
+The one belief that science has mathematically proved
+is the existence and benefit of love. (See Von Foerster,
+Heinz. Logical Structure of Environment and Its Internal
+Representation. Zeeland, Mich.: Herman Miller Inc., 1963.)
+Love can thus provide the test of hypotheses about phenomena of mind and spirit that presently defy explanation.
+So now ultimate questions about reality, which remain profound mysteries that cannot be approached by scientific
+measurements or methods, can nevertheless be recognized
+and pursued through articles of faith and practice. If reality
+is consistent, then the truth and the value of a faith or belief
+can be judged by the increase and depth of love—or creative altruism—in the lives of those who practice at belief.
+Prayer to a personal God and practice of the Sermon
+on the Mount has inspired personal love and courage and
+led to great peaceful changes for social freedom and justice. (See This Freedom Whence by John Wesley Brady,
+and Communism and Christ by Charles Loury.)
+Science must no longer negate the values of religious
+belief, but rather strengthen and support the importance of
+faith—of using the personal metaphor that increases the
+
+hyperparasitoid A parasitoid that lives on another
+parasitoid, e.g., members of the families Perilampidae,
+Signiphoridae, and Elasmidae.

@@ -1,0 +1,51 @@
+Sistemas de Equações Lineares — Guia de Referência
+
+Definição:
+Um sistema de equações lineares consiste em múltiplas equações com as mesmas variáveis.
+O objetivo é encontrar valores das variáveis que satisfaçam todas as equações simultaneamente.
+
+Tipos de sistemas suportados:
+- Sistemas 2x2: duas equações, duas variáveis (x, y)
+- Sistemas 3x3: três equações, três variáveis (x, y, z)  
+- Sistemas 4x4: quatro equações, quatro variáveis (w, x, y, z)
+
+Métodos de solução:
+1. Eliminação de Gauss: transformar o sistema em forma escalonada
+2. Substituição: resolver uma variável e substituir nas outras equações
+3. Determinantes (Regra de Cramer): para sistemas pequenos com solução única
+
+Exemplo 2x2:
+3x + 4y = 7
+x - y = 3
+Solução: x = 5, y = -2
+
+Exemplo 3x3:
+x + 2y - z = 5
+2x - y + 3z = 1  
+x + y + z = 6
+Solução: x = 1, y = 2, z = 0
+
+Exemplo 4x4:
+w + x + y + z = 10
+w - x + y - z = 0
+2w + x - y + z = 5
+w + 2x + y - z = 8
+Solução: w = 2, x = 3, y = 2, z = 3
+
+Casos especiais:
+- Sistema inconsistente: não tem solução (equações contraditórias)
+- Sistema indeterminado: infinitas soluções (equações dependentes)
+- Sistema único: uma solução exata (caso mais comum)
+
+Aplicações práticas:
+- Problemas de mistura e concentração
+- Análise de circuitos elétricos
+- Otimização de recursos
+- Modelagem econômica e financeira
+- Geometria analítica (intersecção de planos)
+
+Dicas de resolução:
+- Organize as equações claramente antes de resolver
+- Verifique a solução substituindo os valores nas equações originais
+- Use eliminação sistemática para evitar erros aritméticos
+- Para sistemas grandes, prefira métodos computacionais

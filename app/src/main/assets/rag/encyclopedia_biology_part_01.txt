@@ -1,0 +1,1394 @@
+Encyclopedia of Biology (Don Rittner & Timothy L. McCabe) — Part 1 of 21
+Subject: Biology | Reference encyclopedia entries A–Z
+
+ENTRIES A–Z
+
+A
+ABO blood groups Blood group antibodies (A, B,
+
+This hormone also acts as a stress agent that helps
+a plant deal with adverse conditions. For example,
+ABA accumulates on leaves and causes stomata to
+close, reducing the loss of water when a plant begins to
+wilt.
+In 1963, abscisic acid was first identified and characterized by Frederick Addicott and colleagues. In
+1965, the chemical structure of ABA was defined, and
+in 1967, it was formally called abscisic acid.
+
+AB, O) that may destroy red blood cells bearing the antigen to which they are directed; also called “agglutinins.”
+These red-cell antigens are the phenotypic expression of
+inherited genes, and the frequency of the four main
+groups varies in populations throughout the world.
+The antigens of the ABO system are an integral part of
+the red-cell membrane as well as all cells throughout the
+body and are the most important in transfusion practice.
+See also LANDSTEINER, KARL.
+
+absorption spectrum Different pigments absorb
+light of different wavelengths. For example, chlorophyll effectively absorbs blue and red. The absorption
+spectrum of a pigment is produced by examining,
+through the pigment and an instrument called a spectroscope, a continuous spectrum of radiation. The
+energies removed from the continuous spectrum by the
+absorbing pigment show up as black lines or bands and
+can be graphed.
+
+abortion The termination of gestation before the
+fetus can survive on its own.
+
+abscisic acid (ABA) A plant hormone (C15H20O4)
+and weak acid that generally acts to inhibit growth,
+induces dormancy, and helps the plant tolerate stressful
+conditions by closing stomata. Abscisic acid was
+named based on a belief that the hormone caused the
+abscission (shedding) of leaves from deciduous trees
+during the fall.
+At times when a plant needs to slow down growth
+and assume a resting (dormant) stage, abscisic acid is
+produced in the terminal bud, which slows down
+growth and directs the leaf primordia to develop scales
+that protect the dormant bud during winter. Because
+the hormone also inhibits cell division in the vascular
+cambium, both primary and secondary growth are put
+on hold during winter.
+
+abyssal zone The portion of the ocean floor below
+1,000–2,000 m (3,281–6,561 ft.), where light does not
+penetrate and where temperatures are cold and pressures are intense. It lies seaward of the continental
+slope and covers approximately 75 percent of the
+ocean floor. The temperature does not rise above 4°C.
+Because oxygen is present, a diverse community of
+invertebrates and fishes do exist, and some have adapted to harsh environments such as hydrothermal vents
+1
+
+2
+
+acclimatization
+
+of volcanic creation. Food-producing organisms at this
+depth are chemoautotrophic prokaryotes and not photosynthetic producers.
+See also OCEANIC ZONE.
+
+shared the 1953 Nobel Prize in physiology or medicine
+with HANS KREBS.
+See also KREBS CYCLE.
+
+achiral See CHIRALITY.
+acclimatization
+
+Acclimatization is the progressive
+physiological adjustment or adaptation by an organism to a change in an environmental factor, such as
+temperature, or in conditions that would reduce the
+amount of oxygen to its cells. This adjustment can
+take place immediately or over a period of days or
+weeks. For example, the human body produces more
+erythrocytes (red blood cells) in response to low partial pressures of oxygen at high altitudes; short-term
+responses include shivering or sweating in warmblooded animals.
+
+accommodation The automatic reflex adjustment
+that allows the focal length of the lens of an eye to
+change to focus on an object. The lens shape, more
+convex for near objects and less convex for distant
+objects, is caused by ciliary muscles acting on the elastic property of the lens.
+
+acid A chemical capable of donating a HYDRON (proton, H+) or capable of forming a covalent bond with
+an electron pair. An acid increases the hydrogen ion
+concentration in a solution, and it can react with certain metals, such as zinc, to form hydrogen gas. A
+strong acid is a relatively good conductor of electricity.
+Examples of strong acids are hydrochloric (muriatic),
+nitric, sulfuric, while examples of mild acids are sulfurous and acetic (vinegar). The strength of an acidic
+solution is usually measured in terms of its pH (a logarithmic function of the H+ ion concentration). Strong
+acid solutions have low pHs (typically around 0–3),
+while weak acid solutions have pHs in the range 3–6.
+See also BASE; PH SCALE.
+
+acidity constant The equilibrium constant for splitting off a HYDRON from a BRØNSTED ACID.
+
+acetylcholine (ACh) One of the most common
+neurotransmitters of the vertebrate nervous system,
+ACh is a chemical (CH3COOCH2CH2N+(CH3)3) that
+transmits impulses between the ends of two adjacent
+nerves or neuromuscular junctions. Released by nerve
+stimulation (exciting or inhibiting), it is confined largely to the parasympathetic nervous system, where it diffuses across the gap of the synapse and stimulates the
+adjacent nerve or muscle fiber. It rapidly becomes inactive by the enzyme cholinesterase, allowing further
+impulses to occur.
+
+acetyl CoA A compound formed in the mitochondria when the thiol group (–SH) of coenzyme A combines with an acetyl group (CH3CO–). It is important
+in the Krebs cycle in cellular respiration and plays a
+role in the synthesis and oxidation of fatty acids.
+Fritz Albert Lipmann (1899–1986), a biochemist,
+is responsible for discovering coenzyme A and cofactor
+A, or CoA (A stands for acetylation), in 1947. He
+
+acid-labile sulfide Refers to sulfide LIGANDs, e.g.,
+the BRIDGING LIGANDs in IRON–SULFUR
+which are released as H2S at acid pH.
+See also FERREDOXIN.
+
+PROTEINS,
+
+acid precipitation Because pure precipitation (e.g.,
+rain) is slightly acidic (due to the reaction between
+water droplets and carbon dioxide, creating carbonic
+acid) with a potential pH of 5.6, acid precipitation
+refers to precipitation with a pH less than 5.6. Acid
+precipitation includes rain, fog, snow, and dry deposition. Anthropogenic (man-made) pollutants (carbon
+dioxide, carbon monoxide, ozone, nitrogen and sulfur
+oxides, and hydrocarbons) react with water vapor to
+produce acid precipitation. These pollutants come primarily from burning coal and other fossil fuels. Sulfur
+dioxide, which reacts readily with water vapor and
+droplets (i.e., has a short residence time in the atmosphere as a gas), has been linked to the weathering
+
+actin
+
+3
+
+(eating away) of marble structures and the acidification of freshwater lakes (consequently killing fish).
+Natural interactions within the biosphere can also lead
+to acid precipitation.
+
+acoelomate
+
+A solid-bodied animal lacking a body
+cavity, the space between the gut (digestive tract) and
+body wall. Simple animals do not have a body cavity
+as higher animals do; this body cavity is called a
+coelom in mammals and contains the gut (a cavity by
+itself), heart, and lungs, for example. Acoelomates are
+bilateral animals and are triploblastic (have three layers: ectoderm, endoderm, and mesoderm). They can
+move forward and have a degree of cephalization
+(centralization of neural and sensory organs in the
+head).
+Representative phyla of acoelomates are the Platyhelminthes: flatworms that include the Turbellaria
+(nonconfined flatworms such as planarians), Monogenea (monogeneans), Trematoda (trematodes, or flukes),
+and Cestoidea (tapeworms). There are more than
+20,000 species of flatworms living in wet environments
+such as marine or freshwater bodies and damp terrestrial areas.
+See also COELOM.
+
+aconitase A name for citrate (isocitrate) hydro-LYASE
+(aconitate hydratase), which catalyzes the interconversion of citrate, cis-aconitate ((Z)-prop-1-ene-1,2,3-tricarboxylate), and isocitrate. The active ENZYME
+contains a catalytic [4FE-4S] CLUSTER.
+
+Mariposa lily from California. An example of an actinomorphic,
+radially symmetrical flower. (Courtesy of Tim McCabe)
+
+contact with the egg help the sperm head penetrate the
+egg for fertilization. Directly behind the acrosome is the
+haploid nucleus (single set of unpaired chromosomes)
+that contains the genetic material.
+See also FERTILIZATION.
+
+actin A globular protein found in muscle tissue as
+acrosome The acrosome is a special area or compartment that is located at the tip of the head of a
+sperm cell. It contains special digestive enzymes that on
+
+acrosome
+
+The acrosome is a special area or compartment that is located at
+the tip of the head of a sperm cell.
+
+thin filaments and in microfilaments that form portions
+of cell cytoskeletons. Actin links into chains, and
+paired chains twist helically around each other, forming
+microfilaments in muscle and other contractile elements
+in cells. Actin and myosin filaments interact to initiate
+muscle contraction.
+Tropomyosin and troponin are two protein
+molecules associated with actin filaments in muscle.
+Tropomyosin runs along the length of the actin filament and covers the area of the actin molecule that
+interacts with myosin when at rest. On the other hand,
+when a muscle is contracted, tropomyosin is replaced
+with troponin as it binds to calcium ions. Troponin is
+
+4
+
+actinomorphic
+
+active transport The movement of a substance
+
+Solanum species as an example of an actinomorphic flower from
+Sierra Madre Oriental in Mexico. (Courtesy of Tim McCabe)
+
+located at regular intervals along the actin filament and
+allows actin to interact with myosin.
+See also CYTOSKELETON.
+
+actinomorphic Symmetrical over more than one vertical plane; e.g., flowers that can be separated into symmetrical halves along any plane.
+
+action potential A localized rapid change in voltage
+that occurs across the membrane of a muscle or nerve
+cell when a nerve impulse is initiated. It is caused by a
+physicochemical change in the membrane during the
+interaction of the flow and exchange of sodium and
+potassium ions.
+See also DEPOLARIZATION.
+
+across a biological membrane, such as living cells,
+against a concentration (diffusion) gradient with the
+help of metabolic energy, usually provided by ATP
+(adenosine triphosphate). Active transport serves to
+maintain the normal balance of ions in cells, in particular ions of sodium and potassium, which play a vital
+role in nerve and muscle cells. Because a molecule is
+“pumped” across the membrane against its gradient
+with the help of metabolic energy, it is referred to as
+“active” transport.
+The sodium–potassium “pump” that exchanges
+sodium (Na+) for potassium (K+) across the plasma
+membrane of animal cells is an example of the active
+transport mechanism.
+It is the carriage of a solute across a biological
+membrane from low to high concentration that
+requires the expenditure of metabolic energy.
+
+adaptive radiation The process where a population of plants or animals evolves into a number of different ones over time, usually as a response to
+multiplying and living under different environmental
+conditions. Subpopulations from the common ancestor develop as a response to adapting to the new environmental conditions, and new species evolve from
+this original parent stock.
+Impressive rapid adaptive radiations have
+occurred over time after mass extinctions caused by
+cataclysmic episodes on the Earth. Plate tectonics, volcanism, and possible Earth-comet-asteroid collisions
+all have wiped the landscape clean, allowing survivors
+and new species to rapidly fill the voids of these new
+adaptive zones.
+
+active center The location in an ENZYME where the
+specific reaction takes place.
+
+active site The active site of an enzyme is the area—
+a depressed region comprising a few of the protein’s
+amino acids—on a portion of an enzyme that binds to
+its substrate. The enzyme’s specificity is based on the
+shape of the active area, which can alter itself to snugly
+fit the substrate to which it is binding by using weak
+chemical bonds.
+See ACTIVE CENTER.
+
+address-message concept
+
+Refers to compounds
+in which part of the molecule is required for
+binding (address) and part for the biological action
+(message).
+
+adenosine 5’-triphosphate (ATP) Key NUCLEOTIDE
+in energy-dependent cellular reactions, in combination
+with Mg(II). The reaction: ATP + water ➔ ADP +
+phosphate is used to supply the necessary energy.
+See also ATP.
+
+Adrian, Edgar Douglas
+
+adenylyl cyclase An enzyme, embedded in the
+plasma membrane, that converts ATP to cyclic adenosine monophosphate (cyclic AMP, or cAMP) in
+response to a chemical signal. It is activated when a
+signal molecule binds to a membrane receptor. Cyclic
+AMP acts as a second messenger, relaying the signal
+from the membrane to the metabolic machinery of
+the cytoplasm.
+
+glands A pair of small triangular
+endocrine glands (one above each kidney in animals)
+that are ductless and secrete hormones into
+the blood. The glands are composed of two portions.
+The adrenal cortex, which forms an outer shell on
+each and is controlled by the pituitary gland,
+responds to endocrine signals in reacting to stress and
+homeostatic conditions by (a) secreting steroid hormones (corticosteroid, cortisol, and aldosterone) that
+deal with carbohydrate metabolism and with salt and
+water balance (electrolyte metabolism), such as the
+
+5
+
+reabsorption of water by the kidneys, and (b) releasing androgens (male sex hormone) and estrogens
+(female sex hormone).
+The adrenal cortex surrounds the central medulla,
+is controlled by the nervous system, and responds to
+nervous inputs resulting from stress and produces
+adrenaline and noradrenaline, hormones that increase
+blood sugar level and reduce body fat. The adrenal
+glands are also known as the suprarenal glands.
+See also GLAND.
+
+adrenal
+
+Adaptive radiation is the process where a population of plants or
+animals evolves into a number of different ones over time, usually
+as a response to multiplying and living under different environmental conditions.
+
+adrenodoxin A [2FE-2S] FERREDOXIN involved in
+electron transfer from NADPH+ (the reduced form of
+NADP [nicotinamide adenine dinucleotide phosphate,
+a coenzyme]), via a REDUCTASE, to CYTOCHROME P-450
+in the adrenal gland.
+
+Adrian, Edgar Douglas (1889–1977) British Physiologist Edgar Douglas Adrian was born on November 30, 1889, in London to Alfred Douglas Adrian, a
+legal adviser to the British Local Government Board.
+He attended the Westminster School, London, and in
+1908 enrolled at Trinity College, Cambridge. At Cambridge University, he studied physiology, receiving a
+bachelor’s degree in 1911.
+In 1913 he entered Trinity College, studied
+medicine, did his clinical work at St. Bartholomew’s
+Hospital, London, and received his M.D. in 1915.
+In 1929 he was elected Foulerton professor of the
+Royal Society and in 1937 became professor of physiology at the University of Cambridge until 1951, when
+he was elected master of Trinity College, Cambridge.
+He was chancellor of the university from 1968 until
+two years before his death.
+He spent most of his research studying the physiology of the human nervous system, particularly
+the brain, and how neurons send messages. In
+1932 he shared the Nobel Prize in physiology
+or medicine for his work on the function of the neuron. He is considered one of the founders of modern
+neurophysiology.
+He wrote three books, The Basis of Sensation
+(1927), The Mechanism of Nervous Action (1932), and
+The Physical Basis of Perception (1947), and was
+knighted baron of Cambridge in 1955. He died on
+August 4, 1977, and is buried at Trinity College.
+
+6
+
+aerobic
+
+aerobic Any organism, environmental condition, or
+cellular process that requires atmospheric oxygen. Aerobic microorganisms, called aerobes, require the presence of oxygen for growth. An aerobe is capable of
+using oxygen as a terminal electron acceptor and can
+tolerate oxygen levels higher than that present in the
+air (21 percent oxygen). They have a respiratory type
+of metabolism, and some aerobes are also capable of
+growing anaerobically with electron accepters other
+than oxygen.
+See also ANAEROBIC.
+
+affinity The tendency of a molecule to associate with
+another. The affinity of a DRUG is its ability to bind to
+its biological target (RECEPTOR, ENZYME, transport system, etc.). For pharmacological receptors, it can be
+thought of as the frequency with which the drug, when
+brought into the proximity of a receptor by diffusion,
+will reside at a position of minimum free energy within
+the force field of that receptor.
+For an AGONIST (or for an ANTAGONIST), the
+numerical representation of affinity is the reciprocal of
+the equilibrium dissociation constant of the
+ligand–receptor complex, denoted KA, calculated as the
+rate constant for offset (k–1) divided by the rate constant for onset (k1).
+age structure The relative number of individuals of
+each age in a population, or the composition of a country by age groups. Since generations coexist over a time
+period, an age structure develops and is important in
+foreseeing the growth rate of an entire population.
+Except for the “baby boom” generation of the late
+1940s–50s, the United States has a pretty even age
+distribution.
+
+Agnatha A superclass family of jawless vertebrate
+fish that probably originated during the late Precambrian or early Cambrian. This superclass is the source of
+the oldest vertebrate fossils, dating some 465 million
+years ago during the Paleozoic era. Early agnathans,
+such as the now extinct ostracoderms, were encased in
+bony plates. While most were small, no larger than 20
+in., they lacked paired fins and had circular mouths or
+slits with no jaws, although there were exceptions that
+
+had paired fins. Agnathans were most likely bottomdwelling mud suckers or suspension feeders, taking in
+food through the mouth and then trapped in the gill,
+which also functioned as the area for gas exchange.
+Only about 60 species comprising two classes of
+agnathans exist today, while the rest declined and disappeared during the Devonian period. Two classes, the
+Myxini (hagfishes) and Cephalaspidormorphi (lampreys), are all that remain.
+Both hagfishes and lampreys lack paired
+appendages and lack body armor. Hagfishes are scavengers, living only in salt water and feeding on dead
+fish or marine worms, and lack a larval stage. Lampreys use their round mouth and a rasping tongue to
+latch on the side of a fish, penetrate the skin, and ingest
+its blood. As larvae, they live in freshwater streams, are
+suspension feeders, and migrate to the sea and lakes
+when they become adults. Some species only feed while
+in the larval stage, reproduce, and die. The agnathans
+are considered the most primitive living vertebrates
+known today.
+
+agonist An endogenous substance or a DRUG that
+can interact with a RECEPTOR and initiate a physiological or a pharmacological response characteristic of that
+RECEPTOR (contraction, relaxation, secretion, ENZYME
+activation, etc.).
+
+agonistic behavior This behavior usually involves
+two animals in a competitive contest, which can be in
+the form of combat, threat, or ritual, for food, a sexual
+partner, or other need. The end result is one becoming
+a victor while the other surrenders or becomes submissive, both exhibiting different traits. When one surrenders, it stops the combat because the continued battle
+could end up injuring both. Likewise, any future combat between the two individuals will likely end with the
+same result as the first and will not last as long.
+Many animal social groups are maintained by agonistic behavior where one individual becomes dominant, others become subdominant, and so on down the
+line, each controlling the others in a dominance hierarchy or “pecking order.” This dominant behavior can be
+used to control access to food or mates. Chickens,
+gorillas, and wolves are good examples of social groups
+maintained by dominance.
+
+AIDS
+Agonistic behavior is used to defend territories,
+areas that a dominant individual will defend for feeding,
+mating, rearing, or any combination of these activities.
+
+AIDS (acquired immunodeficiency syndrome) AIDS
+is the name given to the late stages of HIV infection,
+first discovered in 1981 in Los Angeles, California. By
+1983 the retrovirus responsible for it, the human
+immunodeficiency virus (HIV), was first described, and
+since then millions around the world have died from
+contracting the disease. It is thought to have originated
+in central Africa from monkeys or to have developed
+from contaminated vaccines used in the world’s first
+mass immunization for polio.
+AIDS is acquired mostly by sexual contact either
+through homo- or heterosexual practice by having
+unprotected sex via vaginal or anal intercourse. The
+routes of infection include infected blood, semen, and
+vaginal fluid. The virus can also be transmitted by
+blood by-products, through maternofetal infection
+(where the virus is transmitted by an infected mother to
+the unborn child in the uterus), or by maternal blood
+during parturition, or by breast milk consumption
+upon birth. Intravenous drug abuse also is a cause.
+The virus destroys a subgroup of lymphocytes,
+essential for combating infections, known as the helper
+T cells, or CD4 lymphocytes, and suppresses the body’s
+immune system, leaving it prone to infection.
+Infection by the virus produces antibodies, but not
+all those exposed develop chronic infection. For those
+that do, AIDS or AIDS-related complex (ARC) bring
+on a variety of ailments involving the lymph nodes,
+intermittent fever, loss of weight, diarrheas, fatigue,
+pneumonia, and tumors. A person infected, known as
+HIV-positive, can remain disease-free for up to 10
+years, as the virus can remain dormant before fullblown AIDS develops.
+While HIV has been isolated from bodily fluids
+such as semen to breast milk, the virus does not survive
+outside the body, and it is considered highly unlikely
+that ordinary social contact can spread the disease.
+However, the medical profession has developed high
+standards to deal with handling blood, blood products,
+and body fluids from HIV-infected people.
+In the early discovery stage of the disease, AIDS
+was almost certainly fatal, but the development of
+antiviral drugs, such as zidovudine (AZT), didanosine
+
+7
+
+(ddl), zalcitabine (ddc), lamivudine (3TC), stavudine
+(DAT), and protease inhibitors used in combination
+with the others, has showed promise in slowing or
+eradicating the disease. Initial problems with finding a
+cure have to do with the fact that glycoproteins encasing the virus display a great deal of variability in their
+amino acid sequences, making it difficult to prepare a
+specific AIDS vaccine.
+During the 1980s and 1990s, an AIDS epidemic
+brought considerable media coverage to the disease,
+especially as well-known celebrities such as actors
+Rock Hudson and Anthony Perkins, Liberace, and
+others died from it. Hudson was the first to admit having the disease in 1985. During the 1980s and 1990s,
+the homosexual community became active in lobbying
+for funds to study the disease, as it early on was considered simply a “gay” disease. ACT UP, acronym for
+the AIDS Coalition to Unleash Power, began as a
+grassroots AIDS organization associated with nonviolent civil disobedience in 1987. ACT UP became the
+standard-bearer for protest against governmental and
+
+matrix
+
+capsid
+
+RNA
+
+viral proteins
+
+viral envelope
+
+enzymes
+
+AIDS was first reported in 1981 in the United States and has since
+become a major epidemic, killing nearly 12 million people and
+infecting more than 30 million others worldwide. The disease is
+caused by HIV, a virus that destroys the body’s ability to fight
+infections and certain cancers. (Courtesy of Darryl Leja, NHGRI,
+National Institutes of Health)
+
+8
+
+albumin
+They are the result of the oxidation of alcohols and,
+when further oxidized, form carboxylic acids.
+Methanal (formaldehyde) and ethanal (acetaldehyde)
+are common examples.
+
+HIV-infected white blood cell. Scanning electron micrograph
+(SEM) of the abnormal surface of a white blood cell infected with
+HIV virus that causes AIDS. Glycosaminoglycan (GAG) gene
+expression for cell surface proteins is abnormal. The HIV virus’s
+genetic material controls the cell, forcing it to express abnormal
+structural proteins. Normally these surface GAG proteins are tiny
+spheres, but here the cell’s outer surface is formed from large
+irregular rods. HIV causes AIDS (acquired immunodeficiency
+syndrome). AIDS destroys white blood cells, leading to a weakened immune system. Magnification: × 6600 at 4.5 × 5.5 inch size.
+(Courtesy © NIBSC/Photo Researchers, Inc.)
+
+societal indifference to the AIDS epidemic. Public attitude changed when heterosexuals became infected, and
+greater education on the causes of the disease became
+more widespread, initiated by celebrities such as Elizabeth Taylor and the American Foundation for AIDS
+Research, where fundraising activities made national
+news coverage.
+There have been significant advances in the treatment for HIV/AIDS by attacking the virus itself,
+strengthening the immune system, and controlling
+AIDS-related cancers and opportunistic infections. At
+present, there is still no cure or vaccine.
+
+albumin A type of protein, especially a protein of
+blood PLASMA, that transports various substances,
+including metal ions, drugs, and XENOBIOTICs.
+
+aldehydes Aldehydes are organic chemicals that contain the –CHO (aldehyde) group, a carbonyl group
+(C=O) that has the carbon and hydrogen atom bound.
+
+aldosterone An adrenal steroid hormone, derived
+from cholesterol, that is secreted by the adrenal cortex
+and acts on the distal tubules of the kidney to control
+the elimination of salts and water by the kidneys. The
+presence of the pituitary hormone ACTH, changing
+levels of sodium and potassium, and variations in
+blood volume stimulate the production of aldosterone
+by the cortex.
+Aldosterone is a component of the renninangiotensin-aldosterone system (RAAS) that is a complex feedback system that functions in homeostasis.
+See also GLAND.
+
+algae (singular, alga) A large and diverse group of
+photosynthetic organisms formerly called simple plants
+but now members of their own phyla, the Protoctista,
+that also includes the slime molds and protozoa. Algae,
+some 17,000 species or more, live in aquatic and moist
+inland regions. They do not have roots, stems, or leaves
+and have no vascular water-conducting systems. They
+reproduce by spores, and in some species the spores are
+mobile with the use of flagella. They range from simple
+single cells (e.g., Euglena) to “plants” many feet long
+(e.g., kelps such as Macrocytis) and make up marine
+seaweed and much of the plankton that provide food
+for other species.
+Unusual growth outbursts result in “algal blooms”
+or “red tides” and occur when there is an increase in
+nutrient levels in a body of water.
+Cyanophyta, or blue-green algae, are now classified as cyanobacteria. The phylum Cyanophyta also
+includes chloroxybacteria. Cyanophytes contain phycocyanin, a photosynthetic pigment giving them a blue
+color. The red pigment phycoerythrin is also almost
+always present. They are diverse and can live as single
+cells or as colonies or large filaments. Some are nitrogen fixers in soil and others, like lichens, display symbiosis with a fungus, usually with a member of
+Ascomycota. The fungus provides the host plant for the
+algae cells that are distributed throughout and provide
+food to the fungus while the fungus protects the algae
+
+algae
+cells. While many lichen have a different fungi component, they often have the same algae species. Some
+common species of lichens are British soldiers (Cladonia cristatella), pixie cups (Cladonia grayi), cedar
+lichen (Vulpicidia viridis), wrinkled shield lichen
+(Flavoparmelia caperata), and reindeer lichen (Cladina
+subtenuis).
+The chloroxybacteria, or green-grass bacteria, contain both chlorophylls a and b but do not contain the
+red or blue pigments of the blue-green algae. They are
+nonmotile, aerobic organisms.
+Other phyla of algae include the Bacillariophyceae,
+comprising the diatoms; Charophyceae, fresh- or
+brackish- water algae that resemble bryophytes;
+Chlorophyceae, or green algae believed to be the progenitor of plants; Chrysophyceae, or yellow-green
+algae; Dinophyceae, unicellular algae with two flagella;
+Phaeophyceae, or brown algae; and Rhodophyceae, or
+red algae.
+The Bacillariophyceae or diatoms are unicellular
+algae that are found in single, colonial, or filamentous
+states. Under the microscope they often are beautifully
+symmetrical, as their cell walls, or frustules, are composed of silica and are bivalved, one of which overlaps the other, and the frustule is often punctated and
+ornamented. The two orders, Centrales and Pennales,
+occupy two different environments. The centric
+diatoms (Centrales) are circular in shape with radial
+symmetry and live mostly in marine environments.
+The pennate diatoms (Pennales) are elliptical in shape,
+have bilateral symmetry, and are found in freshwater
+environments.
+Deposits of fossil diatoms known as diatomaceous
+earth have been mined and used for years in paints,
+abrasives, and other products such as chalk. The
+famous White Cliffs of Dover in England (rising to 300
+feet) are composed of massive amounts of diatoms—
+coccoliths—that were laid down some 790 million
+years ago when Great Britain was submerged by a shallow sea.
+The Charophyceae, also known as stoneworts, and
+which resemble bryophytes, live in fresh and brackish
+water especially rich in calcium, where they become
+stiff and lime encrusted. The stoneworts consist of a
+complex branched thallus with an erect stemlike structure and many whorls of short branches.
+The Chlorophyceae (or green algae) are the closest
+to plants in pigment composition and structure and are
+
+9
+
+related based on a common ancestor. More than 7,000
+species live in freshwater and marine environments as
+unicellular parts of plankton, in damp soil and even
+snow as colonies or filaments, symbiotically with other
+eukaryotes, or mutually with fungi as lichens.
+The Chrysophyceae or golden algae, named
+because of their yellow and brown carotene and xanthophyll pigments, are typically cells with two flagella
+at one end of the cell, and many live among freshwater
+and marine plankton. While most are unicellular, a few
+are colonial.
+The Dinophyceae or dinoflagellates are algae that
+are unicellular with two flagella of unequal length contained in channels on the cell surface. They can change
+shape with different water temperatures and are very
+tolerant of chemical and physical conditions.
+The Phaeophyceae or brown algae are the largest
+and most complex of the algae. All members are multicellular, and the majority live in marine environments,
+especially common in cool water along temperate coastlines. Many of the marine seaweeds are brown algae.
+The Rhodophyceae or red algae are more recent
+and have lost their flagellate stages in their life cycle.
+Some species are actually black and not red, as those
+that live deeper in waters, because of different levels of
+the pigment phycoerythrin. While most are found in
+warm coastal waters of the tropical oceans, some also
+live in freshwater and on land in the soil. Most
+rhodophytes are multicellular, sharing seaweed status
+with brown algae.
+
+Spirogyra is a filamentous algae that can be found in almost every
+pond or ditch. (Courtesy of Hideki Horikami)
+
+10
+
+allantois
+
+Because the various forms of algae are now
+assigned to different phyla, the words alga and algae
+are used informally and have no taxonomic status.
+
+allantois During the embryonic stage of mammals,
+birds, and reptiles, the allantois, a small sac, is one of
+four extra-embryonic membranes (along with amnion,
+yolk sac, chorion) and serves several functions, such as
+a repository for the embryo’s nitrogenous waste (chiefly
+uric acid) in reptiles and birds (in the egg). The allantois provides oxygen to mammals, birds, and reptiles,
+as well as food in mammals (via the placenta).
+The membrane of the allantois works with the
+chorion in respiratory functions, allowing the exchange
+of gases between the embryo and surrounding air. In
+humans, it is involved in the development of the urinary bladder.
+See also EMBRYO.
+
+allele An allele is one of two or more alternative forms
+of a gene that can exist at a single locus. Each allele
+therefore has a unique nucleotide sequence and may lead
+
+Eb
+
+Eb
+
+X
+
+alleles
+
+X
+
+Eb
+
+Ew
+
+X
+
+black eyes
+
+X
+
+alleles
+
+to different phenotypes for a given trait. If the alleles for
+a gene are identical, the organism is called homozygous.
+If the alleles are different, the organism is heterozygous.
+If two alleles are different, one becomes dominant
+and is fully expressed in appearance in the organism,
+while the other is recessive and has no noticeable effect
+on the appearance of the organism.
+This is shown in the color of your eyes, determined
+by the genes inherited from your parents. The gene for
+brown eyes is dominant and overrides genes for other
+eye colors. The gene for blue eyes is recessive and will
+appear when there are no genes for other eye colors. A
+person with brown eyes may have a recessive, or “hidden,” gene for blue eyes. Therefore, two brown-eyed
+parents may each give a recessive gene for blue eyes to
+their child, who would then have blue eyes. Gray,
+green, and other eye colors result from a complex mixing of different eye color genes.
+See also GENE.
+
+Allen’s Rule In warm-blooded animals, the warmer
+the climate, the longer the appendages (ears, legs, wings)
+as compared with closely related taxa from colder areas.
+
+alleles
+
+Ew
+
+X
+
+black eyes
+
+Y
+
+Eb
+
+X
+
+white eyes
+
+Y
+
+black eyes
+
+An allele is one of the variant forms of a gene at a particular locus, or location, on a chromosome. Different alleles produce variation in
+inherited characteristics such as hair color or blood type. In an individual, one form of the allele (the dominant one) may be expressed
+more than another form (the recessive one). (Courtesy of Darryl Leja, NHGRI, National Institutes of Health)
+
+allopatric speciation 11
+
+allochronic speciation Speciation that takes place
+related to time rather than space; populations that are
+reproductively isolated due to mating at different times.
+See also SPECIATION.
+
+allometric growth The variation in the relative rates
+of growth of various parts of the body, which helps
+shape the organism. In other words, it is the pattern of
+growth whereby different parts of the body grow at
+different rates with respect to each other. Allometry is
+the study of relative growth and of changes in proportion with increase in size. For example, human arms
+and legs grow at a faster rate than the body and head,
+making adult proportions strikingly different from
+those of infants. Another striking example is the male
+fiddler crab Uca pugnax. In small males, the two claws
+are of equal weight, each weighing about 8 percent of
+the total crab weight. However, as the crab enlarges, its
+large crushing claw grows more rapidly, eventually
+constituting about 38 percent of the crab’s weight.
+In 1932, Sir Julian Huxley described a simple
+mathematical method for the detection and measurement of the allometric growth. In order to compare the
+relative growth of two components (one of which may
+be the whole body), they are plotted logarithmically on
+x- and y-axes:
+log y = log b + k log x
+The slope of the resulting regression is called the
+allometric growth ratio, often designated as k.
+k = 1, both components are growing at the same
+rate.
+k < 1, the component represented on the y-axis is
+growing more slowly than the component on the xaxis.
+k > 1, the y-axis component is growing faster than
+the x-axis component.
+Another formula for measuring allometric growth is
+Y=bxa, where Y is equal to the mass of the organ, x =
+mass of the organism, a = growth coefficient of the
+organ, and b = a constant.
+Yet another formula for measuring allometric
+growth is Y = bxa/c, where a and c are the growth rates
+for two body parts.
+Allometric growth studies have also been applied
+to animal husbandry, archaeology, and urban systems
+studies.
+
+allometry The study of relative growth and of
+changes in proportion with increase in size.
+
+allopatric speciation One of two methods of speciation (the other is sympatric), allopatric speciation happens when the ancestral population becomes segregated
+by a geographical barrier. The Karner blue butterfly
+(Lycaeides melissa samualis) became allopatric from its
+parent the Melissa blue butterfly (Lycaeides melissa
+melissa) when the climate changed and restricted various populations along its range to northeastern pine
+barrens environments several thousand years ago. As
+populations become isolated, the isolated gene pools
+accumulate different genetic traits by microevolution.
+Small populations are more likely to evolve into separate species than larger isolated populations. Several
+populations of the Karner blue butterfly are now separated from each other by human-made development
+and may be evolving into separate subspecies or
+species, even though geographically they are isolated by
+only a few miles in some cases.
+Conditions that favor allopatric speciation are
+when one population becomes isolated at the fringe of
+the parent population’s range. This splinter population,
+called a peripheral isolate, is likely to become allopatric
+because the gene pool of the isolate may already be different, since living on the border of the range encourages the expression of the extremes of any genotypic
+CLINEs that existed in the original population. Furthermore, if the population is small enough, a FOUNDER
+EFFECT will occur, giving rise to a gene pool that is not
+that of the parent population.
+Genetic drift will also occur until the peripheral
+isolate becomes a larger population and will continue
+to change the gene pool at random until the population
+grows. New mutations or combinations of existing
+alleles that are neutral in adaptive value now may
+become fixed in the population by chance, causing
+genotypic or phenotypic divergence from the parent
+population. For example, the Karner blue butterfly has
+a row of orange spots on the top of the hindwing,
+whereas, the ancestral parent, the Melissa blue butterfly, has orange spots on the top of both front and hindwing, a phenotypic variation.
+Another factor in causing allopatric speciation is
+that evolution via natural selection may take a different
+road in the peripheral population. The isolate will
+
+12
+
+allopolyploid
+
+encounter selection factors that are different from and
+perhaps more severe than that experienced by the parent because the isolate is living in an environment
+slightly, or completely, different from that of the
+parent. These small isolated populations are not guaranteed to become new species, as they are more often
+likely to become extinct, yet it is clear in evolutionary
+history that allopatric speciation does occur.
+See also SPECIATION.
+
+STRATE for catalysis, where a small regulatory molecule
+binds and affects that catalytic activity. This effector
+molecule may be structurally unrelated to the substrate,
+or it may be a second molecule of substrate. If the catalytic activity is enhanced by binding, the effector is
+called an activator; if it is diminished, the effector is
+called an INHIBITOR.
+
+allosteric regulation The regulation of the activity
+allopolyploid
+
+A type of polyploid (having a nucleus
+that contains more than two sets of chromosomes)
+species, often a plant, resulting from two different
+species interbreeding and combining their chromosomes. Hybrids are often sterile because they do not
+have sets of homologous chromosomes, making pairing nonexistent unless two diploid hybrids double the
+chromosome numbers, resulting in a fertile allotetraploid that now contains two sets of homologous
+chromosomes. Plant breeders find that this is
+beneficial, since it is possible to breed the advantages
+of different species into one. Triticale (a “new” grain
+created by crossing rye and durum wheat) is an
+allopolyploid that was developed from wheat and rye.
+Some crops are naturally allopolyploid, such as cotton,
+oats, tall fescue, potatoes, wheat, and tobacco. It is
+estimated that half of all angiosperms (flowering
+plants) are polyploid.
+
+allosteric binding sites A type of binding site contained in many ENZYMEs and RECEPTORs. As a consequence of the binding to allosteric binding sites, the
+interaction with the normal ligand (ligands are
+molecules that bind to proteins) may be either
+enhanced or reduced. Ligand binding can change the
+shape of a protein.
+
+allosteric effector Specific small molecules that bind
+to a protein at a site other than a catalytic site and that
+modulate (by activation or INHIBITION) the biological
+activity.
+
+allosteric enzyme An ENZYME that contains a
+region, separate from the region that binds the SUB-
+
+of allosteric ENZYMEs.
+See also ALLOSTERIC BINDING SITES; ALLOSTERIC
+ENZYME.
+
+allosteric site A specific receptor site on an enzyme
+molecule not on the active site (the site on the surface
+of an enzyme molecule that binds the substrate
+molecule). Molecules bind to the allosteric site and
+change the shape of the active site, either enabling the
+substrate to bind to the active site or prevent the binding of the substrate.
+The molecule that binds to the allosteric site is an
+inhibitor because it causes a change in the three-dimensional structure of the enzyme that prevents the substrate from binding to the active site.
+
+allozyme An enzyme form, a variant of the same
+enzyme (protein) that is coded for by different alleles at
+a single locus.
+See also ENZYME.
+
+alpha helix Most proteins contain one or more
+stretches of amino acids that take on a particular shape
+in three-dimensional space. The most common forms
+are alpha helix and beta sheet.
+Alpha helix is spiral shaped, constituting one form
+of the secondary structure of proteins, arising from a
+specific hydrogen-bonding structure; the carbonyl
+group (–C=O) of each peptide bond extends parallel to
+the axis of the helix and points directly at the –N–H
+group of the peptide bond four amino acids below it in
+the helix. A hydrogen bond forms between them
+[–N–H . . . . . O=C–] and plays a role in stabilizing the
+helix conformation. The alpha helix is right-handed
+and twists clockwise, like a corkscrew, and makes a
+
+amino acid
+complete turn every 3.6 amino acids. The distance
+between two turns is 0.54 nm. However, an alpha helix
+can also be left-handed. Most enzymes contain sections
+of alpha helix.
+The alpha helix was discovered by Linus Pauling in
+1948.
+See also HELIX.
+
+alternation of generations A life cycle in plants
+where there is both a multicellular diploid form (the
+sporophyte generation) and a multicellular haploid
+form (the gametophyte generation).
+Gametophytes produce haploid gametes that fuse
+zygotes that are forming. These zygotes then develop
+into diploid sporophytes. Meiosis in the sporophytes
+produces haploid spores, with division by meiosis giving rise to the next generation of gametophytes.
+Alternation of generations occurs in plants and certain species of ALGAE. Ferns and fern allies (such as the
+club moss) are common examples that display alternation of generations. The above ground parent fern
+plant (the diploid sporophyte, or spore-bearing plant)
+has two full sets of chromosomes (two of each kind of
+chromosome). It sheds its single-celled haploid spores,
+having one set of chromosomes (one of each kind),
+which fall to the ground, and these in turn grow into a
+different plant, the gametophyte or prothallus, also
+haploid. The gametophyte has special bodies within the
+plant called archegonia (female cells) and antheridia
+(male cells). Here sexual fertilization takes place, and a
+new diploid sporophyte then grows.
+There are four main groups of plants considered to
+be “fern allies,” a diverse group of vascular plants that
+are neither flowering plants nor ferns and that reproduce by shedding spore to initiate an alternation of
+generations. These are the Lycophyta (Lycopsida, the
+club mosses; Selaginellopsida, the spike mosses; and
+Isoëtopsida, the quillworts); the Archeophyta
+(Sphenopsida, the horsetails and scouring-rushes;
+Psilopsida, the whiskbrooms; and Ophioglossopsida,
+the adder’s-tongues and grape-ferns); the Pteridophyta
+(ferns); and Spermatophyta (flowering plants).
+In some examples of alternation of generations—for
+example, in certain algae species such as in some green
+or brown forms—the alternation of generations takes
+on two different approaches. Where the sporophytes
+and gametophytes are structurally different, the two
+
+13
+
+generations are heteromorphic. If the sporophytes and
+gametophytes look the same and have different chromosome pairs, the generations are said to be isomorphic.
+
+altruistic behavior The aiding of another individual
+at one’s own risk or expense. This can be in the form of
+one animal sending out a distress call to warn others of
+impending trouble, although putting itself in danger by
+giving out its location. Strangers coming to the rescue
+of other strangers, such as victims in an accident, hurricane, or earthquake, is another example of altruistic
+behavior.
+
+alveolus (plural, alveoli) Latin for “hollow cavity.”
+There are several definitions for alveolus. It is a thin,
+multilobed air sac that exchanges gases in the lungs of
+mammals and reptiles at the end of each bronchiole, a
+very fine respiratory tube in the lungs. An alveolus is
+lined with many blood capillaries where the exchange
+of carbon dioxide and oxygen takes place.
+It is also the name given to the socket in the jawbone in which a tooth is rooted by means of the periodontal membrane, the connective tissue that
+surrounds the root and anchors it.
+Furthermore, it is the term used to describe a single
+hexagonal beehive cell found in a honeycomb. It is also
+the term that refers to the milk-secreting sacs of the
+mammary gland.
+
+ambidentate
+
+LIGANDs,
+
+such as (NCS)–, that can
+bond to a CENTRAL ATOM through either of two or
+more donor atoms.
+
+amicyanin An ELECTRON TRANSFER PROTEIN containing a TYPE 1 COPPER site, isolated from certain bacteria.
+
+amino acid An organic molecule possessing both
+acidic carboxylic acid (–COOH) and basic amino
+(–NH2) groups attached to the same tetrahedral carbon
+atom.
+Amino acids are the principal building blocks of
+proteins and enzymes. They are incorporated into
+
+14
+
+amino acid residue
+
+amino acids
+
+amino group
+
+NH2
+H
+
+C
+
+COOH
+
+R
+Phe
+
+acidic
+carboxyl
+group
+R group
+
+Leu Ser Cys
+
+Amino acids comprise a group of 20 different kinds of small
+molecules that link together in long chains to form proteins. Often
+referred to as the “building blocks” of proteins. (Courtesy of
+Darryl Leja, NHGRI, National Institutes of Health)
+
+proteins by transfer RNA according to the genetic
+code while messenger RNA is being decoded by ribosomes. The amino acid content dictates the spatial
+and biochemical properties of the protein or enzyme
+during and after the final assembly of a protein.
+Amino acids have an average molecular weight of
+about 135 daltons. While more than 50 have been discovered, 20 are essential for making proteins, long
+chains of bonded amino acids.
+Some naturally occurring amino acids are alanine,
+arginine, asparagine, aspartic acid, cysteine, glutamine,
+glutamic acid, glycine, histidine, isoleucine, leucine,
+lysine, methionine, phenylalanine, proline, serine, threonine, tryptophan, tyrosine, and valine.
+The two classes of amino acids that exist are based
+on whether the R-group is hydrophobic or hydrophilic.
+Hydrophobic or nonpolar amino acids tend to repel the
+aqueous environment and are located mostly in the
+interior of proteins. They do not ionize or participate
+in the formation of hydrogen bonds. On the other
+hand, the hydrophilic or polar amino acids tend to
+
+interact with the aqueous environment, are usually
+involved in the formation of hydrogen bonds, and are
+usually found on the exterior surfaces of proteins or in
+their reactive centers. It is for this reason that certain
+amino acid R-groups allow enzyme reactions to occur.
+The hydrophilic amino acids can be further subdivided into polar with no charge, polar with negatively
+charged side chains (acidic), and polar with positively
+charged side chains (basic).
+While all amino acids share some structural similarities, it is the side groups, or “R”-groups as they are
+called, that make the various amino acids chemically
+and physically different from each other so that they
+react differently with the environment. These groupings,
+found among the 20 naturally occurring amino acids,
+are ionic (aspartic acid, arginine, glutamic acid, lysine,
+and histidine), polar (asparagine, serine, threonine, cysteine, tyrosine, and glutamine), and nonpolar amino
+acids (alanine, glycine, valine, leucine, isoleucine,
+methionine, phenylalanine, tryptophan, and proline).
+Amino acids are also referred to as amphoteric,
+meaning they can react with both acids and alkali,
+which makes them effective buffers in biological systems. A buffer is a solution where the pH usually stays
+constant when an acid or base is added.
+In 1986 scientists found a 21st amino acid, selenocysteine. In 2002 two teams of researchers from Ohio
+State University identified the 22nd genetically encoded
+amino acid, called pyrrolysine, a discovery that is the
+biological equivalent of physicists finding a new fundamental particle or chemists discovering a new element.
+Amino acid supplements are widely used in exercise and dietary programs.
+See also PROTEIN.
+
+amino acid residue (in a polypeptide) When two
+or more amino acids combine to form a peptide, the
+elements of water are removed, and what remains of
+each amino acid is called amino acid residue. Amino
+acid residues are therefore structures that lack a hydrogen atom of the amino group (–NH–CHR–COOH),
+or the hydroxy moiety of the carboxy group
+(NH2–CHR–CO–), or both (–NH–CHR–CO–); all
+units of a peptide chain are therefore amino acid
+residues. (Residues of amino acids that contain two
+amino groups or two carboxy groups may be joined by
+isopeptide bonds, and so may not have the formulas
+
+amino group 15
+shown.) The residue in a peptide that has an amino
+group that is free, or at least not acylated by another
+amino acid residue (it may, for example, be acylated
+or formylated), is called N-terminal; it is the Nterminus. The residue that has a free carboxy group,
+or at least does not acylate another amino acid
+residue (it may, for example, acylate ammonia to give
+–NH–CHR–CO–NH2), is called C-terminal.
+The following is a list of symbols for amino acids
+(use of the one-letter symbols should be restricted to
+the comparison of long sequences):
+A
+B
+C
+D
+E
+F
+G
+H
+I
+K
+L
+M
+N
+P
+Q
+R
+S
+T
+V
+W
+Y
+Z
+
+Ala
+Asx
+Cys
+Asp
+Glu
+Phe
+Gly
+His
+Ile
+Lys
+Leu
+Met
+Asn
+Pro
+Gln
+Arg
+Ser
+Thr
+Val
+Trp
+Tyr
+Glx
+
+Alanine
+Asparagine or aspartic acid
+Cysteine
+Aspartic acid
+Glutamic acid
+Phenylalanine
+Glycine
+Histidine
+Isoleucine
+Lysine
+Leucine
+Methionine
+Asparagine
+Proline
+Glutamine
+Arginine
+Serine
+Threonine
+Valine
+Tryptophan
+Tyrosine
+Glutamine or glutamic acid
+
+aminoacyl-tRNA synthetases (aaRSs) When ribosomes pair a tRNA (transfer ribonucleic acid) with a
+codon (three bases in a DNA or RNA sequence), an
+amino acid is expected to be carried by the tRNA.
+Since each tRNA is matched with its amino acid
+before it meets the ribosome, the ribosome has no
+way of knowing if the match was made. The match is
+made by a family of enzymes called aminoacyl-tRNA
+synthetases. These enzymes charge each tRNA with
+the proper amino acid via a covalent ester bond,
+allowing each tRNA to make the proper translation
+from the genetic code of DNA into the amino acid
+code of proteins. Cells make at least 20 different
+
+aminoacyl-tRNS synthetases, one for each of the
+amino acids.
+Aminoacyl-tRNA synthetases belong to two
+classes, depending on which amino acid they specify.
+Class I enzymes usually are monomeric and attach to
+the carobxyl of their specific amino acid to the 2’ OH
+of adenosine 76 in the tRNA molecule. Class II
+enzymes are either dimeric or tetrameric and attach
+to their amino acids at the 3’ OH. These enzymes
+catalyze first by activating the amino acid by forming
+an aminoacyl-adenylate. Here the carboxyl of the
+amino acid is linked to the alpha-phosphate of ATP,
+displacing pyrophosphate. After the corrected tRNA
+is bound, the aminoacyl group of the aminoacyladenylate is transferred to the 2’ or 3’ terminal OH
+of the tRNA.
+Recent studies have shown that aminoacyl-tRNA
+synthetases can tell the difference between the right and
+the wrong tRNA before they ever start catalysis, and if
+the enzyme binds aminoacyl-adenylate first, it is even
+more specific during tRNA binding. Previous studies
+have also proved that aminoacyl-tRNA synthetases
+reject wrong tRNAs during catalysis. Other research
+has shown that specific aaRSs play roles in cellular
+fidelity, tRNA processing, RNA splicing, RNA trafficking, apoptosis, and transcriptional and translational
+regulation. These new revelations may present new
+evolutionary models for the development of cells and
+perhaps opportunities for pharmaceutical advancements.
+
+amino group (–NH2) A functional group (group of
+atoms within a molecule that is responsible for certain
+properties of the molecule and reactions in which it
+takes part), common to all amino acids, that consists of
+a nitrogen atom bonded covalently to two hydrogen
+atoms, leaving a lone valence electron on the nitrogen
+atom capable of bonding to another atom. It can act as
+a base in solution by accepting a hydrogen ion and carrying a charge of +1. Any organic compound that has
+an amino group is called an amine and is a derivative
+of the inorganic compound ammonia, NH3. A primary
+amine has one hydrogen atom replaced, such as in the
+amino group. A secondary amine has two hydrogens
+replaced. A tertiary amine has all three hydrogens
+replaced. Amines are created by decomposing organic
+matter.
+
+16
+
+amniocentesis
+
+amniocentesis Amniocentesis is the removal of
+about two tablespoons of amniotic fluid via a needle
+inserted through the maternal abdomen into the uterus
+and amniotic sac. This is done to gain information
+about the condition, and even the sex, of the fetus. The
+fluid contains cells from the fetus and placenta.
+Some women have a greater chance of giving birth
+to a baby with a chromosome problem, and amniocentesis can provide the answers if performed at about 16
+weeks gestation (second trimester) or later. Chromosome
+analysis and alpha-fetoprotein (AFP) tests are two such
+tests, and these check for chromosome abnormalities
+such as Down’s syndrome and whether there are any
+openings in the fetal skin, such as in the spine, that could
+lead to neural-tube defects like spina bifida or anencephaly, or inherited disorders such as cystic fibrosis.
+While the procedure is relatively safe, some problems that can occur are miscarriage (1 in 200, or 0.5
+percent chance), cramping, and infections (less than 1
+in 1,000).
+Amniocentesis can also be performed during the
+second and third trimesters to determine fetal lung
+maturity, to verify the health of the fetus in cases of Rh
+sensitivity, and to identify any infections.
+First used in 1882 to remove excess amniotic fluid,
+it is often used in late pregnancy to test for anemia in
+fetuses with Rh disease and to check if the fetal lungs
+are advanced enough for delivery to occur.
+
+amnion The amnion is a thin, but tough, transparent
+membranous sac and innermost of the four extra
+embryonic membranes (allantois, yolk sac, chorion)
+that encloses the embryo of reptiles, birds, and mammals. These membranes hold the amniotic fluid and
+form a protective layer for the fetus, insulating it from
+bacteria and infection.
+See also EMBRYO.
+
+amniotes Any of the vertebrates such as reptiles,
+birds, and mammals that have an amnion surrounding
+the embryo.
+
+amniotic egg A calcium based or leathery shelled
+water-retaining egg that enables reptiles, birds, and
+egg-laying mammals, such as the monotremes (duck-
+
+billed platypus and two species of echidna, spiny
+anteaters), to complete their life cycles on dry land.
+
+amoebic dysentery Dysentery caused by a protozoan parasite (Entamoeba histolytica), mostly caused
+by poor sanitary conditions and transmitted by contaminated food or water.
+
+amphibian Cold-blooded, or ectothermic, vertebrates in the class Amphibia. These include the frogs
+and toads (order Anura, or Salientia), salamanders and
+newts (order Urodela, or Caudata), and the caecilians,
+limbless amphibians (order Apoda, or Gymnophiona).
+There are more than 11,000 species of amphibians, and
+they are believed to be the first vertebrate species to live
+on land.
+Located between the fish and reptiles on the evolutionary scale, they are the most primitive of the terrestrial vertebrates and undergo a metamorphosis from
+water-breathing limbless larva (tadpole) to land-loving,
+or partly terrestrial, air-breathing four-legged adult.
+Eggs are typically deposited in water or a wet protected place, although some do lay eggs in dry places.
+The eggs are not shelled and do not possess the membranes that are common in reptiles or higher vertebrates. Adults have moist skins with no scales or small
+scales, and they are specialized in living habitats. Each
+has its own evolutionary adaptations from the jumping
+ability (over 17 feet in some cases) of frogs and toads,
+to the limbless caecilians, to the long tails of the salamanders and newts. For example, frogs can enter aestivation, a period of dormancy similar to hibernation,
+when experiencing long periods of heat or drought
+conditions, and they can breathe through their skin in a
+process called cutaneous gas exchange. The most poisonous frog known, Phyllobates terribilis, only needs
+0.00000007 ounce of skin secretion to kill a predator,
+while an antibiotic secreted from the African clawed
+frog (Xenopus laevis) may someday be used to treat
+burns and cystic fibrosis.
+Over the last 50 years, many species of amphibians
+around the world have declined markedly in numbers;
+some species have become extinct. In many instances,
+these declines are attributable to adverse human influences acting locally, such as deforestation, draining of
+wetlands, and pollution.
+
+analogy 17
+However, in 1988, herpetologists (scientists who
+study amphibians) from many parts of the world
+reported declines in amphibian populations in protected, or pristine, habitats such as national parks and
+nature reserves, where such local effects could not be
+blamed. This suggested that there may be one or more
+global factors that are affecting climatic and atmospheric changes and adversely affecting amphibians,
+such as increased UV-B radiation, widespread pollution, acid rain, and disease. In effect, the decline could
+be the result of human-induced changes to the global
+ecosystem and could have far-reaching consequences
+for human survival.
+
+amphipathic molecule A molecule that has both a
+hydrophilic (water soluble, polar) region and a
+hydrophobic (water hating, nonpolar) region. The
+hydrophilic part is called the head, while the hydrophobic part is called the tail. Lipids (phospholipids, cholesterol and other sterols, glycolipids [lipids with sugars
+attached], and sphingolipids) are examples of amphipathic molecules.
+Amphipathic molecules act as surfactants, materials that can reduce the surface tension of a liquid at
+low concentrations, and are used in wetting agents,
+demisters, foaming agents, and emulsifiers.
+
+anagenesis A pattern of evolutionary change along a
+single, unbranching lineage involving the transformation
+of an entire population, sometimes so different from the
+ancestral population that it can be called a separate
+species. Examples would be one taxon replacing another
+or the transformation of a single ancestral species into a
+single descendant species. Anagenesis is also known as
+phyletic evolution and is the opposite of CLADOGENESIS.
+In medicine, it refers to the regeneration of tissue
+or structure.
+
+analog A DRUG whose structure is related to that of
+another drug but whose chemical and biological properties may be quite different.
+See also CONGENER.
+
+analogy The similarity of structure between two
+species that are not closely related; usually attributed to
+convergent evolution. Structures that resemble each
+other due to a similarity in function without any simi-
+
+anabolism The processes of metabolism that result
+in the synthesis of cellular components from precursors
+of low molecular weight.
+See also METABOLISM.
+
+anaerobic
+
+Any organism or environmental or
+cellular process that does not require the use of free
+oxygen. Certain bacteria such as Actinomyces israeli,
+Bacteroides fragilis, Prevotella melaninogenica,
+Clostridium difficile, and Peptostreptococcus are
+anaerobes.
+In effect, an anaerobic organism does not need
+oxygen for growth. Many anaerobes are even sensitive to oxygen. Obligate (strict) anaerobes grow
+only in the absence of oxygen. Facultative anaerobes
+can grow either in the presence or in the absence of
+oxygen.
+See also AEROBIC.
+
+A photomicrograph of Clostridium botulinum, a strictly anaerobic
+bacterium, stained with Gentian violet. The bacterium C. botulinum
+produces a nerve toxin that causes the rare but serious paralytic
+illness botulism. (Courtesy of Centers for Disease Control and
+Prevention)
+
+18
+
+anation
+
+larity in underlying structure (or origin) are called analogous structures. For example, birds and bats each
+have their forelimbs modified as wings. They are analogous because they evolved independently after the earliest birds and bats diverged from their common
+ancestor, who did not have wings. However, the details
+of their structures are quite different.
+
+anation Replacement of the LIGAND water by an
+anion in a COORDINATION entity.

@@ -1,0 +1,1326 @@
+Encyclopedia of Biology (Don Rittner & Timothy L. McCabe) — Part 3 of 21
+Subject: Biology | Reference encyclopedia entries A–Z
+
+bathyal zone The deepest part of the ocean where
+light does not penetrate.
+See also PELAGIC ZONE.
+
+beta sheet
+
+B cell or lymphocyte
+
+A type of white blood cell,
+or lymphocyte, that makes up 25 percent or more of
+the white blood cells in the body. The other class of
+lymphocyte is T cells. B cells develop in the bone marrow and spleen, and during infections they are transformed into plasma cells that produce large quantities
+of antibody (immunoglobulin) directed at specific
+pathogens. A cancer of the B lymphocytes is called a
+B-cell lymphoma.
+
+behavioral ecology
+
+A subdiscipline that seeks to
+understand the functions, or fitness consequences,
+of behavior in which animals interact with their
+environment.
+
+Békésy, Georg von (1899–1972) Hungarian Physicist Georg von Békésy was born in Budapest, Hungary, on June 3, 1899, to Alexander von Békésy, a
+diplomat, and his wife Paula. He received his early edu-
+
+37
+
+cation in Munich, Constantinople, Budapest, and in a
+private school in Zurich. He received a Ph.D. in physics
+in 1923 from the University of Budapest for a method
+he developed for determining molecular weight. He
+began working for the Hungarian Telephone and Post
+Office Laboratory in Budapest until 1946. During the
+years 1939–46 he was also professor of experimental
+physics at the University of Budapest.
+While his research was concerned mainly with
+problems of long-distance telephone transmission, he
+conducted the study of the ear as a main component of
+the transmission system. He designed a telephone earphone and developed techniques for rapid, nondestructive dissection of the cochlea.
+In 1946 he moved to Sweden as a guest of the
+Karolinska Institute and did research at the Technical
+Institute in Stockholm. Here he developed a new type
+of audiometer. The following year he moved to the
+United States to work at Harvard University in the
+Psycho-Acoustic Laboratory and developed a
+mechanical model of the inner ear. He received the
+Nobel Prize in 1961 for his discoveries concerning
+the physical mechanisms of stimulation within the
+cochlea. He moved on to the University of Hawaii in
+1966, where a special laboratory was built for him.
+He received numerous honors during his lifetime.
+He died on June 13, 1972, in Honolulu.
+
+benthic zone A lower region of a freshwater or
+marine body. It is below the pelagic zone and above the
+abyssal zone, which is the benthic zone below 9,000 m.
+Organisms that live on or in the sediment in these environments are called benthos.
+See also OCEANIC ZONE.
+
+beringia All of the unglaciated area that encompassed northwestern North America and northeastern
+Asia, including the Bering Strait, during the last ice age.
+
+berry A pulpy and stoneless fruit containing one or
+more seeds, e.g., strawberry.
+The Monarch butterfly is a chemically protected species that is
+mimicked by the Viceroy. This is known as Batesian mimicry.
+(Courtesy of Tim McCabe)
+
+beta sheet Preferentially called a beta pleated sheet;
+a regular structure in an extended polypeptide chain,
+
+38
+
+beta strand
+
+stabilized in the form of a sheet by hydrogen bonds
+between CO and NH groups of adjacent (parallel or
+antiparallel) chains.
+
+beta strand Element of a BETA SHEET. One of the
+strands that is hydrogen bonded to a parallel or
+antiparallel strand to form a beta sheet.
+
+beta turn A hairpin structure in a polypeptide chain
+reversing its direction by forming a hydrogen bond
+between the CO group of AMINO ACID RESIDUE n with
+the NH group of residue (n+3).
+See also HELIX.
+
+biennial A plant that requires two years or at least
+more than one season to complete its life cycle. In the
+first year, plants form vegetative growth, and in the second year they flower. (Latin biennialis, from biennis;
+bis, twice, and annus, year)
+
+bifunctional ligand A LIGAND that is capable of
+simultaneous use of two of its donor atoms to bind to
+one or more CENTRAL ATOMS.
+See also AMBIDENTATE.
+
+bilateral symmetry Characterizing a body form
+having two similar sides—one side of an object is the
+mirror image of its other half—with definite upper and
+lower surfaces and anterior and posterior ends. Also
+called symmetry across an axis.
+In plants, the term applies to flowers that can be
+divided into two equal halves by only one line through
+the middle. Most leaves are bilaterally symmetrical.
+
+bilateria Members of the branch of eumetazoans
+possessing bilateral symmetry. Many bilaterian animals exhibit cephalization, an evolutionary trend
+toward concentration of sensory structures, mouth,
+and nerve ganglia at the anterior end of the body. All
+bilaterally symmetrical animals are triploblastic, that
+is, having three germ layers: ectoderm, endoderm, and
+mesoderm.
+
+Amoeba proteus showing cell division via binary fission.
+Amoebas are protozoans, the simplest form of animal life.
+(Courtesy of Hideki Horikami)
+
+binary fission A type of asexual reproduction in
+prokaryotes (cells or organisms lacking a membranebound, structurally discrete nucleus and other subcellular compartments) in which a cell divides or splits into
+two “daughter” cells, each containing a complete copy
+of the genetic material of the parent. Examples of organisms that reproduce this way are bacteria, paramecium,
+and Schizosaccharomyces pombe (an ascomycetous
+species of yeast). Also known as transverse fission.
+
+binding constant See STABILITY CONSTANT.
+
+binding site A specific region (or atom) in a molecular entity that is capable of entering into a stabilizing
+interaction with another molecular entity. An example
+of such an interaction is that of an ACTIVE SITE in an
+enzyme with its SUBSTRATE. Typical forms of interaction are by hydrogen bonding, COORDINATION, and
+ion-pair formation. Two binding sites in different
+molecular entities are said to be complementary if their
+interaction is stabilizing.
+
+binomial (binomial name) Each organism is named
+using a Latin-based code consisting of a combination
+of two names, the first being a generic (genus) name
+and the second a specific trivial name, which, together,
+
+biogeochemical cycles
+
+39
+
+constitute the scientific name of a species. Lupinus
+perennis, or wild blue lupine, is an example. Both
+names are italicized, and both names used together
+constitute the species name. This is an example of the
+binomial nomenclature, critical to the system of classification of plants and animals. Linnaeus, a Swedish
+naturalist, developed the system in the 18th century.
+The hierarchy lists the smallest group to largest group:
+species, genus, family, order, class, division, and kingdom. The first person to formally describe a species is
+often included, sometimes as an abbreviation, when the
+species is first mentioned in a research article (e.g.,
+Lupinus perennis L., where L. = Linnaeus, who first
+produced this binomial name and provided an original
+description of this plant).
+
+genes, species, and ecosystems in a particular environment, region, or the entire world. Usually refers to the
+variety and variability of living organisms and the
+ecological relationships in which they occur. It can be
+the number of different species and their relative frequencies in a particular area, and it can be organized
+on several levels, from specific species complexes to
+entire ecosystems or even molecular-level heredity
+studies.
+
+binuclear Less frequently used term for the IUPAC
+
+bioenergetics The study of the energy transfers in
+
+recommended term dinuclear.
+See also NUCLEARITY.
+
+and between organisms and their environments and the
+regulation of those pathways. The term is also used for
+a form of psychotherapy that works through the body
+to engage the emotions and is based on the work of
+Wilhelm Reich and psychiatrist Alexander Lowen in
+the 1950s.
+
+bioassay A procedure for determining the concentration, purity, and/or biological activity of a substance
+(e.g., vitamin, hormone, plant growth factor, antibiotic,
+enzyme) by measuring its effect on an organism, tissue,
+cell, enzyme, or receptor preparation compared with a
+standard preparation.
+
+bioavailability The availability of a food component
+or a XENOBIOTIC to an organ or organism.
+
+biocatalyst A catalyst of biological origin, typically
+an ENZYME.
+
+bioconjugate A molecular species produced by living
+systems of biological origin when it is composed of two
+parts of different origins, e.g., a conjugate of a xenobiotic with some groups, such as glutathione, sulfate, or
+glucuronic acid, to make it soluble in water or compartmentalized within the cell.
+
+bioconversion The conversion of one substance to
+another by biological means. The fermentation of sug-
+
+ars to alcohols, catalyzed by yeasts, is an example of
+bioconversion.
+See also BIOTRANSFORMATION.
+
+biodiversity (biological diversity) The totality of
+
+biofacies A characteristic set of fossil fauna. Facies is
+a geological term that means “aspect” and is used for
+defining subdivisions based on an aspect or characteristic of a rock formation, such as lithofacies, based on
+physical characteristics, or biofacies, based on the fossil
+content.
+
+biogeochemical cycles Both energy and inorganic
+nutrients flow through ecosystems. However, energy is
+a one-way process that drives the movement of nutrients and is then lost, whereas nutrients are cycled back
+into the system between organisms and their environments by way of molecules, ions, or elements. These
+various nutrient circuits, which involve both biotic and
+abiotic components of ecosystems, are called biogeochemical cycles. Major biogeochemical cycles include
+the water cycle, carbon cycle, oxygen cycle, nitrogen
+cycle, phosphorus cycle, sulfur cycle, and calcium cycle.
+Biogeochemical cycles can take place on a cellular level
+(absorption of carbon dioxide by a cell) all the way to
+global levels (atmosphere and ocean interactions).
+
+40
+
+biogeographic boundary
+
+respiration
+and decay
+organic
+compounds
+in animals
+
+biological clock The internal timekeeping that
+drives or coordinates a circadian rhythm.
+
+CO2
+free carbon
+dioxide in the
+atmosphere
+
+photosynthesis
+
+respiration
+and decay
+
+combustion
+
+fossil fuels
+(coal and peat)
+
+feeding
+organic
+compounds
+in green plants
+
+The carbon cycle, one of the main biogeochemical cycles that
+processes and transfers nutrients from organisms to their
+environment.
+
+These cycles take place through the biosphere, lithosphere, hydrosphere, and atmosphere.
+
+biogeographic boundary (zoogeographical region)
+Six to nine regions that contain broadly similar fauna.
+Consists of Nearctic, Palearctic, Neotropical, Aethiopian, Oriental, and Australian, and some include Holarctic, Palaeotropical, and Oceana.
+
+biogeography The study of the past and present dis-
+
+biological control (integrated pest management)
+Using living organisms to control other living organisms (pests), e.g., aphids eaten by lady beetles.
+
+biological half-life The time at which the amount of
+a biomolecule in a living organism has been reduced by
+one half.
+See also HALF-LIFE.
+
+biological magnification (bioaccumulation)
+
+The
+increase in the concentration of heavy metals (e.g., mercury) or organic contaminants (e.g., chlorinated hydrocarbons [CBCs]) in organisms as a result of their
+consumption within a food chain/web. An excellent
+example is the process by which contaminants such as
+polychlorinated biphenyls (PCBs) accumulate or magnify as they move up the food chain. For example, PCBs
+concentrate in tissue and internal organs, and as big fish
+eat little fish, they accumulate all the PCBs that have
+been eaten by everyone below them in the food chain.
+
+biological species A population or group of populations whose members can interbreed or have the potential to interbreed.
+See also SPECIES.
+
+tribution of life.
+
+bioluminescence The process of producing light by
+bioisostere (nonclassical
+
+isostere) A compound
+resulting from the exchange of an atom or of a group
+of atoms with another broadly similar atom or group
+of atoms. The objective of a bioisosteric replacement
+is to create a new compound with similar biological
+properties to the parent compound. The bioisosteric
+replacement can be physicochemically or topologically
+based.
+See also ISOSTERE.
+
+bioleaching Extraction of metals from ores or soil
+by biological processes, mostly by microorganisms.
+
+a chemical reaction by a living organism, e.g., glowworms, fireflies, and jellyfish. Usually produced in
+organs called photopores or light organs, bioluminescence can be used for luring prey or as a courting
+behavior.
+
+biomass The dry weight of organic matter in unit area
+or volume, usually expressed as mass or weight of a
+group of organisms in a particular habitat. The term also
+refers to organic matter that is available on a renewable
+basis such as forests, agricultural crops, wood and wood
+wastes, animals, and plants.
+
+bioprecursor prodrug
+
+biome A large-scale recognizable grouping, a distinct
+ecosystem, that includes many communities of a similar
+nature that have adapted to a particular environment.
+Deserts, forests, grasslands, tundra, and the oceans are
+biomes. Biomes have changed naturally and moved
+many times during the history of life on Earth. In more
+recent times, change has been the result of humaninduced activity.
+
+biomembrane Organized sheetlike assemblies, consisting mainly of proteins and lipids (bilayers), that act
+as highly selective permeability barriers. Biomembranes
+contain specific molecular pumps and gates, receptors,
+and enzymes.
+
+biomimetic Refers to a laboratory procedure designed
+to imitate a natural chemical process. Also refers to a
+
+41
+
+compound that mimics a biological material in its
+structure or function.
+
+biomineralization The synthesis of inorganic crystalline or amorphous mineral-like materials by living
+organisms. Among the minerals synthesized biologically
+in various forms of life are fluorapatite (Ca5(PO4)3F),
+hydroxyapatite, magnetite (Fe3O4), and calcium carbonate (CaCO3).
+biopolymers Macromolecules, including proteins,
+nucleic acids, and polysaccharides, formed by living
+organisms.
+
+bioprecursor prodrug A PRODRUG that does not
+imply the linkage to a carrier group, but results from a
+
+Cuatraciénagas dunes in Mexico showing an example of the biodiversity of plants found in the xeric conditions of gypsum sands and
+deserts. (Courtesy of Tim McCabe)
+
+42
+
+biosensor
+
+molecular modification of the active principle itself.
+This modification generates a new compound, able to
+be transformed metabolically or chemically, the resulting compound being the active principle.
+
+biosensor A device that uses specific biochemical
+reactions mediated by isolated enzymes, immunosystems, tissues, organelles, or whole cells to detect chemical compounds, usually by electrical, thermal, or
+optical signals.
+
+biosphere The entire portion of the Earth between the
+outer portion of the geosphere (the physical elements of
+the Earth’s surface crust and interior) and the inner portion of the atmosphere that is inhabited by life; it is the
+sum of all the planet’s communities and ecosystems.
+
+biotechnology The industrial or commercial manipulation and use of living organisms or their components to improve human health and food production,
+either on the molecular level (genetics, gene splicing, or
+use of recombinant deoxyribonucleic acid [DNA]) or in
+more visible areas such as cattle breeding.
+
+biotic Pertains to the living organisms in the environment, including entire populations and ecosystems.
+
+biotransformation A chemical transformation mediated by living organisms or ENZYME preparations. The
+chemical conversion of substances by living organisms
+or enzyme preparations.
+See also BIOCONVERSION.
+
+Light micrograph of a human embryo at the blastocyst stage. This
+early blastocyst is about four days old, appearing as a hollow ball
+of cells. On around day six, the embryo will begin to implant into
+the wall of the uterus. Magnification unknown. (Courtesy ©
+Pascal Goetgheluck/Photo Researchers, Inc.)
+
+blastocyst An embryonic stage in mammals; a hollow
+ball of 30–150 cells produced one week after FERTILIZATION in humans. It is a sphere made up of an outer
+layer of cells called the trophectoderm, a fluid-filled
+cavity called the BLASTOCOEL, and a cluster of cells on
+the interior called the INNER CELL MASS. It is the inner
+cell mass that becomes what is known as the FETUS.
+See also EMBRYO.
+
+blastopore
+bivalve A mollusk having two valves or shells that
+are hinged together, e.g., mussels and clams.
+
+blastocoel The fluid-filled cavity that forms in the
+center of the blastula embryo. The blastula is an early
+stage in the development of an ovum, consisting of a
+hollow sphere of cells enclosing the blastocoel.
+See also BLASTULA.
+
+The opening of the ARCHENTERON
+(primitive gut) in the gastrula that develops into the
+mouth in protostomes (metazoans such as the nematodes, flatworms, and mollusks that exhibit determinate, spiral cleavage and develop a mouth from the
+blastopore) and the anus in deuterostomes. (Animals
+such as the chordates and echinoderms in which the
+first opening in the embryo becomes the anus, while
+the mouth appears at the other end of the digestive
+system.)
+
+blood-brain barrier 43
+
+blastula Early stage of animal development of an
+embryo, where a ball forms consisting of a single layer
+of cells that surrounds the fluid-filled cavity called the
+blastocoel. The term blastula is often used interchangeably with the term blastocyst.
+See also BLASTOCOEL; BLASTOCYST.
+
+bleomycin (BLM) A glycopeptide molecule that can
+serve as a metal-chelating ligand. The Fe(III) complex
+of bleomycin is an antitumor agent, and its activity is
+associated with DNA cleavage.
+
+BLM See BLEOMYCIN.
+
+blood Blood is an animal fluid that transports oxygen from the lungs to body tissues and returns carbon
+dioxide from body tissues to the lungs through a network of vessels such as veins, arteries, and capillaries.
+It transports nourishment from digestion, hormones
+from glands, carries disease-fighting substances to tissues, as well as wastes to the kidneys. Blood contains
+red and white blood cells and platelets that are responsible for a variety of functions, from transporting substances to fighting invasion from foreign substances.
+Some 55 percent of blood is a clear liquid called plasma. The average adult has about five liters of blood.
+See also ARTERY; CAPILLARY; VEIN.
+
+blood-brain barrier (BBB) The blood-brain barrier
+is a collection of cells that press together to block many
+substances from entering the brain while allowing others to pass. It is a specialized arrangement of brain capillaries that restricts the passage of most substances into
+the brain, thereby preventing dramatic fluctuations in
+the brain’s environment. It maintains the chemical environment for neuron functions and protects the brain
+from the entry of foreign and harmful substances. It
+allows substances in the brain such as glucose, certain
+ions, and oxygen and others to enter, while unwanted
+ones are carried out by the endothelial cells. It is a
+defensive system to protect the central nervous system.
+What is little understood is how the blood-brain
+barrier is regulated, or why certain diseases are able to
+manipulate and pass through the barrier.
+
+Scanning electron micrograph (SEM) showing three types of cells
+found in human blood. At right is a red blood cell (erythrocyte), a
+biconcave disc that transports oxygen around the body. A white
+blood cell (center) is roughly spherical with microvilli projecting
+from its surface. Different types of white cells are active in the
+body’s immune response to infection. The waferlike cell at left is a
+blood platelet, which functions to control clotting and thus prevents bleeding from damaged vessels. Each cubic millimeter of
+blood contains approximately 5 million red cells, 7,000 white cells,
+and 250,000 platelets. Magnification: ×3,850 at 35-mm size, ×27,000
+at 8 × 10-in. size. (Courtesy © NIBSC/Photo Researchers, Inc.)
+
+There is evidence that multiple sclerosis attacks
+occur during breakdowns of the blood-brain barrier. A
+study in rats showed that flavinoids, such as those
+found in blueberries and grape seeds among others, can
+inhibit blood-brain barrier breakdown under conditions that normally lead to such breakdown.
+Researchers at the University of Maryland School
+of Medicine in Baltimore have identified a receptor in
+the human brain that regulates the interface between
+the bloodstream and the blood-brain barrier and
+could lead to a new understanding of this nearly
+impenetrable barrier and to treatment of diseases that
+affect the brain. They found that two proteins,
+zonulin and zot, unlock the cell barrier in the intestine, attach themselves to receptors in the intestine to
+open the junctions between the cells, and allow substances to be absorbed. The new research indicates
+that zonulin and zot also react with similar receptors
+in the brain, suggesting that it may become feasible to
+develop a new generation of drugs able to cross the
+blood-brain barrier.
+
+44
+
+blood-brain barrier
+
+serology, which involves the identification and characterization of blood and body fluids, either in a liquid or dried
+state, in association with a criminal or civil investigation.
+Blood and dried bloodstains are two of the most important
+and most frequently encountered types of evidence in criminal investigation of crimes such as homicides, assaults,
+and rapes.
+Since the 1900s, forensic serologists have attempted to
+identify blood and/or bloodstains found at crime scenes.
+When serology was in its early stages, stains at crime
+scenes were identified just as blood. Now that forensic
+serologists can individualize human blood by identifying all
+of its known factors, the result could be evidence of the
+strongest kind for linking a suspect to the crime scene or
+finding a lost victim.
+When examining dried bloodstains, the forensic serologists are trying to determine the following: (1) Is the stain
+blood? (2) If the stain is blood, is it human or animal? (3) If
+
+Blood Identification through the Ages
+by John C. Brenner and Demetra Xythalis
+Blood is a fluid that circulates throughout the body, transporting oxygen, nutrients and waste materials. Blood is
+composed of various formed elements such as red blood
+cells (erythrocytes), white blood cells (leukocytes), platelets
+(thrombocytes), and a liquid fraction called plasma, each
+containing a vast array of biochemical constituents. Red
+blood cells comprise the majority of the formed elements in
+the blood. Hemoglobin is a chemical that is found in red
+blood cells, consisting of an iron-containing pigment, heme,
+and a protein component, globin. The components of blood
+are controlled genetically and have the potential of being a
+highly distinctive feature for personal identification.
+The field of forensic science is the study and practice
+of the application of natural sciences for the purpose of the
+law. One of the disciplines in forensic science is forensic
+
+probe DNA
+
+labeling with
+fluorescent dye
+
+denature
+&
+hybridize
+
+Fluorescence in situ hybridization is a process that vividly paints chromosomes or portions of chromosomes with fluorescent
+molecules. This technique is useful for identifying chromosomal abnormalities and gene mapping. (Courtesy of Darryl Leja, NHGRI,
+National Institutes of Health)
+
+blood-brain barrier
+
+the stain is human blood, can it be associated with a particular individual? The forensic serologist, in an attempt to do
+blood identification, uses two categories of tests: the presumptive test, which is nonspecific for blood, and the confirmatory, which is specific for blood species.
+The first step in determining whether a crime scene
+stain is blood involves the use of a chemical screening test
+or presumptive test. Some presumptive tests used by forensic serologists include benzidine (introduced in 1904), phenolphthalein (1901), leucomalachite green (1904), and
+luminol (1928).
+The identification of benzidine as a carcinogen led to
+its discontinuance as a screening test for blood. Another
+chemical used for screening stains for blood is phenolphthalein. Both tests consist of a two-step procedure. The
+first step is to moisten a white filter paper with distilled
+water. Apply the filter paper to the suspected bloodstain.
+A portion of the stain will transfer onto the moistened
+paper. Add the leucomalachite green reagent to the
+paper. The second step is to add hydrogen peroxide to the
+filter paper and look for a color change on the paper. A
+positive result will yeild a bluish-green color. When phenolphthalein is mixed with a dried bloodstain, with the
+addition of hydrogen peroxide, the hemoglobin in the
+blood causes the formation of a deep pink color. The leucomalachite green test is a presumptive test for blood
+that is used by many laboratories today. The heme group
+in hemoglobin catalyzes the oxidation by peroxide of the
+malachite green to produce a bluish-green reaction when
+the suspected stain is blood.
+Luminol is a chemical reagent that is very useful in
+locating small traces of blood at a crime scene. Unlike the
+above-mentioned chemical screening test, the reaction of
+luminol with blood results in the production of light rather
+than color. The one requirement for the use of luminol is
+that the scene be completely dark. Luminol is a chemical
+that can be used as a spray at crime scenes and will react
+with any blood present, causing a luminescence.
+The second step in blood identification is the use of
+confirmatory tests. Confirmatory blood identification tests
+are specific for the heme component of hemoglobin. A positive confirmatory test result is taken as positive proof of the
+presence of blood in a questioned stain. Some of the confirmatory tests include: microcrystalline tests, Teichmann and
+Takayama tests, ring precipitin test, gel diffusion method,
+and electrophoresis (1907). The Teichmann (1853) and the
+Takayama (1905) confirmatory tests are based on the observation that heme, in the presence of certain chemicals, will
+form characteristic crystals that can be seen using a microscope.
+
+The precipitin test is based on antibody molecules
+interacting with antigens to form a precipitate that can be
+visualized under the proper light conditions or with a stain.
+Serologists use this test to determine whether the origin of
+the bloodstain is human or animal. The ring precipitin test
+involves layering a dilute saline extract of the bloodstain on
+top of the antihuman serum in a capillary tube. Because of
+the density of the antihuman serum, the bloodstain extract
+will layer on top, and the two solutions will not mix, thus
+forming a cloudy ring or band at the interface between the
+two solutions.
+The gel diffusion method is based on the fact that antigens and antibodies will diffuse, or move toward each
+other, on an agar-gel-coated plate, such as the Ouchterlony
+plate. The extracted bloodstain and the human antiserum
+are placed in separate holes opposite each other on the gel.
+A white precipitate line will form where the antigens and
+antibodies meet if the bloodstain is of human origin.
+The electrophoretic method, or crossover electrophoresis, is a sensitive method using an electric current
+that is passed through a gel plate. A line of precipitation
+formed between the hole containing the bloodstain extract
+and the hole containing the human antiserum denotes a
+specific antigen antibody reaction.
+The next generation of confirmatory test, which in
+some forensic laboratories has replaced the electrophoretic or crossover electrophoresis is called the One Step
+ABAcard HemaTrace. This test utilizes a combination of
+monoclonal and polyclonal antibody reagents to selectively
+detect human hemoglobin. Adding a portion of the prepared
+elution from the bloodstain to the sample well and observing the development of indicative colored lines conduct the
+test. The species specificity of the reaction is based on the
+recognition by antibodies of antigens displayed on human
+hemoglobin. A positive result is visualized because goldconjugated, monoclonal antibody-Hb immune complexes
+are captured and condensed on the test mambrane by stationary phase polyclonal anti-human hemoglobin antibodies, causing the gold particles to condense. This produces a
+pink-colored line at the test area. Absence of this colored
+line indicates a negative result.
+There are many different substances in human blood
+that can be grouped to individualize the blood. Blood contains many inherited factors referred to as genetic markers.
+Determination of factors in a person’s blood is called blood
+grouping or blood typing. True individualization of a specimen of blood would mean that a sufficiently large number of
+genetic markers could be typed so that nobody else in the
+(continues)
+
+45
+
+46
+
+blood-brain barrier
+
+Blood Identification through the Ages
+(continued)
+world would have that particular combination of genetic
+markers.
+In 1900, Dr. Karl Landsteiner announced one of the
+most significant discoveries of the 20th century—the typing
+of human blood. Out of Landsteiner’s work came the classification system that is called the ABO system. Blood group
+systems are the most well known and widely recognized
+class of genetic markers.
+Bloodstains can be typed for ABO using two different
+procedures: (1) by detecting the antibodies of the serum or
+(2) by detecting the antigens of the red cells. Detection of
+the antibodies is the older method. This procedure was first
+extensively employed by Lattes in Italy in 1913. The procedure has been modified and improved with the development
+of new antisera. In this test, which detects antibodies in
+dried bloodstains, two portions of the stains are placed onto
+microscope slides. Type A red cells are added to one glass
+slide, and Type B red cells to the other slide. If the bloodstain on the slide contains anti-A antibodies, the A red cells
+that were added will agglutinate, which looks like
+crosslinked cells under the microscope. Agglutination of the
+A cells indicates that anti-A is present, and therefore, that
+the bloodstain is of blood group B.
+The other approach to typing dried bloodstains is the
+detection of the antigens that are on the surface of the red
+blood cells. When blood dries, the red cells break apart, but
+the red blood cell antigens are still present in the dried stains.
+The two major methods that have been used are absorptioninhibition and absorption-elution. The absorption-inhibition
+method depends on the ability to estimate the amount of
+antibody present in an antiserum before and after exposure
+to a stain extract containing a possible antigen.
+The absorption-elution method is based on the theory
+that blood-group antibodies can bind to their specific redcell surface antigens in bloodstains. The antigen-antibody
+complex can then be dissociated and the antibodies recovered. The breaking of the antigen-antibody bond can be
+done by increasing the temperature. Removing specific
+antibodies from complexes with their antigens in this way is
+called elution.
+Another main class of blood constituents used as
+genetic markers is the polymorphic enzymes. The enzymes
+of interest to the forensic serologists are primarily located
+within the red blood cell and are commonly referred to as
+isoenzymes. These enzyme forms can be grouped from a
+bloodstain to further individualize the blood. Red-cell isoenzymes are frequently typed by a procedure called elec-
+
+trophoresis. This procedure brings about the separation of
+different proteins based primarily upon differences in net
+charge, and it is usually done with some kind of starch-gel
+or on a cellulose acetate support. The most important
+enzyme systems used in forensic serology are phosphoglucomutase (PGM), erythrocyte acid phosphatase (EAP),
+esterase D (ESD), adenylate kinase (AK), adenosine deaminase (ADA), and glyoxalase I (GLO).
+The main features of the molecular architecture of
+deoxyribonucleic acid (DNA) were first formulated by Watson and Crick in 1953, who at the same time pointed out
+how the proposed structure would account for the three
+basic attributes of genetic material: gene specificity, gene
+replication, and gene mutation. It was not until 1985 that
+forensic scientists discovered that portions of the DNA
+structure of certain genes are as unique to an individual as
+their fingerprints. Alec Jeffreys and his colleagues at
+Leicester University, England, who were responsible for
+these revelations, named the process for isolating and
+reading these DNA markers “DNA fingerprinting.” The DNA
+typing of biological fluid and stains finally gives the forensic
+scientist the ability to link crime scene evidence such as
+bloodstains to a single individual.
+The separation of DNA fragments of different sizes
+usually can be efficiently accomplished by agarose gel
+electrophoresis. The agarose gels are thick, which makes
+them difficult to process in terms of hybridization, washing,
+and autoradiography. To overcome these problems, a
+transfer technique was developed that transferred the
+DNA fragments from the agarose gel onto a nylon membrane. This technique was first described by E. Southern in
+1975, and it is called Southern blotting. If a specific recognition base sequence is present, the restriction enzyme
+recognizing that site will cleave the DNA molecule, resulting in fragments of specific base-pair lengths. Restriction
+fragment length polymorphism (RFLPs) generates different
+DNA fragment lengths by the action of specific endonucleases. To visualize the separate RFLPs, a nylon sheet is
+treated with radioactively labeled probes containing a
+base sequence complementary to the RFLPs being identified, a process called hybridization. Once the radioactive
+sequences are on the nylon membrane, the membrane is
+exposed to a piece of X-ray film. The developed X-ray film
+shows DNA fragments that combined with radioactive
+probe. The size of the bloodstain (i.e., the amount of blood
+required) on forensic evidence and the time required to
+obtain the DNA information from the evidence were two
+drawbacks to this procedure.
+As the push to individualize forensic bloodstain proceeded, the next advancement came in 1983, with molecular
+
+blue copper protein
+
+biologist Kary Mullis’s development of a process called
+polymerase chain reaction (PCR). PCR has revolutionized
+the approach to the recovery of DNA from a variety of
+sources. Availability of oligonucleotide primers is the key to
+the amplification process. PCR consists of three steps,
+beginning with the denaturing of the double-strand DNA,
+separated by heating to 90–96°C. The second step involves
+hybridization or annealing, in which one primer is annealed
+to the flanking end of each DNA target sequence complementary strand. The third step uses a thermally stable Taq
+polymerase to mediate the extension of the primers. The
+result is two new helices in place of the first, each one
+composed of the original strands plus its newly assembled
+complementary strand.
+All eukaryotic genomes contain regions of simple
+repetitive DNA, called short tandem repeats (STR) or
+microsatellites, which consist of variable numbers of tandem repeats (VNTRs). The number of repeats at an STR
+locus can be highly variable among individuals, resulting in
+different-length polymorphisms that can be detected by
+relatively simple use of the PCR-based assays. STR loci are
+useful to forensic science because of their small range of
+alleles, their high sensitivity, and suitability even if the DNA
+
+blood pressure
+
+The hydrostatic force that blood
+exerts against the wall of a blood vessel. This pressure
+is greatest during the contraction of the ventricles of
+the heart (systolic pressure), which forces blood into
+the arterial system. Pressure falls to its lowest level
+when the heart is filling with blood while at rest (diastolic pressure). Blood pressure varies depending on the
+energy of the heart action, the elasticity of the walls of
+the arteries, and the volume and viscosity (resistance)
+of the blood. Blood pressure rises and falls throughout
+the day.
+When the blood flows through the vessels at a
+greater than normal force, reading consistently above
+140/90 mm Hg (millimeters of mercury), it is called
+hypertension or high blood pressure. High blood pressure strains the heart; harms the arteries; and increases
+the risk of heart attack, stroke, and kidney problems.
+About one in every five adults in the United States has
+high blood pressure. Elevated blood pressure occurs
+more often in men than in women, and in African
+Americans it occurs almost twice as often as in Caucasians. Essential hypertension (hypertension with no
+
+47
+
+is degraded. Today the forensic laboratory using the
+PCR/STR analysis can individualize bloodstains obtained
+from forensic evidence with a very high probability of identifying a single individual.
+In the past, forensic scientists who handled biological
+forensic evidence were only able to tell the investigating
+official whether the dried stain at the crime scene was
+blood. Today the forensic laboratory reports contain information about dried stains at crime scenes that can be related to
+one individual. This information has been tremendously helpful in the investigation of crimes. With the establishment of a
+DNA database, physical evidence collected from the crime
+scene that contains biological stains can be analyzed even
+if there is no suspect. The DNA profile developed from
+forensic bloodstain evidence can be compared with various
+DNA databases to develop a match, which could lead to
+identification of an individual.
+—John C. Brenner, M.S., is a forensic
+scientist, and Demetra Xythalis is a senior
+lab technician. Both work at the New York
+State Police Forensic Investigation Center in
+Albany, New York.
+
+known cause) is not fully understood, but it accounts
+for about 90 percent of all hypertension cases in people
+over 45 years of age.
+Low blood pressure is called hypotension and is an
+abnormal condition in which the blood pressure is
+lower than 90/60 mm Hg. When the blood pressure is
+too low, there is inadequate blood flow to the heart,
+brain, and other vital organs.
+An optimal blood pressure is less than 120/80 mm
+Hg.
+
+blotting A technique used for transferring DNA,
+RNA, or protein from gels to a suitable binding matrix,
+such as nitrocellulose or nylon paper, while maintaining the same physical separation.
+
+blue copper protein An ELECTRON TRANSFER PROTEIN containing a TYPE 1 COPPER site. Characterized by
+
+a strong absorption in the visible region and an EPR
+(ELECTRON PARAMAGNETIC RESONANCE SPECTROSCOPY)
+
+48
+
+bond energy
+
+signal with an unusually small HYPERFINE coupling to
+the copper nucleus. Both characteristics are attributed
+to COORDINATION of the copper by a cysteine sulfur.
+
+bond energy (bond dissociation energy) Atoms in a
+molecule are held together by covalent bonds, and to
+break these bonds atoms need bond energy. The
+source of energy to break the bonds can be in the
+form of heat, electricity, or mechanical means. Bond
+energy is the quantity of energy that must be absorbed
+to break a particular kind of chemical bond. It is
+equal to the quantity of energy the bond releases
+when it forms. It can also be defined as the amount of
+energy necessary to break one mole of bonds of a
+given kind (in gas phase).
+
+bone imaging The construction of bone tissue images
+from the radiation emitted by RADIONUCLIDES that have
+been absorbed by the bone. Radionuclides such as 18F,
+85Sr, and 99mTc are introduced as complexes with specific LIGANDs (very often phosphonate ligands) and are
+absorbed in the bones by metabolic activity.
+See also IMAGING.
+
+book lungs The respiratory pouches or organs of gas
+exchange in spiders (arachnids), consisting of closely
+packed blood-filled plates, sheets, or folds for maximum surface aeration and contained in an internal
+chamber on the underside of the abdomen. They look
+like the pages of a book.
+
+Bordet,
+
+Jules (1870–1961) Belgian Bacteriologist,
+
+Immunologist Jules Bordet was born in Soignies, Belgium, on June 13, 1870. He was educated in Brussels
+and graduated with a doctor of medicine in 1892. Two
+years later he went to Paris and began work at the Pasteur Institute, where he worked on the destruction of
+bacteria and explored red blood cells in blood serum,
+contributing to the founding of serology, the study of
+immune reactions in bodily fluids. In 1901 he returned
+to Belgium to found the Pasteur Institute of Brabant,
+Brussels, where he served until 1940. He was director
+of the Belgian Institute and professor of bacteriology at
+the University of Brussels (1907–35).
+
+His work in immunology included finding two
+components of blood serum responsible for bacteriolysis (rupturing of bacterial cell walls) and the process of
+hemolysis (rupturing of foreign red blood cells in blood
+serum). Working with his colleague Octave Gengou,
+Bordet developed several serological tests for diseases
+such as typhoid fever, tuberculosis, and syphilis. The
+bacteria responsible for whooping cough, Bordetella
+pertussis, was named for him after he and Gengou discovered it in 1906. In 1919, he received the Nobel
+Prize in physiology and medicine for his immunological
+discoveries.
+He was the author of Traité de l’immunité dans
+les maladies infectieuses (Treatise on immunity in infectious diseases) and numerous medical publications.
+Bordet was a permanent member of the administrative council of Brussels University, president of the
+First International Congress of Microbiology (Paris,
+1930), and member of numerous scientific societies. He
+died on April 6, 1961.
+
+bottleneck effect A dramatic reduction in genetic
+diversity of a population or species when the population number is severely depleted by natural disaster, by
+disease, or by changed environmental conditions. This
+limits genetic diversity, since the few survivors are the
+resulting genetic pool from which all future generations
+are based.
+
+Bovet,
+
+Daniels
+
+(1907–1992) Swiss Physiologist
+Daniel Bovet was born in Neuchâtel, Switzerland, on
+March 23, 1907, to Pierre Bovet, professor of pedagogy at the University of Geneva, and Amy Babut. He
+graduated from the University of Geneva in 1927 and
+then worked on a doctorate in zoology and comparative anatomy, which he received in 1929.
+During the years 1929 until 1947 he worked at the
+Pasteur Institute in Paris, starting as an assistant and
+later as chief of the institute’s Laboratory of Therapeutic Chemistry. Here he discovered the first synthetic
+antihistamine, pyrilamine (meplyramine). In 1947 he
+went to Rome to organize a laboratory of therapeutic
+chemistry and became an Italian citizen. He became the
+laboratory’s chief at the Istituto Superiore di Sanità,
+Rome. Seeking a substitute for curare, a muscle relaxant, for anesthesia, he discovered gallamine (trade
+
+brain stem
+name Flaxedil), a neuromuscular blocking agent used
+today as a muscle relaxant in the administration of
+anesthesia.
+He and his wife Filomena Nitti published two
+important books, Structure chimique et activité pharmacodynamique des médicaments du système nerveux
+végétatif (The chemical structure and pharmacodynamic activity of drugs of the vegetative nervous system) in 1948 and, with G. B. Marini-Bettòlo, Curare
+and Curare-like Agents (1959). In 1957 he was
+awarded the Nobel Prize for physiology or medicine
+for his discovery relating to synthetic compounds for
+the blocking of the effects of certain substances occurring in the body, especially in its blood vessels and
+skeletal muscles.
+Bovet published more than 300 papers and
+received numerous awards. He served as the head of
+the psychobiology and psychopharmacology laboratory
+of the National Research Council (Rome) from 1969
+until 1971, when he became professor of psychobiology at the University of Rome (1971–82). He died on
+April 8, 1992, in Rome.
+
+49
+
+brain imaging In addition to MAGNETIC RESONANCE
+IMAGING, which is based on the absorption by the brain
+
+of electromagnetic radiation, brain images can be
+acquired by scintillation counting (scintigraphy) of radiation emitted from radioactive nuclei that have crossed
+the blood-brain barrier. The introduction of radionuclides into brain tissue is accomplished with the use of
+specific 99mTc(V) complexes with lipophilic ligands.
+See also IMAGING.
+
+brain stem (brainstem) The oldest and inferior portion of the brain that consists of the midbrain, pons,
+reticular formation, thalamus, and medulla oblongata,
+
+Bowman’s capsule A cup-shaped receptacle in the
+kidney that contains the glomerulus, a semipermeable
+twisted mass of tiny tubes through which the blood
+passes and is the primary filtering device of the
+nephron, a tiny structure that produces urine during
+the process of removing wastes. Each kidney is made
+up of about 1 million nephrons. Blood is transported
+into the Bowman’s capsule from the afferent arteriole
+that branches off of the interlobular artery. The blood
+is filtered out within the capsule, through the glomerulus, and then passes out by way of the efferent arteriole. The filtered water and aqueous wastes are passed
+out of the Bowman’s capsule into the proximal convoluted tubule, where it passes through the loop of Heinle
+and into the distal convoluted tubule. Eventually the
+urine passes and filters through the tiny ducts of the
+calyces, the smallest part of the kidney collecting system, where it begins to be collected and passes down
+into the pelvis of the kidney before it makes its way to
+the ureter and to the bladder for elimination.
+
+brachyptery A condition where wings are disproportionately small in relation to the body.
+
+Artwork combining profiles of brain and head anatomy. The brain
+is seen sliced in half to show internal anatomy. The brain’s major
+area, the cerebrum, includes the folded outer layer (cerebral cortex) that produces memory, language, and conscious movement.
+The central space is a brain ventricle. The brain stem, at the base
+of the brain, controls subconscious functions like breathing. It
+extends downwards and connects to the spinal cord in the neck.
+The cerebellum (round area, at left of the brainstem) controls balance as well as muscle coordination. The head and neck blood
+vessels branch from the major chest vessels at bottom. (Courtesy
+© Mehau Kulyk/Photo Researchers, Inc.)
+
+50
+
+bridging ligand
+
+and forms a cap on the anterior end of the spinal cord.
+The brain stem is the base of the brain and connects
+the brain’s cerebrum to the spinal cord. It shares several
+features in common with the brain of reptiles and controls automatic and motor basic functions such as heart
+rate and respiration and also is the main channel for
+sensory and motor signals.
+
+bridging ligand A bridging ligand binds to two or
+more CENTRAL ATOMs, usually metals, thereby linking
+them together to produce polynuclear coordination
+entities. Bridging is indicated by the Greek letter µ
+appearing before the ligand name and separated by a
+hyphen. For an example, see FEMO-COFACTOR.
+
+bronchiole A series of small tubes or airway passages that branch from the larger tertiary bronchi within each lung. At the end of the bronchiole are the
+alveoli, thousands of small saclike structures that make
+up the bulk of the lung and where used blood gets
+reoxygenated before routing back through the heart.
+See also LUNG.
+
+Brønsted acid A molecular entity capable of donating a hydron to a base (i.e., a “hydron donor”) or the
+corresponding chemical species.
+See also ACID.
+
+Brønsted base A molecular entity capable of accepting a hydron from an acid (i.e., a “hydron acceptor”)
+or the corresponding chemical species.
+See also BASE.
+
+Brownian movement The rapid but random
+motion of particles colliding with molecules of a gas or
+liquid in which they are suspended.
+
+group of small, rootless, thalloid (single cell, colony,
+filament of cells, or a large branching multicellular
+structure) or leafy nonvascular plants with life cycles
+dominated by the gametophyte phase. These plants
+inhabit the land but lack many of the terrestrial adaptations of vascular plants, such as specialized vascular
+or transporting tissues (e.g., xylem and phloem).
+Terrestrial bryophytes are important for soil fixation and humus buildup. In pioneer vegetation,
+they provide a suitable habitat for seedlings of early
+pioneering plants. Bryophytes are also early colonizers
+after fire and contribute to nutrient cycles.
+
+bubonic plague A bacterial disease marked by chills,
+fever, and inflammatory swelling of lymphatic glands
+found in rodents and humans. It is caused by Pasteurella pestis and transmitted by the oriental rat flea. The
+famous Black Death that devastated the population of
+Europe and Asia in the 1300s was a form of bubonic
+plague.
+
+budding An asexual means of propagation in which a
+group of self-supportive outgrowths (buds) from the
+parent form and detach to live independently, or else
+remain attached to eventually form extensive colonies.
+The propagation of yeast is a good example of budding.
+Also a type of grafting that consists of inserting a
+single bud into a stock.
+
+buffer A molecule or chemical used to control the
+pH of a solution. It consists of acid and base forms and
+minimizes changes in pH when extraneous acids or
+bases are added to the solution. It prevents large
+changes in pH by either combining with H+ or by
+releasing H+ into solution.
+See also PH SCALE.
+
+bulk flow (pressure flow) Movement of water due
+bryophytes The mosses (Bryophyta), liverworts
+(Hepatophyta), and hornworts (Anthocerophyta); a
+
+to a difference in pressure between two locations. The
+movement of solutes in plant phloem tissue is an
+example.
+
+C
+C3 plant The majority of photosynthetic plants that
+produce, as the initial steps of CO2 incorporation, a
+three-carbon compound, phosphoglyceric acid (PGA),
+as the first stable intermediate (CALVIN CYCLE). The
+PGA molecules are further phosphorylated (by ATP)
+and are reduced by NADPH to form phosphoglyceraldehyde (PGAL), which then serves as the starting material
+for the synthesis of glucose and fructose, which, when
+combined, make sucrose that travels through the plant.
+Velvetleaf (Abutilon theophrasti) is an example of a C3
+plant.
+
+bone removal by osteoclasts and promotes bone formation by osteoblasts; lowers blood calcium levels.
+
+calmodulin A Ca2+ binding protein involved in muscular contraction.
+
+calorie An energy measurement unit; the amount of
+energy required to raise the temperature of 1 g of water
+by 1°C. A kilocalorie (1,000 calories) is used in food
+science to describe the energy content of food products.
+
+C4 plant
+
+A small number of plants that incorporate CO2 using a carboxylase for the CO2 capture,
+producing a four-carbon compound (carboxylic acid)
+as a stable intermediary in the first step of photosynthesis. C4 plants (e.g., corn) supply CO2 for the
+CALVIN CYCLE.
+
+calpain A calcium-activated neutral protease.
+
+Calvin cycle The second major stage in photosynthesis after light reactions—discovered by chemist
+Melvin Calvin (1911–97)—whereby carbon molecules
+from CO2 are fixed into sugar (glucose) and mediated
+by the enzyme rubisco (ribulose-1-5-biphosphate carboxylase). It occurs in the stroma of chloroplasts. The
+Calvin cycle is also known as the dark reaction, as
+opposed to the first-stage light reactions.
+
+CADD See COMPUTER-ASSISTED DRUG DESIGN.
+
+cage An aggregate of molecules, generally in the condensed phase, that surround the fragments formed by
+thermal or photochemical dissociation of a species.
+
+CAM (crassulacean acid metabolism) A metabolic
+adaptation of certain plants, particularly xerophytes
+(desert loving, e.g., succulents), in arid areas that
+allows them to take up CO2 at night, not during the
+
+calcitonin Calcitonin is a hormone produced by the
+thyroid gland that acts primarily on bone. It inhibits
+51
+
+52
+
+Cambrian explosion
+
+day, store it as organic acid (malic), and release CO2 by
+decarboxylation of the acids for fixing into sugar. This
+reduces transpirational water loss during photosynthesis. The CALVIN CYCLE occurs during the day.
+
+and polysaccharides), starches, and cellulose. Carbohydrates are used as an energy source by organisms, and
+most are formed by green plants and are obtained by
+animals via food intake.
+
+Cambrian explosion A period about 530 million
+years ago (Cambrian age) when a large explosion of
+species, both in number and diversity, appeared on
+Earth. It lasted about 10 million years, and it is the first
+recorded evidence through the fossil record of larger
+and more complex life forms appearing.
+
+carbon dioxide (CO2) A colorless, odorless gas that
+
+Canadian shield A geographic area of Canada
+centered around Hudson Bay and composed of 2- to 3billion-year-old igneous and metamorphic shield rock.
+It covers much of northern Canada.
+
+makes up the fourth most abundant gas in the atmosphere. Used by plants in carbon fixation. Atmospheric
+CO2 has increased about 25 percent since the early
+1800s due to burning fossil fuels and deforestation.
+Increased amounts of CO2 in the atmosphere enhance
+the greenhouse effect, blocking heat from escaping into
+space and contributing to the warming of Earth’s lower
+atmosphere and affecting the world’s biota. This is a
+major issue currently being debated by scientists
+around the world.
+See also GREENHOUSE EFFECT.
+
+cancer Diseases in which abnormal cells divide and
+
+carbon fixation The process by which carbon atoms
+
+grow unchecked and can spread from the original site
+to other parts of the body; often fatal.
+
+from CO2 gas are incorporated into sugars. Carbon
+fixation occurs in the chloroplasts of green plants or
+any photosynthetic or chemoautotrophic organism.
+
+capillary
+
+The smallest blood vessels in the circulatory system. Capillaries have thin walls that facilitate the
+transfer of oxygen and glucose into a cell and the
+removal of waste products such as carbon dioxide back
+out into the blood stream, to be carried away and
+taken out of the body via the lungs. They act as the
+bridge between the arteries, which carry blood away
+from the heart, and the veins, which carry blood back
+to the heart.
+See also BLOOD.
+
+capsid The outer protein coat or shell of a virus surrounding its genetic material. Also capsid bugs (capsidae), which number over 6,000 species and live on
+plants, sucking juice and damaging cultivated plants.
+
+carbonic anhydrase A zinc-containing
+
+ENZYME
+
+(carbonate hydrolyase, carbonate dehydratase) that
+catalyzes the reversible decomposition of carbonic acid
+to carbon dioxide and water.
+
+Carboniferous period A geological time period
+(360 to 280 millions of years ago) during the middleto-late Paleozoic era. It is divided into the Pennsylvanian period (325 to 280 millions of years ago) and the
+Mississippian period (360 to 325 millions of years
+ago).
+See also GEOLOGIC TIME.
+
+carbon monoxide (CO) A colorless, odorless gas
+that is toxic.
+
+carbohydrate A large class of compounds that contain carbon, hydrogen, and oxygen in a general formula of Cn(H2O)n. Classified from simple to complex,
+they form mono-, di-, tri-, poly-, and heterosaccharides. Examples include sugars (monosaccharide, di-
+
+carbon monoxide dehydrogenases
+
+ENZYMEs that
+catalyze the oxidation of carbon monoxide to carbon
+dioxide. They contain IRON-SULFUR CLUSTERs and
+
+carotenoids
+
+53
+
+either nickel and zinc, or MOLYBDOPTERIN. Some nickel-containing enzymes are also involved in the synthesis
+of acetyl coenzyme A from CO2 and H2.
+
+cardiovascular system The human circulatory system; the heart and all the vessels that transport blood
+to and from the heart.
+
+carbonyl group A functional group with an oxygen
+atom double-bonded to a carbon atom, e.g., aldehydes
+(joined to at least one hydrogen atom) and ketones
+(carbonyl group is joined to alkyl groups or aryl
+groups).
+
+carnivore Any animal that eats the meat of other
+animals.
+See also HERBIVORE.
+
+carboplatin A “second generation” platinum drug
+effective in cancer chemotherapy, named cis-diammine
+(cyclobutane-1,1-dicarboxylato)platinum(II).
+Carboplatin is less toxic than the “first generation” antitumor drug, CISPLATIN.
+
+carotenoids A large family of natural phytochemicals,
+accessory pigments found in plants (in chloroplasts) and
+animals that are composed of two small six-carbon rings
+connected by a carbon chain that must be attached to
+cell membranes. Their variety of colors absorb wavelengths that are not available to chlorophyll and so serve
+
+carboxyl group A functional group that consists of
+a carbon atom joined to an oxygen atom by a double
+bond and to a hydroxyl group; present in all carboxylic
+acids.
+
+carcinogen Any substance that can produce cancer.
+
+cardiac muscle One of the three muscle types (the
+others are skeletal and smooth); found in the walls of
+the heart, each rectangular heart muscle cell has one
+central nucleuslike smooth muscle, but it is striated like
+skeletal muscle. These cells are joined by intercalated
+discs, physical connections between the fibers of the
+myocardium, that relay each heartbeat through gap
+junctions (electrical synapses). Each strong and rhythmical contraction of the cardiac muscle is controlled by
+the autonomic nervous system and is involuntary.
+
+cardiac output The amount of blood that is pumped
+each minute from the left ventricle into the aorta or
+from the right ventricle into the pulmonary trunk.
+
+cardiotech A species radiolabeled with 99mTc with
+the formula [Tc(CNR)6]+(R=tert-butyl) known for
+IMAGING the heart after a heart attack.
+
+The ribbon snake, a type of carnivorous tree snake in Venezuela,
+will eat birds and serves as a model for mimicry among caterpillars as well as a Batesian model. (Courtesy of Tim McCabe)
+
+54
+
+carpal bones
+
+to transfer their captured energy from the sun to help in
+photosynthesis. Carotenoids color fruits and vegetables
+and give them their characteristic red, orange, and yellow colors and serve as antioxidants in human nutrition.
+Over 600 carotenoids are known.
+
+carpal bones Hand bones. The carpal bones include
+the navicular, lunate, pisiform, capitate, trapezium,
+trapezoid, hamate, and the triquetrum. They are
+arranged in two rows, the proximal (near the body)
+and the distal (near the fingers).
+See also SKELETON.
+
+carpal tunnel A small passage located below the
+wrist at the heel of the hand where the median nerve,
+the major nerve to the hand, as well as tendons that
+bend the fingers pass through.
+
+carpel The female reproductive part of the flower,
+including the ovary, style, and stigma.
+
+Carrel, Alexis (1873–1944) French Surgeon Alexis
+Carrel was born in Lyons, France, on June 28, 1873, to
+a businessman, also named Alexis Carrel, who died
+when his son was very young. Carrel was educated at
+home by his mother Anne Ricard and at St. Joseph
+School, in Lyons. He received a bachelor of letters
+degree in 1889 from the University of Lyons, a bachelor of science the following year, and, in 1900, his Ph.D.
+at the same university. He worked as prosector at the
+Lyons Hospital and taught anatomy and operative
+surgery at the university. By 1906, he was at the Rockefeller Institute for Medical Research, where he carried
+out most of his landmark experiments.
+Influenced by the assassination by knife of the president of France in 1894, he dedicated himself to develop
+a way to suture blood vessels, which ironically he developed after he studied with a French embroidress who
+showed him how to do embroidery. His first attempt
+was made in France in 1902. He subsequently developed the triangulation technique of vascular suture. He
+won the Nobel Prize in physiology or medicine in 1912
+for his work on vascular suture and the transplantation
+of blood vessels and organs.
+
+During World War I, Carrel served as a major in
+the French army medical corps and helped devise a
+widely used method of treating war wounds, called the
+Carrel-Dakin method, a method of wound irrigation in
+which the wound is intermittently irrigated with
+Dakin’s solution, a germicidal fluid (no longer used).
+Carrel’s researches were mainly concerned with
+experimental surgery and the transplantation of tissues
+and whole organs. As early as 1902, he published a technique for the end-to-end anastomosis (union) of blood
+vessels, and during the next few years he did every conceivable form of anastomosis, although many were not
+accepted until the 1950s. In 1908, he devised methods
+for the transplantation of whole organs and had tested
+kidney and heart transplantations as early as 1905. In
+1910 he demonstrated that blood vessels could be kept
+for long periods in cold storage before they were used as
+transplants in surgery, and he also conducted aortocoronary bypass surgery, before the advent of anticoagulants.
+In 1935, in collaboration with Charles Lindbergh,
+Carrel devised a machine for supplying a sterile respiratory system to organs removed from the body. Carrel
+was able to perform surgeries that showed that circulation, even in such vital organs as the kidneys, could be
+interrupted for as long as two hours without causing
+permanent damage. The cover of the June 13, 1938,
+Time magazine showed Charles Lindbergh and Alexis
+Carrel with the new perfusion pump.
+His books, such as The Culture of Organs and
+Man, the Unknown, Treatment of Infected Wounds
+(with Georges Debelly), were important works. He
+died in Paris on November 5, 1944.
+
+carrier An individual who is heterozygous for a
+recessive disease-causing trait but who does not necessarily show any symptoms and can pass the mutant
+gene to offspring. If both parents are homozygous for
+the trait, the chance that a newborn child will be affected is one out of four.
+
+carrier-linked prodrug (carrier prodrug) A
+
+PROthat contains a temporary linkage of a given
+active substance with a transient carrier group that
+provides improved physicochemical or pharmacokinetic properties and that can be easily removed in vivo,
+usually by a hydrolytic cleavage.
+
+DRUG
+
+cartilage
+
+carrying capacity A population’s maximum capacity
+within a habitat that a single species can maintain
+before the habitat degrades or becomes destroyed.
+While a species may go over the carrying capacity, the
+long-term viability of the habitat is destined to lessen
+or be depleted.
+
+cartilage

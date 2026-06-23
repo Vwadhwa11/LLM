@@ -1,0 +1,1324 @@
+Encyclopedia of Biology (Don Rittner & Timothy L. McCabe) — Part 6 of 21
+Subject: Biology | Reference encyclopedia entries A–Z
+
+dihydrofolate An oxidation product of TETRAHYthat appears during DNA synthesis and
+other reactions. It must be reduced to tetrahydrofolate
+to be of further use.
+See also FOLATE COENZYMES.
+
+DROFOLATE
+
+dikaryon
+differentiation
+
+A process in embryonic development
+where unspecialized cells take on their individual
+traits, reach mature form, and progressively become
+specialized for specific functions such as tissues and
+organs.
+
+diffusion The random dispersion or spreading out of
+molecules from a region of high concentration to one
+
+The occurrence of two separate haploid
+nuclei in each cell in the mycelium of some forms
+of fungi such as basidiomycetes. If the nuclei are
+both the same genotype, it is said to be homokaryotic;
+if nuclei are of different genotypes, it is said to be
+heterokaryotic.
+
+dikaryotic Mycelium or spores containing two
+sexually compatible nuclei per cell. Common in the
+BASIDIOMYCETES.
+
+dismutase
+
+97
+
+dimorphism The ability of a species to have more
+than one color or body form, such as differences
+between sexes.
+See also SEXUAL DIMORPHISM.
+
+malaria, yellow fever), while others are important pollinators, pest predators, and parasites. Dipterons undergo complete metamorphosis and usually have more
+than one generation per year.
+
+dinoflagellates See ALGAE.
+
+directional selection When natural selection favors
+a phenotype at one extreme of the phenotypic range,
+giving it an advantage over other individuals in the
+population, then that particular trait becomes more
+common in that population as other traits are reduced
+or eliminated from the population. Over geologic
+time, directional selection can lead to major changes
+in morphology and behavior of a population or
+species.
+The classic example is England’s peppered moth
+(Biston betularia) and industrial melanism, the gradual
+darkening of the wings of many species of moths and
+butterflies living in woodlands darkened by industrial
+pollution. The light form of the moth was camouflaged
+among light-colored lichens on London’s darker-colored trees before the Industrial Revolution. The dark
+form of the moth was not observed until 1848, since it
+was eaten by predators that easily spotted it. After the
+lichens were killed off by the effects of soot pollution
+from the Industrial Revolution, the dark form increased
+in number, and by 1948, 90 percent of the peppered
+moths were dark colored. The light form of the moth
+continues to dominate populations in unpolluted areas
+outside London. Antibiotic resistance in bacteria and
+pesticide resistance in insects are other examples of
+directional selection.
+
+dinosaurs Animals that arose from a common reptilian ancestor that had developed a hole in the bone of
+its hip socket, was erect, was bipedal or quadrupedal,
+lived on land, and only lived during the Mesozoic era
+between 245–144 million years ago. Birds are the
+direct descendents of dinosaurs.
+
+dinuclear See NUCLEARITY.
+
+dioecious A term describing individual organisms
+that produce only one type of gamete. Asparagus is a
+dioecious plant species, having a male (staminate) and
+female (pistillate) flowers on separate plants. The term
+applies to species where sexes are always separate, e.g.,
+humans. It is the opposite of MONOECIOUS.
+
+dioxygenase An ENZYME that catalyzes the INSERTION of two oxygen atoms into a SUBSTRATE, both oxygens being derived from O2.
+
+diploid cell A cell with two sets of chromosomes,
+with one set inherited from one parent and the other
+set inherited from the other parent.
+
+diplopods A subclass of Myriapoda, the common
+millipede. They are cylindrical and bear two pairs of
+legs on each segment and were one of the first animals
+to venture onto dry land, in the Silurian period (438
+million to 408 million years ago).
+
+Diptera Insects in the order Diptera include
+mosquitoes, flies, gnats, and midges. Dipterons have
+two wings. Some dipterons are disease vectors (e.g.,
+
+disaccharide A class of sugar, a carbohydrate, created by linking together a pair of monosaccharides,
+which are simple sugars. An example of a disaccharide
+is sucrose, which is glucose joined to fructose. Other
+examples include lactose, which is glucose joined with
+galactose, and maltose, which is two glucoses joined
+together. While disaccharides can be decomposed into
+monosaccharides, monosaccharides cannot be degraded by hydrolysis. However, disaccharides can be
+degraded by hydrolysis into monosaccharides.
+
+dismutase An ENZYME that catalyzes a DISPROPORTIONATION reaction.
+
+98
+
+dismutation
+
+dismutation See DISPROPORTIONATION.
+
+does not exclude the possibility of other effects or side
+effects of the distomer.
+See also EUTOMER.
+
+dispersion The distribution pattern, or spacing apart,
+of individuals from each other within geographic population boundaries. Dispersion can be an aggregated
+clump, where individuals are concentrated in specific
+locations of their habitat, the most common example.
+This is usually because of unequal distribution of available resources or due to social or reproduction associations. Uniform dispersion, where everyone is evenly
+spaced, is based on individual interactions such as competition. Random dispersion is when individuals are
+spaced randomly in an unpredictable manner.
+
+disposition See DRUG DISPOSITION.
+
+DNA See DEOXYRIBONUCLEIC ACID.
+
+DNA ligase A linking enzyme involved in replicating and repairing DNA molecules. It seals “nicks” in
+the backbone of a single strand of a double-stranded
+DNA molecule; connects Okazaki fragments—short,
+single-stranded DNA fragments on the lagging
+strand—during DNA replication, producing a complementary strand of DNA; and links two DNA
+molecules together by catalyzing the formation of a
+(phosphodiester) bond between the 5’ and 3’ ends of
+the nicked DNA backbone.
+
+disproportionation (dismutation) Any chemical reaction of the type A + A ➔ m’ + A” where A, A’, and A”
+are different chemical species. The reverse of disproportionation is called COMPROPORTIONATION.
+
+disruptive selection (diversifying selection) Acts
+against individuals in the middle of the range of phenotypes, instead favoring both ends of extreme or unusual
+traits and working against common traits in a population. Species may evolve into separate ecotypes, that is,
+types of individuals within the same species that have
+adapted to the special conditions they occupy. BATESIAN
+MIMICRY is often used as an example of disruptive
+selection. Diversifying selection results in an overall
+increase in genetic diversity.
+
+dissimilatory Related to the conversion of food or
+other nutrients into products plus energy-containing
+compounds.
+
+dissociation constant See STABILITY CONSTANT.
+
+distomer The enantiomer of a chiral compound that
+is the less potent for a particular action. This definition
+
+DNA methylation A biochemical event that adds a
+methyl group (–CH3) to DNA, usually at the base
+cytosine or adenosine, and may be a signal for a gene
+or part of a chromosome to turn off gene expression
+and become inactive.
+
+DNA polymerase
+
+An enzyme that catalyzes the
+synthesis of new complementary DNA molecules
+from single-stranded DNA templates and primers.
+Different DNA polymerases are responsible for
+replication and repair of DNA, and they extend the
+chain by adding nucleotides to the 3’ end of the
+growing DNA. DNA polymerase catalyzes the
+formation of covalent bonds between the 3’ end of a
+new DNA fragment and the 5’ end of the growing
+strand.
+
+DNA probe A single strand of DNA that is labeled
+or tagged with a fluorescent or radioactive substance
+and binds specifically to a complementary DNA
+sequence. The probe is used to detect its incorporation
+through hybridization with another DNA sample.
+DNA probes can provide rapid identification of certain
+species like mycobacterium.
+See also NUCLEIC ACID PROBE.
+
+Doisy, Edward Adelbert
+
+docking studies Molecular modeling studies aiming at
+finding a proper fit between a ligand and its binding site.
+
+dodo A large and plump bird (Raphus cucullatus)
+that is now extinct. Dutch sailors began using the Indian Ocean island of Mauritius as a stopover in 1598;
+the last dodo was killed in 1681. The bird’s extinction
+was due to destruction of its habitat and the importation of animals such as pigs, rats, and monkeys that ate
+its eggs and cut off its food supply. Overhunting also
+contributed to the bird’s demise. Recently scientists
+have determined, through DNA analysis, that the longextinct dodo belongs in the dove and pigeon family.
+
+Doisy,
+
+Edward Adelbert (1893–1986) American
+Biochemist Edward Adelbert Doisy was born in
+
+99
+
+Hume, Illinois, on November 3, 1893, to Edward Perez
+and his wife Ada (née Alley). Doisy was educated at the
+University of Illinois, receiving a B.A. degree in 1914
+and an M.S. degree in 1916. He received a Ph.D. in
+1920 from Harvard University.
+From 1915 until 1917 he was assistant in biochemistry at Harvard Medical School, and the following two
+years he served in war in the sanitary corps of the U.S.
+Army. From 1919 until 1923 he was an instructor,
+associate, and associate professor at Washington University School of Medicine. In 1923 he became professor of biochemistry at St. Louis University School of
+Medicine, and the following year he was appointed
+director of the department of biochemistry retiring in
+1965 (emeritus 1965–86).
+Doisy and his associates isolated the sex hormones
+estrone (1929), estriol (1930), and estradiol (1935). He
+also isolated two forms of vitamin K and synthesized it
+
+Laboratory worker reviewing DNA band patterns. (Courtesy of Centers for Disease Control and Prevention)
+
+100
+
+Domagk, Gerhard Johannes Paul
+
+in 1936–39. For his work on vitamin K, Doisy was
+awarded the Nobel Prize in physiology or medicine for
+1943.
+Later, Doisy improved the methods used for the
+isolation and identification of insulin and contributed
+to the knowledge of antibiotics, blood buffer systems,
+and bile acid metabolism.
+In 1936 he published Sex Hormones and in 1939
+published, in collaboration with Edgar Allen and C. H.
+Danforth, a book entitled Sex and Internal Secretions.
+He died on October 23, 1986, in St. Louis.
+
+the 1939 Nobel Prize in physiology or medicine for his
+discovery. He died on April 24, 1964.
+
+domain An independently folded unit within a protein, often joined by a flexible segment of the polypeptide chain. Domain is also the highest taxonomic rank
+in the animal kingdom, which consists of three
+domains: Eukarya, Bacteria, and Archaea. The Archaea
+are commonly known as extremophiles, occurring in
+the deep sea vents and hot sulfur springs, whereas the
+Eukarya comprise the higher life forms, including
+humans.
+
+Domagk, Gerhard Johannes Paul (1895–1964)
+German Biochemist Gerhard Johannes Paul Domagk
+was born on October 30, 1895, in Lagow, a small town
+in the Brandenburg Marches. He attended school in
+Sommerfeld, where his father was assistant headmaster,
+until age 14. His mother, Martha Reimer, came from
+farming stock in the Marches, where she lived in Sommerfeld until 1945, when she was expelled from her
+home and died from starvation in a refugee camp.
+Domagk became a medical student at Kiel and
+served in the army during World War I. After being
+wounded in 1914, he worked in the cholera hospitals
+in Russia. He noticed that medicine of the time had little success, and he was moved by the helplessness of
+the medical men of that time in treating cholera,
+typhus, diarrhea infections, and other infectious diseases. He recognized that surgery had little value in the
+treatment of these diseases, and also noticed that
+amputations and other radical treatments were often
+followed by severe bacterial infections.
+In 1918 he resumed his medical studies at Kiel and
+graduated in 1921. In 1923 he moved to Greifswald
+and a year later became a university lecturer in pathological anatomy. In 1925 he held the same post at the
+University of Münster and in 1958 became a professor.
+During the years 1927–29 he was given a leave of
+absence from the University of Münster to do research
+in the laboratories of the I. G. Farbenindustrie, at Wuppertal. In 1932 he tested a red dye, Prontosil rubrum.
+While the dye itself had no antibacterial properties,
+when he slightly changed its chemical makeup, it
+showed a remarkable ability to stop infections caused
+by streptococcal bacteria in mice. He had discovered
+the sulfa drugs that have since revolutionized medicine
+and saved many thousands of lives. He was awarded
+
+dominance hierarchy A social order, or ranking,
+developed by a group of individuals that live together
+by which certain individuals gain status and exert
+power over others. Every individual in the group is
+ranked relative to all other community members of the
+same sex. Female rank is usually determined by the relative rank of their mothers, and male ranking may also
+be determined by the mother’s rank, or by competition
+with other males. Individuals who are higher in the
+dominance hierarchy usually have greater access to
+food, sex, and other resources. Those males or females
+at the highest level of ranking are called alpha male
+and alpha female.
+
+dominant allele An allele that controls the phenotype produced and blocks the phenotype expression of
+another allele of the same gene, whether or not that
+gene is dominant or recessive. This is in contrast to a
+recessive allele, which is expressed only when its counterpart allele on the matching chromosome is recessive.
+
+donor atom symbol A polydentate LIGAND possesses more than one donor site, some or all of which may
+be involved in COORDINATION. To indicate the points
+of ligation, a system is needed. The general and systematic system for doing this is called the kappa convention: single ligating atom attachments of a polyatomic
+ligand to a coordination center are indicated by the
+italic element symbol preceded by a Greek kappa, κ. In
+earlier practice, the different donors of the ligand were
+denoted by adding to the end of the name of the ligand
+
+Down’s syndrome
+the italicized symbol(s) for the atom or atoms through
+which attachment to the metal occurs.
+
+double-blind study A clinical study of potential
+and marketed DRUGs, where neither the investigators
+nor the subjects know which subjects will be treated
+with the active principle and which ones will receive a
+placebo.
+
+101
+
+Down’s syndrome The most common and readily
+identifiable chromosomal abnormality associated with
+mental retardation. There are 47 instead of the usual
+46 chromosomes, and the extra chromosome, chromosome 21, changes the orderly development of the
+body and brain, showing several symptoms including
+a characteristic body type, mental retardation,
+increased susceptibility to infections, and various
+heart and other organ abnormalities. It is caused by
+one of the parent’s gametes not dividing properly or
+
+double circulation A transportation system for the
+blood that has separate pulmonary and systemic systems. The heart pumps blood to the lungs and back,
+then to the body and back via a network of blood vessels. In humans (but not all animals) the blood travels
+through the heart twice on each complete journey
+around the body. There is no mixing of the two kinds
+of blood (oxygen-rich blood is completely separated
+from oxygen-poor blood). A double circulation system
+maintains the high blood pressure needed for efficient
+transport of materials around the body.
+
+double fertilization Restricted to angiosperms, the
+flowering plants, it is a process where one male sperm
+cell pollinates an egg to form a zygote, a diploid
+embryo, while another male sperm joins with two
+other polar nuclei to form a triploid cell, becoming the
+endosperm in the ovule. Corn is an example.
+
+double helix Two strands of DNA coiled about a
+central axis, usually a right-handed HELIX. The two
+sugar–phosphate backbones wind around the outside
+of the bases (A = adenine, G = guanine, T = thymine, C
+= cytosine). The strands are antiparallel, thus the phosphodiester bonds run in opposite directions. As a
+result, the structure has major and minor grooves at
+the surface. Each adenine in one strand of DNA is
+hydrogen bonded to a thymine in the second strand;
+each guanine is hydrogen bonded to a cytosine.
+See also DEOXYRIBONUCLEIC ACID.
+
+double prodrug (pro-prodrug) A biologically inactive molecule that is transformed in vivo in two steps
+(enzymatically and/or chemically) to the active species.
+
+This photograph depicts a newborn with the genetic disorder
+Down’s syndrome due to the presence of an extra 21st chromosome. The estimated incidence of Down’s syndrome is between
+1:1,000 to 1:1,1000 live births. Each year approximately 3,000
+to 5,000 children are born with this chromosomal disorder.
+(Courtesy of Centers for Disease Control and Prevention)
+
+102
+
+drug
+
+where one of the parents has chromosome 14 and 21
+merge.
+Approximately 4,000 children with a Down’s syndrome are born in the United States each year, or about
+one in every 800 to 1,000 live births. The incidence is
+higher for women over age 35, but the condition can
+occur at any age for women.
+
+drug Any substance presented for treating, curing, or
+preventing disease in human beings or in animals. A
+drug can also be used for making a medical diagnosis
+or for restoring, correcting, or modifying physiological
+functions (e.g., the contraceptive pill).
+
+After food mixes with stomach acid, it moves into the
+duodenum and mixes with digestive juices from the
+pancreas, liver, and gallbladder, which starts the process of breaking down food into its constituent parts.
+
+duplication A specific kind of mutation: production
+of one or more copies of any piece of DNA, including a
+gene or even an entire chromosome. A chromosome
+structural aberration from an error in meiosis. Duplication of a portion of a chromosome resulting from fusion
+with a fragment from a homologous chromosome.
+
+dwarfism Animals that evolve on islands are affected
+by gigantism or dwarfism, the evolution of body form
+
+drug disposition Refers to all processes involved in
+the absorption, distribution, METABOLISM, and excretion of DRUGs in a living organism.
+Before duplication
+
+After duplication
+
+drug latentiation The chemical modification of a
+biologically active compound to form a new compound,
+which in vivo will liberate the parent compound. Drug
+latentiation is synonymous with PRODRUG design.
+
+drug targeting A strategy aiming at the delivery of a
+compound to a particular tissue of the body.
+
+duplicated area
+
+drumlin An oval or elongated hill of glacial drift that
+looks like an overturned canoe from the air.
+
+drupe A fleshy or pulpy fruit with a single seed
+enclosed in a pit.
+
+dual-action drug A compound that combines two
+desired different pharmacological actions at a similarly
+efficacious dose.
+
+duodenum The first part of the small intestine;
+short, wide, U-shaped, about 12 inches long, and closest to the stomach. The bile duct (gallbladder) and pancreatic duct (pancreas) both open into the duodenum.
+
+A duplication is a particular kind of mutation resulting in the production of one or more copies of any piece of DNA, including a
+gene or even an entire chromosome. (Courtesy of Darryl Leja,
+NHGRI, National Institutes of Health)
+
+dysentery
+
+103
+
+as either large (e.g., Komodo dragon weighs up to 365
+pounds) or small (e.g., Island fox in the Channel
+Islands). Island animal populations tend to acquire different sizes than their mainland counterparts. Dwarfism
+may be due to limited food supply, but the reasons for
+both gigantism and dwarfism are not known fully.
+See also GIGANTISM.
+
+dynein
+
+A molecular motor, a complex believed to be
+made of 12 distinct protein parts, that performs basic
+transportation tasks critical to the cell. Converts chemical energy stored in an ATP molecule into mechanical
+energy that moves material though the cell along slender filaments called microtubules. One of the most
+important functions occurs during cell division, when
+it helps move chromosomes into proper position. It
+also plays a part in the movement of eukaryotic flagella and cilia.
+Molecular motors play a critical role in a host of cell
+functions, such as membrane trafficking and cell movement during interphase, and for cell asymmetry development. During cell division, they are responsible for
+establishing the mitotic or meiotic spindle, as well as segregating chromosomes and dividing the cell at cytokinesis. It is the last part of the mitotic cycle during which
+the two daughter cells separate. Motors either move
+along actin tracks (members of the myosin superfamily)
+or microtubules (the dynein and kinesin superfamilies).
+Based on the Greek dunamis, meaning “power.”
+See also ATP.
+
+The dynein motor, a cellular complex believed to be composed of
+12 distinct protein parts, performs fundamental transportation
+tasks critical to the cell. Defects in its structure can prove fatal.
+This machine converts chemical energy stored in an ATP
+molecule into mechanical energy that moves material though the
+cell along slender filaments called microtubules. One of the
+dynein motor’s most important functions occurs during cell division, when it helps move chromosomes into proper position.
+(Courtesy of U.S. Department of Energy Genomes to Life program:
+www.DOEGenomesToLife.org)
+
+dysentery Sickness
+
+that usually involves the
+abdomen causing cramps, vomiting, and swelling.
+Caused by a bacterium, Shigella bacillus, or a protozoon, Entamoeba histolytica.
+
+E
+ecdysone A juvenile steroid hormone that affects
+
+objects, seek food, and communicate. Bats, for example, send out a series of short, high-pitched sounds,
+called echoes, that travel, hit an object, and bounce
+back, giving the bat the ability to judge distance, size,
+shape, and motion.
+
+arthropods and that belongs to the larger class of ecdysteroids, sterol derivatives that as a whole affect a variety
+of conditions relating to molting and metamorphosis,
+including eliciting molting, regulating growth of motor
+neurons, controlling choriogenesis, stimulating growth
+and development of imaginal discs, initiating breakdown of larval structures during metamorphosis, and
+eliciting the deposition of cuticle by the epidermis. In
+insects, ecdysone primarily elicits and stimulates molting. It acts on specific genes, stimulating the synthesis of
+proteins involved in these bodily changes, and is produced by prothoracic glands in insects and Y-organs (a
+gland near the external adductor muscles) in crustaceans. Ecdysone—formerly called alpha ecdysone, and
+beta ecdysone, or ecdysterone (now called 20-hydroxyecdysone [20-HE])—is believed to be the active form.
+Ecdysone is not the active molting hormone. Various
+tissues, including the fat body, convert ecdysone to 20hydroxyecdysone, the active form of molting hormone.
+
+International Union of Biochemistry and Molecular
+Biology. Enzymes are allocated four numbers, the first
+of which defines the type of reaction catalyzed; the next
+two define the SUBSTRATES; and the fourth is a catalog
+number. Categories of enzymes are EC 1, OXIDOREDUCTASEs; EC 2, TRANSFERASEs; EC 3, HYDROLASEs; EC 4,
+LYASEs; EC 5, ISOMERASEs; EC 6, LIGASEs (synthetases).
+
+echinoderm Diversified marine animals (phylum
+
+ecological efficiency
+
+eclosion The emergence of an adult insect from the
+pupa case or, less commonly, the hatching of an egg.
+
+EC nomenclature for enzymes A classification of
+ENZYMEs according to the Enzyme Commission of the
+
+Each transfer of energy from
+one trophic level to another has an ecological efficiency associated with it. Ecological efficiency refers to
+the transfer of energy up trophic levels; it is the ratio
+of secondary productivity to primary productivity
+consumed.
+Ecological efficiency goes down as you move up the
+trophic levels. Ecological efficiencies generally range
+from 5 to 20 percent, meaning that this percentage of
+
+Echinodermata) that include the classes Crinoidea (sea
+lilies), Asteroidea (starfish), Ophiuroidea (brittle stars
+or snake stars), Echinoidea (sea urchins and sand dollars), and Holothuroidea (sea cucumbers).
+
+echolocation A form of sensory perception used by
+animals like bats to orient themselves in flight, detect
+105
+
+106
+
+ecological niche
+
+primary-producer biomass consumed is converted into
+new consumer biomass.
+Ecological efficiency depends on assimilation efficiency (that portion of the consumed energy assimilated) and on net production efficacy (that portion of the
+consumed energy converted into biomass). Assimilation
+efficiencies are greater for carnivores (50–90 percent)
+than for herbivores (20–60 percent).
+
+ecological niche The totality of biotic and abiotic
+resources an organism interacts with while living in its
+environment.
+
+from the external environment (sun); e.g., snakes, alligators, lizards, fish, or amphibians.
+
+EDRF See ENDOTHELIUM-DERIVED RELAXING FACTOR.
+
+effector cell A cell that performs a specific function
+in response to a stimulus. A gland or muscle cell that
+responds to stimuli from the body. Cells with full
+immune functions capable of participating in the
+immune response by destroying foreign cells or tissues;
+effector lymphocytes can mediate the removal of
+pathogens from the body.
+
+ecological succession A transitional change in the
+biological community, where a group of plant and/or
+animal species gives way to another set of species over
+time, in response to a sequence of events such as fire,
+storms, human activities, or other natural or humanmade occurrences. The term also refers to the normal
+evolution of a community from pioneer stage to climax
+community when equilibrium between species and its
+environment occurs.
+
+ecology The study of all life forms and their interactions with their environment.
+
+ecosystem Any natural system—including biotic and
+abiotic parts—that interacts as a unit to produce a stable functioning system through cyclical exchange of
+materials.
+
+efficacy Describes the relative intensity with which
+AGONISTs vary in the response they produce, even when
+they occupy the same number of RECEPTORs and with
+the same AFFINITY. Efficacy is not synonymous with
+INTRINSIC ACTIVITY.
+Efficacy is the property that enables DRUGs to produce responses. It is convenient to differentiate the
+properties of drugs into two groups: those that cause
+them to associate with the receptors (affinity) and those
+that produce stimulus (efficacy). This term is often used
+to characterize the level of maximal responses induced
+by agonists. In fact, not all agonists of a receptor are
+capable of inducing identical levels of maximal
+response. Maximal response depends on the efficiency
+of receptor coupling, i.e., from the cascade of events
+that, from the binding of the drug to the receptor, leads
+to the observed biological effect.
+
+EF-hand A common structure to bind Ca2+ in
+ectoderm The outer layer of an embryo’s three pri-
+
+CALMODULIN and other Ca2+-binding proteins consist-
+
+mary germ layers (endoderm, mesoderm, ectoderm)
+that gives rise to the nervous system and epidermis in
+vertebrates.
+
+ing of a HELIX (E), a loop, and another helix (F).
+
+egg The mature female reproductive cell.
+ectoparasite A parasite that feeds from the exterior
+of its host.
+
+ectotherm A cold-blooded organism that relies on
+obtaining its heat from certain behavior techniques and
+
+Ehrlich, Paul (1854–1915) German/Polish Immunologist Paul Ehrlich was born on March 14, 1854, near
+Breslau, Germany (now Wroclaw, Poland), to Ismar
+Ehrlich and his wife Rosa Weigert, whose nephew was
+the great bacteriologist Karl Weigert.
+
+Eijkman, Christiaan 107
+Ehrlich was educated at the Breslau Gymnasium
+and then at the Universities of Breslau, Strassburg,
+Freiburg-im-Breisgau, and Leipzig. He received his doctorate in medicine in 1878 for his dissertation on the
+theory and practice of staining animal tissues based on
+the work of aniline dyes discovered by W. H. Perkin in
+1853.
+In 1878 Ehrlich was appointed assistant professor
+at the Berlin Medical Clinic, where he continued his
+work with dyes used for staining tissues, classifying
+them as being basic, acid, or neutral. His work on
+staining granules in blood cells laid the foundation for
+future work on hematology (the study of blood and
+blood-forming tissues) and in the field of staining of
+tissues.
+In 1882 Ehrlich published his method of staining
+the tubercle bacillus that Robert Koch had discovered,
+and it was this technique that later became the precursor for the currently used Gram method of staining
+bacteria. Ehrlich himself had a bout of tuberculosis.
+Ehrlich also discovered the blood–brain barrier when
+he noticed that the dyes injected into an animal brain
+would not stain.
+In 1899 he became director of the newly created
+Royal Institute of Experimental Therapy in Frankfurt
+and of the Georg-Speyer Haus, founded by Frau
+Franziska Speyer for chemotherapy studies, which was
+built next door to Ehrlich’s institute. It is here that he
+began work on serum antitoxins and chemotherapy
+and came up with the concept of the “magic bullet,” a
+compound that could be made to selectively target a
+disease-causing organism, killing only that organism.
+His research programs were guided by his theory that
+the germicidal capability of a molecule depended on its
+structure, especially its side chains, which could bind to
+the disease-causing organism. After many trials searching hundreds of agents with the help of the nearby Cassella chemical works, which donated samples of new
+compounds produced in their laboratory, in 1909 he
+found a cure for syphilis. The agent he identified was
+arsphenamine, trade name Salvarsan (the 606th substance tested) and later Neosalvaran (the 914th substance tested). Ehrlich became one of the founders of
+chemotherapy.
+Ehrlich received the Tiedemann Prize of the Senckenberg Naturforschende Gesellschaft at Frankfurt/Main
+in 1887, the Prize of Honor at the XVth International
+Congress of Medicine at Lisbon in 1906, the Liebig
+
+Medal of the German Chemical Society in 1911, and in
+1914 the Cameron Prize of Edinburgh. In 1908 he
+shared, with Ilya Ilyich Mechnikov, the Nobel Prize in
+recognition for his work on immunity.
+The Prussian government elected him privy medical
+counsel in 1897, to a higher rank of the counsel in
+1907, and in 1911 he reached the highest rank possible, real privy counsel with the title of excellency. He
+died on August 20, 1915, from a stroke.
+
+Eijkman, Christiaan (1858–1930) Dutch Physician
+Christiaan Eijkman was born on August 11, 1858, at
+Nijkerk in Gelderland (The Netherlands) to Christiaan
+Eijkman, the headmaster of a local school, and Johanna Alida Pool. He received his education at his father’s
+school in Zaandam. In 1875 he entered the Military
+Medical School of the University of Amsterdam and
+received training as a medical officer for the Netherlands Indies Army. From 1879 to 1881 he wrote his
+thesis “On Polarization of the Nerves,” which gained
+him his doctor’s degree, with honors, on July 13, 1883.
+On a trip to the Indies he caught malaria and returned
+to Europe in 1885.
+Eijkman was director of the Geneeskundig Laboratorium (medical laboratory) in Batavia from 1888 to
+1896, and during that time he made a number of
+important researches in nutritional science. In 1893 he
+discovered that the cause of beriberi was a deficiency of
+vitamins and not, as thought by the scientific community, of bacterial origin. He discovered vitamin B, and
+this discovery led to the whole concept of vitamins. For
+this discovery he was awarded the Nobel Prize in physiology or medicine for 1929.
+He wrote two textbooks for his students at the
+Java Medical School, one on physiology and the other
+on organic chemistry.
+In 1898 he became a professor of hygiene and
+forensic medicine at Utrecht, but he also engaged in
+problems of water supply, housing, school hygiene,
+and physical education. As a member of the Gezondheidsraad (health council) and the Gezondheids Commissie (health commission), he participated in the
+struggle against alcoholism and tuberculosis. He was
+also the founder of the Vereeniging tot Bestrijding van
+de Tuberculose (Society for the struggle against tuberculosis). Eijkman died in Utrecht on November 5,
+1930.
+
+108
+
+Einthoven, Willem
+
+Eijkman’s syndrome, a complex of nervous
+symptoms in animals deprived of vitamin B1, is named
+for him.
+
+stance (ions or molecules) across the plasma membrane
+against its energy gradient (active transport). The
+pump, which can be ATP-dependent or Na+-dependent,
+moves net electrical charges across the membrane.
+
+Einthoven, Willem (1860–1927) Dutch Physiologist
+electromagnetic spectrum
+
+Willem Einthoven was born on May 21, 1860, in
+Semarang on the island of Java, Indonesia, to Jacob
+Einthoven, an army medical officer in the Indies, and
+Louise M. M. C. de Vogel, daughter of the thendirector of finance in the Indies.
+Upon the death of his father, Einthoven and his
+family moved to Holland and settled in Utrecht, where
+he attended school. In 1878 he entered the University
+of Utrecht as a medical student. In 1885, after receiving
+his medical doctorate, he was appointed successor to
+A. Heynsius, professor of physiology at the University
+of Leiden, where he stayed until his death.
+He conducted a great deal of research on the heart.
+To measure the electric currents created by the heart,
+he invented a string galvanometer (called the Einthoven
+galvanometer) and was able to measure the changes of
+electrical potential caused by contractions of the heart
+muscle and to record them by creating the electrocardiograph (EKG), a word he coined. The EKG provides
+a graphic record of the action of the heart. This work
+earned him the Nobel Prize in physiology or medicine
+for 1924. He published many scientific papers in journals of the time. He died on September 29, 1927.
+
+trons in an oxidation-reduction reaction.
+
+electrochemical gradient The relative concentration
+
+electronegativity
+
+of charged ions across a membrane. Ions move across
+the membrane due to the concentration difference on
+the two sides of the membrane as well as the difference
+in electrical charge across the membrane.
+
+electrode potential Electrode potential of an electrode is defined as the electromotive force (emf) of a
+cell in which the electrode on the left is a standard
+hydrogen electrode and the electrode on the right is the
+electrode in question.
+See also REDOX POTENTIAL.
+
+The entire spectrum of
+radiation arranged according to frequency and wavelength that includes visible light, radio waves,
+microwaves, infrared, ultraviolet light, X rays, and
+gamma rays. Wavelengths range from less than a
+nanometer, i.e., X and gamma rays (1 nanometer is
+about the length of 10 atoms in a row), to more than
+a kilometer, i.e., radio waves. Wavelength is directly
+related to the amount of energy the waves carry. The
+shorter the radiation’s wavelength, the higher its
+energy. Frequencies of the electromagnetic spectrum
+range from high (gamma rays) to low (AM radio). All
+electromagnetic radiation travels through space at the
+speed of light, or 186,000 miles (300,000 km) per
+second.
+
+electron A negatively charged subatomic particle of
+an atom or ion.
+
+electron acceptor A substance that receives elec-
+
+Each kind of atom has a certain
+attraction for the electrons involved in a chemical
+bond. This attraction can be listed numerically on a
+scale of electronegativity. Since the element fluorine
+has the greatest attraction for electrons in bondforming, it has the highest value on the scale. Metals
+usually have a low electronegativity, while nonmetals
+usually have high electronegativity. When atoms react
+with one another, the atom with the higher electronegativity value will always pull the electrons
+away from the atom that has the lower electronegativity value.
+
+electron magnetic resonance (EMR) spectroscopy
+electrogenic pump Any large, integral membrane
+
+See
+
+protein (pump) that mediates the movement of a sub-
+
+TROSCOPY.
+
+ELECTRON
+
+PARAMAGNETIC
+
+RESONANCE
+
+SPEC-
+
+electron-transfer protein 109
+
+electron microscope (EM) A very large tubular
+microscope that focuses a highly energetic electron
+beam instead of light through a specimen, resulting in a
+resolving power thousands of times greater than that of
+a regular light microscope. A transmission EM (TEM) is
+used to study the internal structure of thin sections of
+cells, while a scanning EM (SEM) is used to study the
+ultrastructure of surfaces. The transmission electron
+microscope, the first type of electron microscope, was
+developed in 1931 by Max Knoll and Ernst Ruska in
+Germany and was patterned exactly on the light transmission microscope except that it used a focused beam
+of electrons instead of light to see through the specimen.
+The first scanning electron microscope was built in
+1942, but it was not available commercially until 1965.
+
+by: h ν = gµBB, where h is the Planck constant, µB is the
+Bohr magneton, and the dimensionless scalar g is called
+the g-factor. When the paramagnetic species exhibits an
+ANISOTROPY, the spatial dependency of the g-factor is
+represented by a 3 × 3 matrix. The interaction energy
+between the electron spin and a magnetic nucleus is
+characterized by the hyperfine coupling constant A.
+When the paramagnetic species has anisotropy, the
+hyperfine coupling is expressed by a 3 × 3 matrix called
+a hyperfine-coupling matrix. Hyperfine interaction usually results in splitting of lines in an EPR spectrum. The
+nuclear species giving rise to the hyperfine interaction
+should be explicitly stated, e.g., “the hyperfine splitting
+due to 65Cu.” When additional hyperfine splittings due
+to other nuclear species are resolved (“superhyperfine”),
+the nomenclature should include the designation of the
+nucleus and the isotope number.
+
+electron-nuclear double resonance (ENDOR) A
+magnetic resonance spectroscopic technique for the
+determination of HYPERFINE interactions between electrons and nuclear spins. There are two principal techniques. In continuous-wave ENDOR, the intensity of
+an ELECTRON PARAMAGNETIC RESONANCE signal, partially saturated with microwave power, is measured as
+radio frequency is applied. In pulsed ENDOR the radio
+frequency is applied as pulses and the EPR signal is
+detected as a spin-echo. In each case an enhancement of
+the EPR signal is observed when the radio frequency is
+in resonance with the coupled nuclei.
+
+electron paramagnetic resonance (EPR) spectroscopy The form of spectroscopy concerned with
+microwave-induced transitions between magnetic energy levels of electrons having a net spin and orbital angular momentum. The spectrum is normally obtained by
+magnetic-field scanning. Also known as electron spinresonance (ESR) spectroscopy or electron magnetic resonance (EMR) spectroscopy. The frequency (ν) of the
+oscillating magnetic field to induce transitions between
+the magnetic energy levels of electrons is measured in
+gigahertz (GHz) or megahertz (MHz). The following
+band designations are used: L (1.1 GHz), S (3.0 GHz) ,
+X (9.5 GHz), K (22.0 GHz), and Q (35.0 GHz). The
+static magnetic field at which the EPR spectrometer
+operates is measured by the magnetic flux density (B),
+and its recommended unit is the tesla (T). In the absence
+of nuclear hyperfine interactions, B and ν are related
+
+electron spin-echo (ESE) spectroscopy A pulsed
+technique in ELECTRON PARAMAGNETIC RESONANCE, in
+some ways analogous to pulsed techniques in NMR
+(NUCLEAR MAGNETIC RESONANCE SPECTROSCOPY). ESE
+can be used for measurements of electron spin relaxation times, as they are influenced by neighboring paramagnets or molecular motion. It can also be used to
+measure anisotropic nuclear hyperfine couplings. The
+effect is known as electron spin-echo envelope modulation (ESEEM). The intensity of the electron spin-echo
+resulting from the application of two or more
+microwave pulses is measured as a function of the temporal spacing between the pulses. The echo intensity is
+modulated as a result of interactions with the nuclear
+spins. The frequency-domain spectrum corresponds to
+hyperfine transition frequencies.
+
+electron spin-echo envelope modulation (ESEEM)
+See ELECTRON SPIN-ECHO SPECTROSCOPY.
+
+electron spin-resonance (ESR) spectroscopy See
+ELECTRON PARAMAGNETIC RESONANCE SPECTROSCOPY.
+
+electron-transfer protein A protein, often containing a metal ion, that oxidizes and reduces other
+molecules by means of electron transfer.
+
+110
+
+electron-transport chain
+
+electron-transport chain A chain of electron acceptors embedded in the inner membrane of the mitochondrion. These acceptors separate hydrogen protons from
+their electrons. When electrons enter the transport
+chain, the electrons lose their energy, and some of it is
+used to pump protons across the inner membrane of
+the mitochondria, creating an electrochemical gradient
+across the inner membrane that provides the energy
+needed for ATP (adenosine triphosphate) synthesis. The
+function of this chain is to permit the controlled release
+of free energy to drive the synthesis of ATP.
+See also ATP.
+element A substance consisting of atoms that have
+the same number of protons in their nuclei. Elements
+are defined by the number of protons they possess.
+
+EMR (electron magnetic resonance) See ELECTRON
+PARAMAGNETIC RESONANCE SPECTROSCOPY.
+
+emulsion Droplets of a liquid substance dispersed in
+another immiscible liquid. Milk in salad dressing is an
+emulsion.
+
+enantiomer One of a pair of molecular entities that
+are mirror images of each other and nonsuperimposable.
+
+endangered species The classification provided to
+an animal or plant in danger of extinction within the
+foreseeable future throughout all or a significant portion of its range.
+
+elephantiasis (lymphedema filariasis) A visibly grotesque enlargement and hardening of the skin and
+subcutaneous tissues, usually in the leg or region of the
+testis, caused by obstruction of the lymphatic system
+when the lymph node is infested by the nematode
+worm, Wuchereria bancrofti.
+
+elimination The process achieving the reduction of
+the concentration of a XENOBIOTIC compound, including its reduction via METABOLISM.
+
+embryo The resulting organism that grows from a fertilized egg following rapid development and eventually
+becomes an offspring (in humans, a baby). In plants, it is
+the undeveloped plant contained within a seed.
+
+embryo sac A large cell that develops in the ovule of
+flowering plants (angiosperms). It contains the egg cell,
+the female gametophyte, where pollination occurs, and
+when fertilized it becomes an embryo and eventually a
+seed. It is formed from the growth and division of the
+megaspore into a multicellular structure with eight haploid nuclei.
+
+emigration The process of an individual or group
+leaving a population.
+
+Colored scanning electron micrograph (SEM) of a human embryo
+at the 16-cell stage, four days after fertilization. Known as a morula, this is a cluster of large rounded cells called blastomeres. The
+surface of each cell is covered in microvilli. The smaller spherical structures seen will degenerate. This embryo is at the early
+stage of transformation into a human composed of millions of
+cells. Here it is in the process of dividing to form a hollow ball of
+cells (the blastocyst). At this 16-cell stage, the morula has not yet
+implanted in the uterus (womb). Magnification: ×620 at 6 × 7 cm
+size; ×2,300 at 8 × 10 in. size; × 960 at 4 × 5 in. size. (Courtesy ©
+Dr. Yorgos Nikas/Photo Researchers, Inc.)
+
+endangered species
+
+The Karner Blue—
+New York’s Endangered Butterfly
+by Robert Dirig
+The Karner blue (Lycaeides melissa samuelis) is a small,
+beautifully colored blue butterfly that died out in southern
+Canada in the early 1990s and was listed as an endangered
+species by the U.S. government in 1992.
+The wings of male Karner blues are deep purplish-blue
+with a narrow black rim above, but females have wider dark
+gray borders around blue central areas on all four wings,
+and a row of bright orange spots on the upper hindwing
+edges. In both sexes, the wings have elegant white fringes,
+and are pale gray beneath with arcs of black, white-rimmed
+dots and orange and satiny blue spots along the hindwing
+margin. The wings expand about an inch, so the butterfly is
+quite small.
+The Karner blue was first discovered in Canada near
+London, Ontario, by lepidopterist William Saunders in 1861,
+and in the United States at Center (now Karner), New York,
+by Joseph Albert Lintner in 1869. It was originally confused with Scudder’s blue (Lycaeides idas scudderi), a
+very similar and closely related but more northern butterfly. Vladimir Nabokov, the world-famous author best
+known for his controversial novel Lolita, also studied butterflies and described the Karner blue as new to science
+in 1943.
+The Karner blue is restricted to a special kind of dry,
+sandy habitat where wild blue lupine (Lupinus perennis), its
+one caterpillar food plant, grows. Such areas of extensive
+sand, commonly called “sand plains,” are of postglacial origin and occur along major rivers or around large lakes in
+northeastern and north-central North America.
+The type locality, or the place from which the Karner
+blue was first scientifically described, is the Karner Pine
+Bush, a large inland pine barrens between Albany and Schenectady, New York. This habitat is unusual in being formed
+on undulating sand dunes that are stabilized by a low plant
+cover and widely scattered pitch pines (Pinus rigida).
+Resplendent clumps of wild blue lupine bloom in open areas
+between shrubby oaks (Quercus ilicifolia and Q. prinoides),
+blueberries (Vaccinium angustifolium and V. pallidum),
+prairie grasses (Schizachyrium scoparium), and other low
+herbaceous plants that carpet the dunes. Such landscapes
+are a type of savannah, maintained by a natural fire cycle
+that keeps them open. Their parklike vegetation is often
+very beautiful and quite different from the dense forests that
+surround the sand plains.
+The Karner blue occurs very locally throughout its
+range, with small clusters of populations living many miles
+
+111
+
+apart. The butterfly was historically known from sites in
+Maine, New Hampshire, Massachusetts, New York, New
+Jersey, Pennsylvania, Ohio, Indiana, Illinois, Wisconsin,
+Iowa, Minnesota, Michigan, and Ontario. Many locality
+records are very old, and the butterfly has since been extirpated in areas such as Brooklyn, in New York City, and the
+suburbs of Chicago. More recently, Karner blues have died
+out in New England and from New York City to Illinois along
+the southern edge of their range, except for northern Indiana. The butterfly is presently known to persist naturally
+only in Indiana, Michigan, Minnesota, Wisconsin, and the
+upper Hudson River Valley in New York, with reintroductions
+attempted in Ohio and planned for several other areas
+where it formerly lived.
+The Karner blue’s annual life cycle proceeds like
+clockwork: the first hatch of Karner blue adults flies in late
+May and early June, when the lupines bloom. After mating,
+females lay tiny greenish-white, turban-shaped eggs on
+lupine plants at the same season. Within a week, minuscule
+caterpillars hatch from the eggs and begin to feed on lupine
+leaflets, leaving translucent holes as their unique feeding
+sign. They are often attended by ants, which feed on a
+sweet fluid the caterpillars produce in glands on their
+abdomens, incidentally reducing predation and parasitism.
+When fully grown three weeks later, the caterpillars are half
+an inch long, with black heads, velvety green bodies, a dark
+stripe along their backs, and light stripes along their sides.
+They crawl off the plant to find a sheltered place in the litter
+for their chrysalis, which is smooth, bright green, and held
+to the substrate by a white silken thread around the middle
+and by microscopic hooks embedded in a silk pad at the tail
+end. Over the next week the developing butterfly’s wings
+slowly change from green to white to orange and finally to
+purplish-blue inside the transparent chrysalis skin. The second brood of adults hatches from mid-July to early August,
+and after mating, females again lay eggs on or near the
+lupine plants, which by now have largely withered. These
+summer eggs do not hatch until the following April, when
+new lupine leaves are pushing through the sand. The tiny
+spring caterpillars grow, pupate, and produce a new brood
+of butterflies in late May, finishing the cycle of two full
+broods per year. These dates are for New York State. The
+timing of this annual calendar may shift a week or two later
+at the northern and western edges of the butterfly’s range,
+but the sequence remains the same.
+Because this butterfly naturally occurred along or near
+waterways where major human settlements have grown,
+the Karner blue has been frequently subjected to urbaniza(continues)
+
+112
+
+Endangered Species Act of 1973
+
+The Karner Blue—
+New York’s Endangered Butterfly
+(continued)
+tion stresses ever since Europeans colonized North America. Human disturbance and degradation of its habitat are
+primarily responsible for this butterfly’s endangered status
+throughout its range. A more subtle effect has been disruption of the natural fire cycles that keep its habitats open and
+sunny. Without fire, the barrens grow up into forests, shading out open areas the butterflies need for mating, feeding,
+and egg laying, and reducing the lupine plants that are necessary for its caterpillars to survive. Global warming may
+also be taking its toll: relatively mild winters in the Northeast since the early 1970s have reduced or eliminated the
+annual snowpack that shelters the overwintering eggs from
+December to March, forcing them to hatch too early, dessicate on sunbaked spring sand, or lie exposed to predators
+and parasitoids during this defenseless life stage.
+Intensive scientific studies of the Karner blue have
+been conducted since 1973, when people first realized that
+it was declining in New York. Private conservation efforts
+began soon after, starting with the Pine Bush Historic
+Preservation Project (headed by Don Rittner), the Karner
+Blue Project (conducted by Robert Dirig and John F. Cryan),
+and the Xerces Society (led by Robert Michael Pyle and Jo
+Brewer). Spider Barbour of the rock group Chrysalis composed the song “Shepherd’s Purse” in the 1970s to highlight
+the butterfly’s plight. After the Karner blue was classified as
+threatened or endangered in various states, governmental
+funding became available, and many ecological studies
+were conducted by professional scientists. Today the Karner blue is extremely well known biologically (for example,
+we know the elemental composition of its eggshell), and the
+butterfly has also been the subject of several studies of
+
+Endangered Species Act of 1973 (amended) Federal legislation in the United States intended to provide
+a means whereby the ecosystems upon which endangered and threatened species depend may be conserved,
+and to provide programs for the conservation of those
+species in the hope of preventing extinction of native
+plants and animals.
+
+endemic species A species native and confined to a
+certain region; a species having comparatively restricted
+distribution.
+
+preservation strategies. Habitat conservation efforts have
+continued at Karner (Albany Pine Bush), where approximately 2,750 acres of the type locality have been preserved
+to date. Managing this large preserve is challenging, as its
+location between urban centers discourages the fires that
+are needed to maintain the open vegetation Karner blues
+require. Additional preserves have been set aside for the
+butterfly and its habitat in many places throughout its range.
+The Xerces Society was founded in 1971 to focus on
+insect conservation, and initially emphasized imperiled
+North American butterflies. This group’s scope has broadened over the past three decades to include all terrestrial
+and marine invertebrates, and has had an important, if subtle, impact on North American conservation efforts. It is
+named for the Xerces blue (Glaucopsyche xerces), a California butterfly similar to the Karner blue that became extinct in
+the 1940s. This vanished insect lived on coastal sand dunes,
+where its caterpillars fed on a small legume in San Francisco, before its habitat was ruined. Other butterflies that the
+Xerces Society has championed include the Atala hairstreak
+(Eumaeus atala) and Schaus’ swallowtail (Papilio aristodemus ponceanus) in southern Florida; and Smith’s blue
+(Euphilotes enoptes smithi), El Segundo blue (Euphilotes
+battoides allyni), mission blue (Icaricia icarioides missionensis), and the San Bruno elfin (Callophrys mossii bayensis) in
+California. This organization has also expended much effort
+in trying to help protect the migratory monarch’s (Danaus
+plexippus) spectacular overwintering sites in Mexico.
+Among these, the Karner blue is an enduring example
+of ongoing human commitment to preserve an endangered
+insect in an increasingly crowded world.
+—Robert Dirig is assistant curator/curator of
+lichens at Bailey Hortorium Herbarium,
+Cornell University, in Ithaca, New York.
+
+endergonic reaction A chemical reaction that consumes energy rather than releases energy. Endergonic
+reactions are not spontaneous because they do not
+release energy.
+
+Enders, John Franklin (1897–1985) American Virologist John Franklin Enders was born on February 10,
+1897, at West Hartford, Connecticut, to John Ostrom
+Enders, a banker in Hartford, and Harriet Goulden
+Enders (née Whitmore). He was educated at the Noah
+Webster School at Hartford and St. Paul’s School in
+
+endomembrane system 113
+Concord, New Hampshire. In 1915 he went to Yale
+University, left to become an air force pilot in 1918,
+and returned to get his B.A. in 1920. He received a
+Ph.D. at Harvard in 1930 for a thesis that presented
+evidence that bacterial anaphylaxis and hypersensitivity
+of the tuberculin type are distinct phenomena, and he
+stayed at Harvard until 1946 as a teacher.
+In 1938 Enders began the study of some of the
+mammalian viruses and undertook, in 1941, in collaboration with others, a study of the virus of mumps. This
+work provided serological tests for the diagnosis of this
+disease and a skin test for susceptibility to it. It also
+demonstrated the immunizing effect of inactivated
+mumps virus and the possibility of attenuating the virulence of this virus by passing it through chick embryos.
+It showed that mumps often occurs in a form that is not
+apparent but that nevertheless confers a resistance that
+is as effective as that conferred by the visible disease.
+In 1946 Enders established a laboratory for
+research in infectious diseases at the Children’s Medical
+Center at Boston. The understanding of viruses at the
+time was scant, and development of an antipolio vaccine depended on gaining the ability to grow sufficient
+quantities of the polio virus under laboratory control.
+The stumbling block was that poliovirus cultures could
+be kept alive for a useful length of time only in nerve
+tissue, and that was hard to obtain and maintain.
+Enders, along with T. H. WELLER and F. C. ROBBINS, found that viruses could be grown on tissues
+treated with penicillin to retard bacterial growth, and
+they were also successful in growing mumps and polio
+viruses as well. The ability to grow and study polio led
+to the development of a vaccine later by Salk and
+Sabin. The research opened the way to other vaccines
+against highly contagious childhood diseases such as
+measles, German measles (rubella), and mumps.
+Enders, Robbins, and Weller shared the 1954 Nobel
+Prize in medicine for this pioneering work.
+Enders was a member of many organizations. Considered one of the most important contributors of the
+20th century, Enders also provided insight to links
+between viruses and cancer, and the pattern and process of tumor growth. He died on September 8, 1985.
+
+endocrine gland A ductless organ that produces and
+secretes hormones into the bloodstream.
+See also GLANDS.
+
+endocrine system A collection of glands that work
+interdependently and produce hormones that regulate
+the body’s growth, metabolism, and sexual development and function. The endocrine system consists of:
+two adrenal glands, located on the top of each kidney;
+the pancreas, found in the abdominal cavity behind the
+stomach; the parathyroid and thyroid, located at the
+base of the neck; the pituitary, located at the base of
+the brain; and the ovaries and testes, the female and
+male sex glands.
+Each of the endocrine glands produces hormones
+that are targeted to a particular area of the body and are
+released into the bloodstream and serve to regulate the
+activity of various organs, tissues, and body functions.
+
+endocytosis A process by which liquids or solid particles are taken up by a cell through invagination of the
+plasma membrane. The plasma membrane creates a
+“well” in which the substances settle, become surrounded, and are then pinched off into a vesicle that
+can be transported through the cell.
+See also PHAGOCYTOSIS; PINOCYTOSIS.
+
+endoderm
+
+One of three primary germ layers in
+embryonic development (along with mesoderm and
+ectoderm). The endoderm is the inner layer of cells and
+gives rise to organs and tissues associated with digestion and respiration.
+
+endodermis A parenchyma tissue that regulates the
+transport of materials into the vascular bundles of most
+roots, stems, and leaves. It surrounds the vascular
+cylinder; is especially prominent in roots; and has
+suberized Casparian strips, a band of suberin (waxy
+substance) within the anticlinal walls. It is the innermost layer of the cortex in plant roots.
+
+endogenous Originating internally. In the description
+of metal ion COORDINATION in metalloproteins, endogenous refers to internal, or protein-derived, LIGANDs.
+
+endomembrane system The collection or network
+of membranous organelles, such as the endoplasmic
+
+114
+
+endometrium
+
+reticulum and the Golgi apparatus, that are inside a
+eukaryotic cell; divides the cytoplasm into compartments with various functions, with the compartments
+related via direct physical contact or by the use of
+membranous vesicles.
+
+produced in the brain and anterior pituitary that are
+chemically similar to opiate drugs (such as morphine)
+and are released to cope with acute stress and to deal
+with pain.
+
+endoskeleton An internal skeleton.
+endometrium The lining (mucous membrane) of the
+uterus and cervix. The endometrium becomes thicker
+as the menstrual cycle advances in preparation for a
+fertilized egg. If fertilization does not occur, the
+endometrium is shed with the menstrual flow. It consists of the stratum functionale, a thick part of
+endometrium that is lost during menstruation, and the
+stratum basal, a layer retained during menstruation
+that serves as a stem source for regeneration of the
+upper stratum functionale.
+A cancerous growth in the endometrium is called
+endometrial cancer, and an overgrowth in the
+endometrium, called endometrial hyperplasia, can
+cause abnormal menstrual bleeding and become precancerous.
+
+endoparasite Any parasitic organism that lives and
+feeds from inside its host.
+See also ECTOPARASITE.
+
+See also SKELETON.
+
+endosperm A nutrient, food-storage tissue, formed
+from double fertilization (sperm cell fuses to two polar
+nuclei) in the seeds of angiosperms, which nourishes
+the developing embryo.
+
+endospore
+
+A thick-coated, environmentally resistant protective seedlike cell produced within a bacterial cell that is exposed to harsh conditions. In
+mycology, it is the term for spores formed on the
+inside of a sporangium; a spore produced within a
+spherule.
+
+endosymbiotic theory
+
+A theory on the evolution of
+eukaryotic cells. Originally mitochondria and chloroplasts were free-living self-replicating cells that developed a symbiotic relationship with prokaryote cells and
+eventually lost their independence.
+
+endoplasmic reticulum (ER) An extensive convoluted membranous network in the cytoplasm of
+eukaryotic cells containing two types. The first is a
+rough endoplasmic reticulum, so called because it
+appears to be rough due to its surface being covered
+with ribosomes, that functions to help cells process
+proteins in sacs called cisternae. The second type of
+ER is smooth ER and helps cells to process fats. ER
+generally contains enzymes to break down both proteins and fats.
+See also CELL.
+
+ENDOR See
+
+ELECTRON-NUCLEAR
+
+DOUBLE
+
+RESO-
+
+NANCE.
+
+endorphin (endogenous morphine or opiod) A
+class of endogenous (made in the body) hormones
+
+endothelium The simple thin layer of endothelial
+cells that lines blood and lymph vessels. It plays a number of roles, including acting as a selective barrier for
+molecules and cells between the blood and surrounding
+tissues, and secreting and modifying several veinous
+signaling molecules. The endothelium also helps to
+make up the blood-brain barrier between the central
+nervous system and the rest of the body; summons and
+captures white blood cells (leukocytes) to the site of
+infections; regulates coagulation of the blood at trauma
+sites; controls contraction and relaxation of veins; and
+regulates the growth of the veinous muscular cells,
+among others.
+It is also the term used for the innermost layer of
+the eye’s cornea, one cell layer thick (5–10 microns or
+0.005–0.01 millimeters), that provides hydration balance to maintain the cornea’s transparency.
+
+enzyme
+
+115
+
+endothelium-derived relaxing factor (EDRF) The
+
+enterobactin A SIDEROPHORE found in enteric bacte-
+
+factor originally described as EDRF is NO., produced
+by a specific P-450-type of ENZYME from arginine upon
+response of a cell to a biological signal (molecule). Different types of cells respond differently to the presence
+of NO..
+See also CYTOCHROME P-450.
+
+ria such as Escherichia coli; sometimes called enterochelin.
+
+enterochelin See ENTEROBACTIN.
+
+endotherm A warm-blooded animal, one is which
+
+entomology The scientific study of the world of
+insects; a branch of zoology.
+
+the internal temperature does not fluctuate with temperature of environment, but is maintained by a constant internal temperature regulated by metabolic
+processes. Examples include birds and mammals.
+
+insects.

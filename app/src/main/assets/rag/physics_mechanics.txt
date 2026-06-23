@@ -1,0 +1,23 @@
+Física — Mecânica (notas de referência)
+
+Leis de Newton:
+Primeira lei (inércia): um corpo permanece em repouso ou em movimento retilíneo uniforme, a menos que uma força resultante atue sobre ele.
+Segunda lei: F = m × a (força em newtons, massa em kg, aceleração em m/s²).
+Terceira lei (ação e reação): para toda ação existe uma reação de mesma intensidade, mesma direção e sentido oposto.
+
+Velocidade e aceleração:
+Velocidade média: v = Δs / Δt.
+Aceleração média: a = Δv / Δt.
+Movimento uniforme (MU): velocidade constante, aceleração zero.
+Movimento uniformemente variado (MUV): aceleração constante. Torricelli: v² = v₀² + 2aΔs.
+
+Gravitação e peso:
+Aceleração da gravidade na Terra: g ≈ 9,8 m/s² (muitas vezes 10 m/s² em exercícios).
+Peso: P = m × g.
+
+Trabalho, energia e potência:
+Trabalho: W = F × d × cos(θ). Unidade: joule (J).
+Energia cinética: Ec = ½ m v².
+Energia potencial gravitacional: Ep = m g h.
+Potência: P = W / Δt. Unidade: watt (W).
+Conservação de energia mecânica (sem atrito): Ec + Ep = constante.

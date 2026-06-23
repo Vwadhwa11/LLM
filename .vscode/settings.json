@@ -1,0 +1,11 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.jdt.ls.java.home": "/Applications/Android Studio.app/Contents/jbr/Contents/Home",
+    "java.import.gradle.java.home": "/Applications/Android Studio.app/Contents/jbr/Contents/Home",
+    "terminal.integrated.env.osx": {
+    "JAVA_HOME": "/Applications/Android Studio.app/Contents/jbr/Contents/Home",
+    "ANDROID_HOME": "/Users/vaibhavwadhwa/Library/Android/sdk",
+    "ANDROID_SDK_ROOT": "/Users/vaibhavwadhwa/Library/Android/sdk",
+    "PATH": "/Users/vaibhavwadhwa/Library/Android/sdk/platform-tools:${env:PATH}"
+}
+}

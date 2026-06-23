@@ -1,0 +1,27 @@
+Matemática — Álgebra e Equações (notas de referência)
+
+Equação de 1º grau: ax + b = c.
+Isolar x: subtraia b dos dois lados, depois divida por a.
+Exemplo: x + 2 = 36 → x = 34.
+
+Equação de 2º grau: ax² + bx + c = 0.
+Fórmula de Bhaskara: x = (−b ± √(b² − 4ac)) / 2a.
+Δ = b² − 4ac: Δ > 0 duas raízes; Δ = 0 uma raiz; Δ < 0 sem raízes reais.
+
+Propriedades úteis:
+a(b + c) = ab + ac (distributiva).
+(a + b)² = a² + 2ab + b².
+
+Proporção:
+a/b = c/d → a×d = b×c.
+
+Porcentagem:
+x% de N = (x/100) × N.
+Aumento de p%: valor final = valor × (1 + p/100).
+
+Regra de três:
+Direta: grandezas crescem juntas.
+Inversa: uma cresce, outra diminui.
+
+Sistema linear 2×2 (método da substituição ou eliminação):
+Exemplo: 2x + 3y = 12 e x − y = 1.

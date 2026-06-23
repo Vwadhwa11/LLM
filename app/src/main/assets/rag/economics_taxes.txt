@@ -1,0 +1,46 @@
+Economia, Finanças e Impostos no Brasil (notas de referência)
+
+Economia básica:
+Oferta e demanda determinam preços em mercados competitivos.
+Inflação: aumento generalizado de preços; medida pelo IPCA (IBGE).
+PIB: valor total de bens e serviços produzidos no país em um período.
+Desemprego: taxa medida pela PNAD Contínua (IBGE).
+
+Política econômica:
+Banco Central: meta de inflação, taxa Selic, estabilidade financeira.
+Governo: política fiscal (gastos, tributos, déficit/superávit).
+Câmbio: real (BRL) flutua frente ao dólar conforme fluxo comercial e financeiro.
+
+Impostos federais (pessoa física e geral):
+IRPF: Imposto de Renda da Pessoa Física; tabela progressiva anual.
+IPI: Imposto sobre Produtos Industrializados.
+IOF: operações de crédito, câmbio e seguros.
+
+Impostos sobre consumo (em reforma gradual):
+ICMS: estadual, sobre circulação de mercadorias e serviços de transporte/comunicação.
+ISS: municipal, sobre serviços.
+PIS/COFINS: federais sobre faturamento.
+Reforma tributária recente busca unificar tributos sobre consumo (IBS, CBS) em etapas.
+
+Impostos para empresas:
+IRPJ e CSLL sobre lucro.
+Simples Nacional: regime simplificado para MEI e pequenas empresas (DAS mensal).
+Nota fiscal eletrônica (NF-e, NFS-e) documenta operações.
+
+MEI (Microempreendedor Individual):
+Faturamento até limite anual definido por lei; contribuição mensal fixa (INSS + ICMS ou ISS).
+Obrigações: DAS, declaração anual.
+
+Planejamento tributário legal:
+Use deduções permitidas no IR (saúde, educação, dependentes, previdência PGBL).
+Mantenha comprovantes e declaração coerente com dados da Receita Federal.
+Evite sonegação; multas e juros são altos.
+
+Finanças pessoais e macroeconomia:
+Selic alta tende a encarecer crédito e valorizar renda fixa.
+Inflação corrói poder de compra; investimentos indexados ao IPCA protegem no longo prazo.
+Dívida pública e resultado primário afetam confiança e juros futuros.
+
+Fontes confiáveis:
+IBGE, Banco Central, Receita Federal, IPEA.
+Consulte contador para situação específica de empresa ou IR complexo.

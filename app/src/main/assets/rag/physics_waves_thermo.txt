@@ -1,0 +1,22 @@
+Física — Ondas, Luz e Termologia (notas de referência)
+
+Ondas:
+Frequência (f): oscilações por segundo, em hertz (Hz).
+Comprimento de onda (λ): distância entre duas cristas consecutivas.
+Velocidade da onda: v = λ × f.
+Som precisa de meio material para se propagar; não se propaga no vácuo.
+
+Luz e óptica:
+A luz se propaga em linha reta em meios homogêneos.
+Reflexão: ângulo de incidência = ângulo de reflexão.
+Refração: mudança de direção ao passar de um meio para outro.
+Velocidade da luz no vácuo: c ≈ 3 × 10⁸ m/s.
+
+Termologia:
+Calor é transferência de energia térmica entre corpos em temperaturas diferentes.
+0 °C = fusão da água; 100 °C = ebulição da água ao nível do mar.
+Dilatação térmica: sólidos e líquidos expandem ao aquecer.
+
+Pressão e densidade:
+Densidade: ρ = m / V (kg/m³ ou g/cm³).
+Pressão: p = F / A. Unidade: pascal (Pa). 1 atm ≈ 101 325 Pa.

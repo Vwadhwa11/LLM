@@ -1,0 +1,39 @@
+Finanças — Investimentos Seguros no Brasil (notas de referência)
+
+Princípios básicos de segurança:
+Monte reserva de emergência (3 a 6 meses de despesas) antes de investir em renda variável.
+Diversifique: não concentre tudo em um único ativo ou emissor.
+Desconfie de promessas de rentabilidade muito acima do CDI sem risco explicado.
+Verifique se a instituição é autorizada pelo Banco Central ou CVM.
+
+Renda fixa (menor risco relativo):
+Tesouro Selic: títulos públicos federais, liquidez diária, adequado à reserva.
+CDB e RDB: emitidos por bancos; proteção FGC até R$ 250 mil por CPF por instituição.
+LCI e LCA: isentas de IR para pessoa física, prazo mínimo de carência.
+Tesouro IPCA+: proteção contra inflação no longo prazo.
+
+Renda variável (maior risco):
+Ações na B3: participação em empresas listadas; volatilidade maior.
+Fundos imobiliários (FIIs): recebem aluguéis e distribuem dividendos.
+ETFs: fundos que replicam índices (ex.: Ibovespa).
+
+Previdência e aposentadoria:
+PGBL: dedução no IR até limite legal; indicado para quem declara IR completo.
+VGBL: tributação sobre rendimentos; útil para quem não deduz previdência.
+
+Impostos comuns:
+IR sobre renda fixa: tabela regressiva (22,5% a 15% conforme prazo).
+IR sobre ações: 15% sobre ganho de capital na venda.
+IOF incide sobre resgates de renda fixa em prazos curtos.
+
+Proteção ao investidor:
+FGC (Fundo Garantidor de Créditos): cobre depósitos, CDB, LCI, LCA até o limite legal.
+Títulos do Tesouro Nacional têm garantia do governo federal.
+
+Boas práticas:
+Compare taxas (administração, corretagem), liquidez e prazo de vencimento.
+Leia o prospecto e o termo de adesão antes de aplicar.
+Não compartilhe senhas ou tokens de autenticação.
+Em dúvida, consulte educador financeiro certificado ou contador.
+
+Aviso: conteúdo educativo. Não constitui recomendação de investimento individual.

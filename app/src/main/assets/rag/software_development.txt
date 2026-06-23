@@ -1,0 +1,55 @@
+Desenvolvimento de Software — Fundamentos (notas de referência)
+
+O que faz um desenvolvedor:
+Analisa problemas, projeta soluções, escreve código, testa e mantém sistemas.
+Áreas comuns: front-end (interface), back-end (servidor), mobile, dados, DevOps.
+
+Linguagens populares e usos:
+Python: scripts, dados, IA, automação, APIs.
+JavaScript/TypeScript: sites, apps com React/React Native, Node.js no servidor.
+Java/Kotlin: Android, sistemas corporativos.
+C/C++: sistemas embarcados, jogos, performance crítica.
+SQL: consultas e modelagem de bancos de dados.
+
+Conceitos essenciais:
+Variáveis, tipos, condicionais (if/else), laços (for, while).
+Funções: blocos reutilizáveis de código.
+Estruturas de dados: listas, dicionários/mapas, pilhas, filas.
+Algoritmos: busca, ordenação, complexidade (O(n), O(log n)).
+
+Controle de versão (Git):
+git init, clone, add, commit, push, pull.
+Branches para features; merge ou pull request para integrar.
+Commits pequenos e mensagens claras facilitam revisão.
+
+Fundamentos de testes de software:
+Objetivo: verificar se o software funciona corretamente e evitar regressões.
+Testes unitários: testam uma função ou classe isolada (rápidos, muitos).
+Testes de integração: verificam módulos trabalhando juntos.
+Testes de regressão: garantem que correções não quebram o que já funcionava.
+Plano de testes: define o que testar, critérios de aceite e prioridades.
+Boas práticas: testes automatizados, nomes claros, casos de borda, CI rodando testes.
+
+Boas práticas:
+Código legível: nomes descritivos, funções curtas, um propósito por função.
+Testes automatizados (unitários) evitam regressões.
+Documente APIs e decisões importantes (README, comentários só onde necessário).
+
+Ciclo de desenvolvimento:
+Requisitos → design → implementação → testes → deploy → monitoramento.
+Metodologias ágeis (Scrum, Kanban): sprints, backlog, retrospectivas.
+
+Ferramentas comuns:
+IDE: Android Studio, VS Code, IntelliJ.
+Build: Gradle (Android), npm/yarn (JavaScript), pip (Python).
+CI/CD: GitHub Actions, GitLab CI para testes e deploy automáticos.
+
+Depuração:
+Leia a mensagem de erro completa (stack trace).
+Reproduza o bug em passos mínimos; use breakpoints e logs.
+Pesquise o erro; muitos problemas já têm solução documentada.
+
+Carreira e estudo:
+Projetos pessoais no portfólio valem mais que só certificados.
+Contribua em open source; pratique em plataformas (LeetCode, Exercism).
+Fundamentos (lógica, estruturas, redes, banco de dados) transferem entre linguagens.

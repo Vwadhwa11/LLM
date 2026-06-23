@@ -1,0 +1,61 @@
+Química — Princípios Fundamentais (notas de referência)
+
+Estrutura do átomo:
+O átomo é formado por prótons e nêutrons no núcleo, e elétrons na eletrosfera.
+Próton: carga positiva (+1). Nêutron: sem carga. Elétron: carga negativa (−1).
+Em um átomo neutro, o número de prótons é igual ao número de elétrons.
+Número atômico (Z): quantidade de prótons. Define o elemento químico.
+Massa atômica aproximada: soma de prótons e nêutrons no núcleo.
+
+Tabela periódica:
+Os elementos estão organizados por número atômico crescente.
+Elementos na mesma coluna (família ou grupo) têm propriedades químicas semelhantes.
+Exemplos: H (hidrogênio, Z=1), O (oxigênio, Z=8), Na (sódio, Z=11), Cl (cloro, Z=17), Fe (ferro, Z=26).
+
+Átomos, moléculas e íons:
+Átomo: menor partícula de um elemento que mantém suas propriedades.
+Molécula: duas ou mais átomos unidos quimicamente (ex.: H₂O, CO₂, O₂).
+Íon: átomo ou grupo de átomos com carga elétrica (cation positivo, ânion negativo).
+
+Ligações químicas:
+Ligação iônica: transferência de elétrons entre metais e ametais (ex.: NaCl).
+Ligação covalente: compartilhamento de elétrons entre átomos (ex.: H₂O, O₂).
+Ligação metálica: presente em metais, elétrons deslocalizados.
+
+Estados físicos da matéria:
+Sólido: forma e volume definidos, partículas muito próximas e ordenadas.
+Líquido: volume definido, forma variável, partículas próximas mas móveis.
+Gasoso: forma e volume variáveis, partículas afastadas e com movimento livre.
+Mudanças de estado: fusão (sólido→líquido), vaporização (líquido→gasoso), condensação (gasoso→líquido), solidificação (líquido→sólido).
+
+Reações químicas:
+Substâncias que reagem são reagentes; substâncias formadas são produtos.
+Lei da conservação das massas (Lavoisier): em uma reação em sistema fechado, a massa total dos reagentes é igual à massa total dos produtos.
+Equação química deve ser balanceada: mesmo número de átomos de cada elemento nos dois lados.
+
+Combustão:
+Combustão completa de hidrocarbonetos na presença de oxigênio produz geralmente CO₂ e H₂O.
+Exemplo: CH₄ + 2 O₂ → CO₂ + 2 H₂O (metano + oxigênio → dióxido de carbono + água).
+
+Ácidos, bases e pH:
+Ácido: substância que libera íons H⁺ (ou H₃O⁺) em solução aquosa. pH menor que 7.
+Base: substância que libera íons OH⁻ em solução aquosa (ou aceita prótons). pH maior que 7.
+pH = 7: solução neutra (ex.: água pura a 25 °C).
+Escala de pH: 0 a 14. Cada unidade de pH representa variação de 10 vezes na concentração de H⁺.
+
+Soluções e concentração:
+Solução: mistura homogênea de soluto (dissolvido) e solvente (meio de dissolução).
+Concentração molar (M): mols de soluto por litro de solução.
+Diluição: C₁V₁ = C₂V₂ (concentração inicial × volume inicial = concentração final × volume final).
+
+Mol e massa molar:
+O mol é a unidade de quantidade de substância. 1 mol contém aproximadamente 6,02 × 10²³ partículas (constante de Avogadro).
+Massa molar: massa de 1 mol de substância, em g/mol (numéricamente igual à massa atômica ou molecular).
+
+Gases — lei dos gases ideais (conceito escolar):
+PV = nRT, onde P é pressão, V volume, n quantidade em mols, R constante dos gases, T temperatura em kelvin.
+Temperatura em kelvin: T(K) = T(°C) + 273.
+
+Substâncias comuns e fórmulas:
+Água: H₂O. Sal de cozinha: NaCl. Dióxido de carbono: CO₂. Oxigênio molecular: O₂. Hidrogênio molecular: H₂.
+Ácido clorídrico: HCl. Hidróxido de sódio (soda cáustica): NaOH.

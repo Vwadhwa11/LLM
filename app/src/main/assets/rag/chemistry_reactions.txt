@@ -1,0 +1,26 @@
+Química — Reações e Soluções (notas de referência)
+
+Reações químicas:
+Reagentes → produtos.
+Lei de Lavoisier: massa total conservada em sistema fechado.
+Equação química balanceada: mesmo número de átomos de cada elemento nos dois lados.
+
+Combustão completa de hidrocarbonetos:
+CH₄ + 2 O₂ → CO₂ + 2 H₂O.
+
+Ácidos, bases e pH:
+Ácido: libera H⁺ em solução aquosa. pH < 7.
+Base: libera OH⁻ (ou aceita prótons). pH > 7.
+pH = 7: neutro (água pura a 25 °C).
+Escala 0–14; cada unidade = fator 10 na concentração de H⁺.
+
+Soluções:
+Soluto + solvente = solução.
+Concentração molar (M): mols de soluto por litro.
+Diluição: C₁V₁ = C₂V₂.
+
+Gases ideais (conceito escolar):
+PV = nRT. T em kelvin: T(K) = T(°C) + 273.
+
+Substâncias comuns:
+Água H₂O, sal NaCl, CO₂, O₂, H₂, HCl, NaOH.

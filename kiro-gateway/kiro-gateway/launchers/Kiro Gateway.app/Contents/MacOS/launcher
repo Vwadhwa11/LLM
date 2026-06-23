@@ -1,0 +1,14 @@
+#!/bin/bash
+PROJECT_DIR="/Users/vaibhavwadhwa/AndroidStudioProjects/LLM/kiro-gateway/kiro-gateway"
+PYTHON="$PROJECT_DIR/.venv/bin/python"
+
+if [ ! -x "$PYTHON" ]; then
+    PYTHON="$(command -v python3)"
+fi
+
+osascript <<EOF
+tell application "Terminal"
+    activate
+    do script "cd '$PROJECT_DIR' && echo 'Starting Kiro Gateway...' && '$PYTHON' main.py; echo ''; echo 'Server stopped. Press Enter to close this window.'; read"
+end tell
+EOF

@@ -1,0 +1,45 @@
+Inteligência Artificial e Aprendizado de Máquina (notas de referência)
+
+Inteligência Artificial (IA): campo que busca sistemas capazes de tarefas que exigiriam inteligência humana (reconhecimento de padrões, linguagem, decisão).
+
+Aprendizado de Máquina (Machine Learning):
+Modelos aprendem padrões a partir de dados, sem regras explícitas para cada caso.
+Tipos: supervisionado (rótulos conhecidos), não supervisionado (agrupamento), por reforço (recompensas).
+
+Conceitos-chave:
+Dataset: conjunto de exemplos para treino e teste.
+Features (atributos): variáveis de entrada.
+Overfitting: modelo decora o treino e falha em dados novos.
+Validação cruzada e conjunto de teste separado reduzem esse risco.
+
+Redes neurais e deep learning:
+Camadas de neurônios artificiais; backpropagation ajusta pesos.
+CNNs: imagens. RNNs/LSTM: sequências. Transformers: linguagem e visão em larga escala.
+
+Modelos de linguagem (LLMs):
+Treinados em texto massivo; preveem próximo token.
+Fine-tuning e RAG (Retrieval Augmented Generation) adaptam respostas com dados externos.
+Limitações: podem alucinar fatos; dependem da qualidade dos dados de treino.
+
+IA generativa:
+Gera texto, imagem, áudio ou código a partir de prompts.
+Exemplos de uso: assistentes, tradução, resumo, código, design.
+
+Ética e responsabilidade:
+Viés nos dados pode discriminar grupos.
+Privacidade: dados pessoais em treino exigem cuidado legal (LGPD no Brasil).
+Transparência: usuários devem saber quando interagem com IA.
+
+Ferramentas e ecossistema:
+Python: NumPy, pandas, scikit-learn, PyTorch, TensorFlow.
+Jupyter Notebooks para experimentação.
+Hugging Face: modelos e datasets abertos.
+
+Aplicações no Brasil:
+Agronegócio (previsão de safra), saúde (triagem), educação (tutores), finanças (fraude).
+Regulação em discussão: marco legal e governança de IA.
+
+Como estudar:
+Matemática: álgebra linear, probabilidade, cálculo básico.
+Cursos práticos com projetos (classificação, regressão, NLP simples).
+Acompanhe papers e blogs técnicos; reproduza experimentos pequenos.

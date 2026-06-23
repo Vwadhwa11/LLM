@@ -1,0 +1,1490 @@
+Encyclopedia of Biology (Don Rittner & Timothy L. McCabe) — Part 17 of 21
+Subject: Biology | Reference encyclopedia entries A–Z
+
+splitter A taxonomist who prefers to create taxonomic categories that are narrowly defined, thus ending up with more genera than a lumper, who prefers to
+place closely related genera into a single genus.
+See also LUMPER.
+
+sporangium A tiny closed globe or capsule located
+on a sporangiophore in which sporangiospores and
+
+stasipatric speciation
+haploid spores (asexual) are produced by meiosis in
+fungi and other plants.
+
+313
+
+square plane See COORDINATION.
+
+stability constant An equilibrium constant that
+spore The reproductive organ in cryptogams (ferns,
+mosses, fungi, and algae), which functions like a seed
+but has no embryo. In alternation of generations, it
+germinates and produces a gametophyte in ferns and
+mosses. It is the reproductive unit encased in a protective coat of a fungus. Usually environmentally resistant
+and can lay dormant for many years.
+See also SPOROPHYTE.
+
+sporophyte
+
+The phrase alternation of generations
+refers to the way in which the diploid and haploid
+stages in a plant’s life cycle take different and distinct
+forms. The diploid stage is called the sporophyte and
+the haploid stage the gametophyte. The diploid sporophyte phase results from a union of gametes that meiotically produces haploid spores. The haploid
+gametophyte phase develops following meiosis and
+develops mechanisms for fertilization by producing
+and accepting gametes. The haploid, gamete-producing vegetative phase is the gametophyte, and the
+diploid, spore-producing vegetative phase is the
+sporophyte.
+See also GAMETOPHYTE.
+
+sporopollenin An acetolysis resistant biopolymer
+that makes up most of the material of the exine, an
+outer layer of the wall of pollen grains and spores that
+is highly resistant to acids and bases. A granule of
+sporopollenin is called an orbicule.
+
+expresses the propensity of a species to form from its
+component parts. The larger the stability constant, the
+more STABLE the species. The stability constant (formation constant) is the reciprocal of the instability constant (dissociation constant).
+
+stabilizing selection
+
+A form of natural selection
+that favors maintaining existing character traits in a
+population and eliminating those individuals who
+exhibit extreme variations of a trait. While it maintains the existing state of adaptation and exhibits the
+highest fitness, it results in an overall decrease in
+genetic diversity.
+
+stable A term describing a system in a state of equilibrium corresponding to a local minimum of the
+appropriate thermodynamic potential for the specified
+constraints on the system. Stability cannot be defined
+in an absolute sense, but if several states are in principle accessible to the system under given conditions,
+then that with the lowest potential is called the stable
+state, while the other states are described as metastable.
+Unstable states are not at a local minimum. Transitions
+between metastable and stable states occur at rates that
+depend on the magnitude of the appropriate activation
+energy barriers separating them.
+
+stamen The male organ of a pollen-bearing flower.
+See also OVULE.
+
+spotted fever (Rocky Mountain spotted fever) A
+disease caused by Rickettsia rickettsii and transmitted
+by ticks. Confined to the Western Hemisphere and
+found in all states in the United States with the exception of Maine, Hawaii, and Alaska. Dermacentor
+andersoni (the wood tick) is the usual vector in the
+western United States, while D. variabilis (dog tick) is
+the vector in the eastern and southern United States.
+Without treatment, fatality is about 20 percent, but
+antibiotics reduces the rate if treated early.
+See also RICKETTSIA.
+
+starch A polysaccharide containing glucose (longchain polymer of amylose and amylopectin) that is the
+energy storage reserve in plants.
+
+stasipatric speciation A form of speciation where
+new species are created as a result of chromosomal
+rearrangements or mutations (translocations, inversions, changes in chromosome numbers). Reproductive
+isolation occurs, and new species develop.
+
+314
+
+statocyst
+
+statoliths Equilibrium organs; starch grains in plant
+cells that act as a gravity sensor. Found in root-tip cells
+or tissues close to vascular bundles.
+
+stamen
+
+steady state If, during the course of a chemical reac-
+
+The male organ of a pollen-bearing flower.
+
+statocyst A vesicle, organ of balance, or mechanoreceptor in invertebrates that serves to regulate equilibrium by using statoliths, a granule of sand or limestone
+that responds to gravity by stimulating sensory cells
+when an animal is in motion.
+
+tion, the concentration of an intermediate remains constant, the intermediate is said to be in a steady state. In a
+static system, a reaction intermediate reaches a steady
+state if the processes leading to its formation and those
+removing it are approximately in balance. The steadystate hypothesis leads to a great simplification in reaching
+an expression for the overall rate of a composite reaction
+in terms of the rate constants for the individual elementary steps. Care must be taken to apply the steady-state
+hypothesis only to appropriate reaction intermediates. An
+intermediate such as an atom or a free RADICAL, present
+at low concentrations, can usually be taken to obey the
+hypothesis during the main course of the reaction. In a
+flow system, a steady state can be established even for
+intermediates present at relatively high concentrations.
+
+stele The location of xylem and phloem in roots; central vascular cylinder.
+
+medulla
+
+haplostele
+
+medullated
+protostele
+
+steles with leaf gaps
+
+plectostele
+
+mixed
+protostele
+
+actinostele
+
+meristeles
+
+KEY
+xylem
+
+leaf gap
+leaf trace
+solenostele
+
+dictyostele
+
+A schematic of different types of stele, where xylem and phloem are located in roots.
+
+phloem
+pericycle and
+endodermis
+
+stromatolite
+
+stellacyanin An ELECTRON-TRANSFER PROTEIN, containing a TYPE 1 COPPER site, isolated from exudates of
+the Japanese lacquer tree.
+
+315
+
+stock number See OXIDATION NUMBER.
+
+stoma An opening to intercellular air spaces in the
+stem cell Primitive blood cells, found in the bone mar-
+
+epidermis of leaves of plants, consisting of a microscopic pore surrounded by guard cells that open and
+close to regulate gas exchange and water loss.
+
+row, circulating bloodstream, and umbilical cord, that
+are capable of reproducing and differentiating to make
+all varieties of mature blood cells (white blood cells, red
+blood cells, and platelets). This means that all blood cells
+originate from this single type of cell. PLURIPOTENT STEM
+CELLs are also usually referred to as stem cells.
+
+strand The land bordering a body of water. The term
+is used in the Everglades for the isolated “islands” of
+trees and shrubs.
+
+stereochemical Refers to the three-dimensional view
+
+strict aerobe
+
+of a molecule.
+
+stereoisomer A special case of Isomerism created by
+a difference in the spatial arrangement of atoms without any difference in connectivity or bond multiplicity
+between the isomers.
+See also CONFIGURATION; CONFORMATION.
+
+An organism that utilizes aerobic
+respiration and can survive only in an atmosphere of
+oxygen.
+
+strict anaerobe An organism that cannot survive in
+an atmosphere containing any oxygen.
+
+stroma The fluid matrix of the chloroplast in which
+steroid hormone or drug A large family of structurally similar chemicals. Various steroids have sexdetermining, anti-inflammatory, and growth-regulatory
+roles. Examples include corticosteroid and glucocorticoid.
+
+the thylakoids are situated. Those specialized membrane structures where photosynthesis takes place.
+In human biology, the stroma is the thickest part of
+the cornea (450–600 microns, approximately 0.5 millimeters) and is located between both Bowman’s and
+Decemet’s membrane.
+
+Stevens-Johnson syndrome A severe allergic drug
+reaction characterized by blisters breaking out on the
+lining of the mouth, throat, anus, genital area, and
+eyes. A severe form of erythema multiform. Drugs that
+can cause this reaction include penicillin, antibiotics
+containing sulfa, barbiturates, and some drugs used to
+treat high blood pressure and diabetes.
+
+stimulus The cause for making a nerve cell respond;
+can be in the form of light, sounds, taste, touch, smell,
+temperature, etc.
+
+stochastic Mathematical probability; a stochastic
+model takes into account variations in outcome that
+are because of chance alone.
+
+stromatolite
+
+Stromatolites are colonies of millions
+of single-cell cyanobacteria (formerly known as bluegreen algae). Stromatolites are so far the oldest known
+fossils, dating back well over 3 billion years. They
+were the dominant life-form for 2 billion years and
+still persist today on the west coast of Australia. One
+of the largest exposures of fossilized stromatolites is
+the Petrified Sea Gardens in Saratoga Springs, New
+York. It is listed as one of America’s National Historic
+Landmarks, designated in 1999 by the Secretary of the
+U.S. Department of the Interior. It is a 500-millionyear-old ocean reef from a time when the land that is
+now Saratoga Springs was at the shore of a warm
+tropical sea.
+Stromatolites are also known as “stone cabbage,”
+based on their fossil appearance.
+
+316
+
+structural formula
+
+structure-property correlations (SPC) All statistical mathematical methods used to correlate any structural property to any other property (intrinsic,
+chemical, or biological); based on statistical regression
+and PATTERN RECOGNITION techniques.
+
+subspecies A geographical isolate of a species. The
+federally listed endangered Karner blue butterfly
+(Lycaeides melissa samuelis) is a subspecies of the
+Melissa blue butterfly (Lycaeides melissa).
+See also SPECIES.
+
+substrate A substrate can be a chemical species of
+particular interest, the reaction of which with some
+other chemical reagent is under observation (e.g., a
+compound that is transformed under the influence of
+a catalyst). It can also be the chemical entity whose
+conversion to a product or products is catalyzed by an
+ENZYME. Also a solution or dry mixture containing all
+ingredients that are necessary for the growth of a
+microbial culture or for product formation. Finally, it
+can be a component in the nutrient medium, supplying the organisms with carbon (C-substrate), nitrogen
+(N-substrate), etc.
+This view of a stromatolite field ground by glaciers shows
+the concentric ring formation created over millions of years of
+deposition by blue-green alga. (Courtesy of Joseph Deuel,
+Petrified Sea Gardens, Inc.)
+
+substrate-level phosphorylation The formation or
+synthesis of the energy source ATP (adenosine triphosphate) by transferring an inorganic phosphate group to
+ADP (adenosine diphosphate).
+
+structural formula The structural formula of a compound shows how the atoms and bonds are arranged in
+the molecule; indicates the arrangement of the atoms in
+space.
+
+structure-activity relationship (SAR) The relation-
+
+H
+
+H
+
+H
+
+C
+
+C
+
+H
+
+H
+
+ship between chemical structure and pharmacological
+activity for a series of compounds.
+
+structure-based design A DRUG design strategy
+based on the three-dimensional structure of the target
+obtained by X ray or NMR.
+
+The structural formula of ethanol.
+
+O
+
+H
+
+survivorship curve
+
+subunit
+
+An individual polypeptide chain in a protein containing more than one polypeptide chain. Different types of subunits are frequently designated by
+α, ß, γ, etc.
+
+317
+
+superoxide dismutase), or iron (Fe-superoxide dismutase), or manganese (Mn-superoxide dismutase).
+See also DISPROPORTIONATION.
+
+suppressor T cell (T8 cell; CD8 cell) The existence
+succession The process whereby species are replaced
+over time in an ecological community. Primary succession is when new communities develop on newly
+exposed habitat that has no previous life forms, such as
+on bare rock. Secondary succession is when communities take over an area that previously supported life,
+such as a recently burned forest or abandoned agricultural land. Succession usually occurs in one direction
+and often can be predicted. However, predictable succession can be altered, such as in fire disclimax communities like pine barrens, where fire periodically burns
+out species that would, if left unchecked, succeed to a
+new community type.
+
+succulent A xeric-adapted plant that has fleshy
+stems, roots, or leaves that store water, thus preventing
+desiccation in harsh, dry environments, e.g., cactus,
+aloe.
+
+sugar
+
+An organic compound that has the general
+chemical formula (CH2O)n. All carbohydrates are
+sugars.
+
+sulfite reductase ENZYMEs that catalyze the reduction of sulfite to sulfide. All known enzymes of this
+type contain SIROHEME and IRON-SULFUR CLUSTERs.
+
+of these cells is a relatively recent discovery, and their
+function is still somewhat debated. The basic concept
+of suppressor T cells is a cell type that specifically suppresses the action of other cells in the immune system,
+notably B cells and T cells, thereby preventing the
+establishment of an immune response. How this is
+done is not known with certainty, but it seems that certain specific antigens can stimulate the activation of the
+suppressor T cells. This suppressor effect is thought to
+be mediated by some inhibitory factor secreted by suppressor T cells. The factor is not any of the known lymphokines. Another fact that renders the study of this
+cell type difficult is the lack of a specific surface marker. Most suppressor T cells are CD8-positive, as are
+cytotoxic T cells.
+
+supramolecular chemistry This is defined as the
+chemistry of molecular assemblies and of the intermolecular bond—“chemistry beyond the molecule”—
+bearing on the organized entities of higher complexity
+that result from the association of two or more chemical species held together by intermolecular forces.
+Thus, supramolecular chemistry can be considered to
+represent a generalized COORDINATION chemistry
+extending beyond the coordination of TRANSITION ELEMENTs by organic and inorganic LIGANDs to the bonding of all kinds of SUBSTRATEs: cationic, anionic, and
+neutral species of either inorganic, organic, or biological nature.
+
+superhyperfine See ELECTRON PARAMAGNETIC RESONANCE SPECTROSCOPY.
+
+surface tension The cohesive forces between liquid
+
+superior ovary (plants) See HYPOGYNOUS.
+
+molecules. Surface tension is typically measured in
+dyne/cm, the force in dynes required to break a film of
+length 1 cm. Water at 20°C has a surface tension of
+72.8 dyne/cm. Surfactants act to reduce the surface tension of a liquid.
+
+superoxide dismutases (SOD)
+
+ENZYMEs that catalyze the dismutation reaction of superoxide anion to
+dihydrogen peroxide and dioxygen. The enzymes have
+ACTIVE SITEs containing either copper and zinc (Cu/Zn-
+
+survivorship curve Summarizes the pattern of survival in a population. There are basically three types of
+
+318
+
+suspension
+
+survivorship curves: Type I applies to species having a
+high survival rate of the young, where most of the individuals of the population survive to maturity and die in
+old age, such as humans. Type II species have a relatively constant death rate throughout their life span,
+such as fish and large birds. Type III curves are found
+in species that have many young, most of which die
+very early in their life, such as plants. Most type III offspring die before they reach reproductive age.
+
+suspension Particles mixed with, but undissolved, in
+a fluid or solid.
+
+suspension feeder (suspensivores) An organism that
+obtains food by capturing organic matter suspended in
+the water. Those that use a filter to capture food are
+called filter feeders. A mucous-bag suspension feeder
+uses a sheet or bag of mucous to trap particles, while a
+tentacle-tube-foot suspension feeder traps particles on
+distinct tentacles or tube feet.
+
+sustainable A process that can continue indefinitely
+without overusing resources and causing damage to the
+environment.
+
+sustainable agriculture Agricultural techniques and
+systems that, while economically viable to meet the
+need to provide safe and nutritious foods, utilize
+nonenvironmentally destructive methods such as the
+use of organic fertilizers, biological control of pests
+instead of pesticides, and minimized use of nonrenewable fuels.
+
+sustainable development Development and economic growth that meets the requirements of the present generation without compromising the ability of
+future generations to meet their needs. Seeks a balance
+between development and conservation of natural
+resources.
+
+Sutherland, Earl W., Jr. (1915–1974) American
+Pharmacologist Earl Sutherland was born on Novem-
+
+ber 19, 1915, in Burlingame, Kansas. He received a
+B.S. from Washburn College in 1937 and an M.D.
+from Washington University School of Medicine in St.
+Louis in 1942.
+Sutherland joined the faculty of Washington University, and in 1953 he became director of the department of medicine at Western Reserve University in
+Cleveland, Ohio. Here he discovered cyclic AMP
+(adenosine monophosphate) in 1956.
+In 1963 he became professor of physiology at Vanderbilt University in Nashville, Tennessee. He was
+awarded the 1971 Nobel Prize in physiology or
+medicine for isolation of cyclic adenosine monophosphate (cyclic AMP) and for demonstrating its involvement in numerous animal metabolic processes. From
+1973 until his death he was a member of the faculty of
+the University of Miami Medical School.
+He died on March 9, 1974, in Miami, Florida. The
+Earl Sutherland Prize award is presented annually by
+the chancellor of Vanderbilt University to a Vanderbilt
+faculty member who has made a nationally recognized
+impact in a particular discipline.
+
+swim bladder (air bladder) An organ—a gas-filled
+sac—that lies in the upper body cavity of many bony
+fishes; functions as a ballast tank by creating buoyancy;
+also used in respiration and as a sound organ.
+
+symbiont
+
+One of the members of a symbiotic
+
+relationship.
+
+symbiosis A
+
+mutually
+beneficial
+relationship
+between two or more different kinds of organisms in
+direct contact with each other.
+See also MUTUALISM.
+
+sympathetic division One of two divisions of the
+autonomic nervous system—the sympathetic and
+parasympathetic—that regulates involuntary functions. The sympathetic division prepares the body for
+survival response while under stress and increases
+energy use; autonomic motor neurons release the neurotransmitter norepinephrine, which accelerates
+heartbeats, constricts or dilates blood vessels, dilates
+
+systematics
+
+319
+
+the bronchi, and inhibits digestion. The sympathetic
+division opposes the actions of the parasympathetic
+division.
+
+synaptic terminal (synaptic vesicle) A membrane or
+bulb at the end of an axon terminal that stores and
+releases neurotransmitters.
+
+sympatric speciation The creation of a new species
+within a geographical area caused by reproductive isolation among individuals coexisting in the area.
+
+syndrome A group of symptoms and diseases that
+together are characteristic of a specific condition.
+
+cells in a plant due to the presence of pores between the
+cells that allow cytoplasmic flow (plasmadesmata).
+
+synergism The combination of two or more substances in which the sum result of this combination is
+greater than the effects that would be exhibited from
+each of the individual substances alone.
+
+symplesiomorph A character state shared by two or
+
+syngamy When male and female gametes meet and
+
+symplast The interconnected protoplasm between
+
+more taxa thought to have originated as an evolutionary novelty in an earlier ancestor.
+
+symptom A subjectively perceived problem or complaint reported by an individual. For example, a rash is
+a symptom that the immune system is reacting to something such as dust.
+
+syn See ANTI.
+
+synapomorphy A derived or specialized character
+(apomorphy) that is shared by two or more groups that
+originated in their last common ancestor; used to infer
+common ancestry.
+
+join. Same as sexual reproduction.
+
+synonyms One of several different scientific names
+that are spelled differently but refer to the same species.
+An example is Epilobium canum (E. Greene) Raven
+and Zauschneria californica K. Presl. The older name is
+the senior synonym and is how the species thenceforth
+is referred once the synonymy has been recognized. The
+more recent name is the junior synonym and its use is
+discontinued.
+
+synthase An ENZYME that catalyzes a reaction in
+which a particular molecule is synthesized, not necessarily by formation of a bond between two molecules
+(contrast with synthetase).
+See also LIGASE.
+
+synapse A gap or junction between the ends of two
+neurons in a neural pathway where nerve impulses pass
+from one to the other; an impulse causes the release of
+a neurotransmitter at the synapse that diffuses across
+the gap and triggers the next neuron’s electrical
+impulse.
+See also NEURON.
+
+synthetase See LIGASE.
+
+system Set of organs in the body with a common
+structure or function. Examples of body systems
+include the immune, gastrointestinal, respiratory, and
+lymphatic systems.
+
+synapsis The alignment of chromosomes during
+prophase of the first division in meiosis so that each
+chromosome is next to its homologue; the time when
+crossing over occurs.
+
+systematics The study of diversity, evolutionary, and
+genetic relationships among organisms.
+
+320
+
+systemic
+
+systemic Relating to or affecting the whole body.
+
+systemic acquired resistance (SAR) A defensive
+response in infected plants characterized by an activation of a number of defense mechanisms. The mechanisms are activated at the site where the pathogen
+attacks and in tissues untouched by the pathogen.
+SAR provides resistance against a host of organisms
+such as fungi, bacteria, and viruses. Also called
+induced resistance.
+
+systole Contraction of the heart; the period when
+ventricles contract, pushing blood from the left ventricle into the aorta and from the right ventricle into the
+pulmonary artery. Systolic pressure is when the blood
+pressure is measured during contraction of the heart. In
+blood pressure readings, it is normally the higher of the
+two measurements.
+
+Szent-Györgyi, Albert von (1893–1986) Hungarian
+Biochemist Albert von Szent-Györgyi was born in
+Budapest on September 16, 1893, to Nicolaus von
+Szent-Györgyi, and Josefine, whose father, Joseph
+Lenhossék, and brother Michael were both professors
+of anatomy in the University of Budapest.
+He took his medical degree at the University of Sciences in Budapest in 1917, and in 1920 became an
+assistant at the University Institute of Pharmacology in
+Leiden. From 1922 to 1926, he worked with H. J.
+
+Hamburger at the Physiology Institute, Groningen,
+Netherlands. In 1927, he went to Cambridge as a
+Rockefeller fellow, working under F. G. HOPKINS, and
+spent one year at the Mayo Foundation, Rochester,
+Minnesota, before returning to Cambridge. In 1930 he
+became chair of medical chemistry at the University of
+Szeged, and five years later he also was chair in organic
+chemistry. At the end of World War II, he was chair of
+medical chemistry at Budapest.
+Szent-Györgyi’s early researches concerned the
+chemistry of cell respiration. He pioneered the study of
+biological oxidation mechanisms and proved that hexuronic acid, which he isolated and renamed ascorbic
+acid, was identical to vitamin C and that it could be
+extracted from paprika. He won the 1937 Nobel Prize
+in physiology or medicine for his discoveries, especially
+of vitamin C.
+In the late 1930s his work on muscle research
+quickly led him to discover the proteins actin and
+myosin and their complex. This led to the foundation
+of muscle research in the following decades. He also
+worked on cancer research in his later years. In 1947,
+he moved to the United States, where he became director of research, Institute of Muscle Research, Woods
+Hole, Massachusetts.
+His publications include Oxidation, Fermentation,
+Vitamins, Health and Disease (1939), Muscular Contraction (1947), The Nature of Life (1947), Contraction in Body and Heart Muscle (1953), Bioenergetics
+(1957), and The Crazy Ape in 1970, which was a commentary on science and the future of the human race.
+He died on October 22, 1986.
+
+T
+taiga The far northern (50 to 60 degrees north latitude) open region of the boreal forest encompassing
+parts of Siberia, Eurasia, Scandinavia, and North
+America, just south of the tundra. Characterized by
+open coniferous woodlands composed of tamarack,
+black or white spruce, fir, pine and larch, and a floor of
+lichens. The boreal forests represent the largest terrestrial biome where seasons alternate between long, cold
+winters and short, cool summers. These forests have
+acidic, thin soils and a growing season of 130 days.
+The average temperature is below freezing for half of
+the year.
+
+clawed legs used for walking. If the environment dries
+up, they have the ability to withstand hostile conditions by undergoing a process called anhydrobiosis
+(life without water), part of an adaptable technique of
+cryptobiosis.
+They are not affected by changes in salinity,
+extreme vacuum, or lack of oxygen. They can survive
+freezing or thawing in temperatures as cold as –328°F
+or as hot as 304°F. When they turn into dried barrels
+called tuns, they are able to survive for long periods of
+time, and some have been brought back to life from
+100-year-old mosses. Their typical environment is the
+thin film of water that coats mosses and lichens, but
+they have been found in a vast range of habitats. There
+may be up to 1,000 species.
+
+tapeworms One of the cestode worms (Cestoda),
+flatworms that are internal parasites.
+
+tautonym A biological term where the genus and
+species are the same word, such as Amoracia armoracia, or Rattus rattus (the black rat). Triple tautonyms
+are common in biological nomenclature.
+
+tarantula A large hairy spider (arachnid) that lives in
+warm areas such as South America, southern North
+America, southern Europe, Africa, southern Asia, and
+Australia, with the greatest concentration of tarantulas
+in South America. There are about 300 species of
+tarantulas. Aphonopelma and Cyrtopholis are representative genera. The female can live over 30 years, but
+the life span of the male is considerably shorter.
+
+taxis The behavior exhibited when an organism
+reacts to an external stimulus by turning or moving
+away from the stimulus.
+
+tardigrade A microscopic animal that looks like a
+miniature bear, hence the name water bear. They have
+inflated round bodies with four pairs of stubby
+
+taxon A grouping of organisms by taxonomic rank,
+such as order, family, genus, etc.; also a group of organisms or other taxa sharing a single common ancestor.
+321
+
+322
+
+taxonomy
+
+taxonomy The name of the discipline given to the
+scientific study, naming, classification, and identification of organisms.
+
+T cell (T-lymphocyte) A lymphocyte (white blood
+cell) that develops in the bone marrow, matures in the
+thymus, and expresses what appear to be antibody
+molecules on its surface. Unlike B cells, these molecules
+cannot be secreted. Also called a T-cell receptor (CD3
+and CD4 or CD8). Works as part of the immune system in the body. Produces cytokine to help B lymphocytes produce immunoglobulin.
+Several distinct T-cell subpopulations are recognized:
+helper T cell (T4 cell, CD4 cell) A class of T cells that
+help trigger B cells to make antibodies against thymus-dependent antigens. Helper T cells also help
+generate cytotoxic T cells.
+T killer cells (cytotoxic T cells) Cells that kill target
+cells bearing appropriate antigen within the groove
+of an MHC (major histocompatibility complex)
+class I molecule that is identical to that of the T cell.
+suppressor T cell (T8 cell, CD8 cell) The existence of
+these cells is a relatively recent discovery, and their
+function is still somewhat debated. The basic concept of suppressor T cells is a cell type that specifically suppresses the action of other cells in the
+immune system, notably B cells and T cells, thereby
+preventing the establishment of an immune
+response. How this is done is not known with certainty, but it seems that certain specific antigens can
+stimulate the activation of the suppressor T cells.
+This suppressor effect is thought to be mediated by
+some inhibitory factor secreted by suppressor T
+cells. The factor is not any of the known lymphokines. Another fact that renders the study of this
+cell type difficult is the lack of a specific surface
+marker. Most suppressor T cells are CD8-positive, as
+are cytotoxic T cells.
+
+telomerase
+
+(telomere terminal transferase) An
+enzyme, known as an immortalizing enzyme, that is
+composed of RNA and proteins that uses its RNA as a
+template to synthesize telomeric DNA onto the ends of
+chromosomes; acts as a reverse transcriptase, adding
+telomeres to the chromosome ends when activated.
+
+Found in germ and inflammatory cells, fetal tissue, and
+tumor cells. When cells become cancerous, telomerase is
+activated, and the cells can replicate without limits in a
+process called immortalization.
+
+telomere The protective and stabilizing ends of linear chromosomes in eukaryotes that are involved in the
+replication and stability of DNA molecules. Telomeres
+erode slightly with each cell division unless TELOMERASE is activated.
+
+telophase The last stage in meiosis. Telophase I is the
+stage where the migration of the daughter chromosomes to the two poles is completed. In telophase II,
+the last stage of meiosis, a nuclear membrane forms
+around each set of chromosomes, and cytokinesis (division of the cytoplasm) takes place.
+
+temperate deciduous forest Located in the midlatitude areas between the polar regions and the tropics.
+This biome has four seasons, the result of being
+exposed to warm and cold air masses. The temperature
+varies widely from season to season, with cold winters
+and hot, wet summers. Most of the trees are broadleaf
+trees such as oak, maple, beech, hickory, and chestnut.
+Animals have adapted to the seasons through a variety
+of strategies, including hibernating, migrating, or staying active.
+
+temperate virus A virus that does not necessarily kill
+the host by lysis but that reproduces in synchrony with
+the host, called a lysogen. When this process is occurring the virus is called a prophage.
+
+temperature A measure of the energy in a substance.
+The more heat energy in the substance, the higher the
+temperature. A number of temperature scales have
+evolved over time, but only three are used presently:
+Fahrenheit, Celsius, and Kelvin. The Fahrenheit temperature scale is a scale based on 32 for the freezing
+point of water and 212 for the boiling point of water,
+the interval between the two being divided into 180
+parts. This scale is named after its inventor, the 18th-
+
+tetrahedron
+century German physicist Daniel Gabriel FAHRENHEIT.
+The Celsius or centigrade temperature scale is based on
+0 for the freezing point of water and 100 for the boiling point of water. This scale was invented in 1742 by
+the Swedish astronomer Anders CELSIUS. It was once
+called the centigrade scale because of the 100-degree
+interval between the defined points. The Kelvin temperature scale is the base unit of thermodynamic temperature measurement and is defined as 1/273.16 of the
+triple point (equilibrium among the solid, liquid, and
+gaseous phases) of pure water. The Kelvin is also the
+base unit of the Kelvin scale, an absolute-temperature
+scale named for the British physicist William Thomson,
+Baron Kelvin. Such a scale has its zero point at absolute zero, the theoretical temperature at which the
+molecules of a substance have their lowest energy.
+
+323
+
+Tertiary period The first period of the Cenozoic era
+(after the Mesozoic era and before the Quaternary period), extending from 65 million to 1.8 million years ago.
+See also GEOLOGICAL TIME.
+
+tertiary structure The overall three-dimensional
+structure of a BIOPOLYMER. For proteins, this involves
+the side-chain interactions and packing of SECONDARY
+STRUCTURE motifs. For NUCLEIC ACIDS, this can be the
+packing of stem loops or supercoiling of DOUBLE
+HELIXES.
+
+testcross A cross of an individual with a potentially
+ambiguous or unknown genotype to a homozygous
+recessive individual.
+
+tendon (sinew) A fibrous connective tissue that
+attaches muscles to bones; a collagen-rich substance.
+
+tendril A slender outgrowth of a plant stem that can
+clasp or wind around and help support climbing plants.
+
+tepuis A unique ecological region in South America
+(Venezuela, Guyana, Suriname, and Brazil) of about
+19,000 square miles, famous for isolated mountains,
+each called a tepui, with flat tops covered with species
+that may not exist elsewhere. Thirty three percent of
+the 2,300 vascular plants found there are endemic.
+
+testis (testes; testicle) The male reproductive organ,
+gonad, where sperm is and hormones (testosterone) are
+produced; located inside the scrotum, behind and
+below the penis.
+See also SPERM.
+
+testosterone Male androgen hormone that regulates
+male sexual characteristics along with dihydrotestosterone. Testosterone is converted to dihydrotestosterone by the enzyme 5-alpha-reductase. Testosterone is
+converted to estradiol (the most potent estrogen,
+formed in both the ovary and the testes) by the enzyme
+17-ketoreductase.
+
+teratogen A substance that produces a malformation
+in a fetus.
+
+territory An area within the living range of an individual animal that it will defend against intruders over
+food or protection of its young.
+
+tertiary consumer Part of the food chain in which
+the tertiary consumer (e.g., hawk) eats the secondary
+consumer (e.g., snake), which eats the primary consumer (e.g., mouse), which eats a producer (e.g., grass).
+Carnivores that eat mainly other carnivores.
+
+tetanus (lockjaw) A disease caused by the release of
+exotoxins by a bacterium (clostridium tetani) that causes muscular spasm, contraction, and convulsions;
+obtained through a contaminated wound, e.g., from
+stepping on a rusting nail. Also any tense muscle contraction by rapid and frequent action potentials (like
+electric shocks). Approximately 30 percent of reported
+cases of tetanus end in death. Tetanus kills 300,000
+newborns and 30,000 birth mothers worldwide, from
+lack of immunization.
+
+tetrahedron See COORDINATION.
+
+324
+
+tetrahydrofolate
+
+tetrahydrofolate Reduced FOLATE derivative that
+contains additional hydrogen atoms in positions 5, 6,
+7, and 8. Tetrahydrofolates are the carriers of activated one-carbon units and are important in the biosynthesis of amino acids and precursors needed for DNA
+synthesis.
+See also FOLATE COENZYMES.
+
+tetrapod Any vertebrate organism that has four
+limbs, or two sets of limbs, e.g., mammals, reptiles,
+birds, amphibians.
+
+thalamus Consists of two egg-shaped masses at the
+base of the brain that form the dorsal subdivision of
+the diencephalon (forebrain) and that function together
+as a unit. The thalamus acts as switching relay, receiving sensory data from the nervous system and escorting
+it to the cerebral cortex and other parts of the brain. In
+botany, it is the receptacle or torus of a flower.
+
+thalassemia A chronic inherited disease characterized by defective synthesis of HEMOGLOBIN. Defective
+synthesis of the α chain of hemoglobin is called α-thalassemia, and defective synthesis of the ß chain of
+hemoglobin is called ß-thalassemia. Thalassemias result
+in anemia that can be severe and are found more frequently in areas where malaria is endemic.
+
+Theiler, Max (1899–1972) South African Microbiologist Max Theiler was born on January 30, 1899, in
+Pretoria, South Africa, to Sir Arnold Theiler, a wellknown veterinary scientist, and Emma Theiler (née
+Jegge). He attended Rhodes University College, Grahamstown, and the University of Capetown Medical
+School (1916–18). He then went to England to study at
+St. Thomas’s Hospital and at the London School of
+Tropical Medicine, receiving a medical degree in 1922.
+In 1922 he joined the department of tropical
+medicine at the Harvard Medical School, Boston, Massachusetts. In 1930 he joined the staff of the International Health Division of the Rockefeller Foundation.
+In 1951 he became director of laboratories of the
+Rockefeller Foundation’s Division of Medicine and
+Public Health, New York.
+
+His early work dealt with amoebic dysentery and
+rat-bite fever, but he wanted to produce a vaccine for
+yellow fever, at the time a major disease in humans. By
+1927 he and his colleagues had showed that the cause
+of yellow fever was not a bacterium but a virus and
+was easily transmitted to mice, making research on the
+subject cheaper. Theiler and his colleagues produced a
+vaccine, 17D, against the disease. He was awarded the
+1951 Nobel Prize in physiology or medicine for this
+breakthrough.
+He contributed to two books, Viral and Rickettsial
+Infections of Man (1948) and Yellow Fever (1951), and
+wrote many scientific papers. He also received numerous awards, including the Chalmer’s Medal of the
+Royal Society of Tropical Medicine and Hygiene (London, 1939). He died on August 11, 1972, in New
+Haven, Connecticut.
+
+Theorell,
+
+Axel
+
+Hugo
+
+Theodor (1903–1982)
+
+Swedish Biochemist Axel Hugo Theodor Theorell
+was born in Linköping, Sweden, on July 6, 1903, to
+Thure Theorell, surgeon-major to the First Life
+Grenadiers practicing medicine in Linköping, and his
+wife Armida Bill.
+Theorell was educated at a state secondary school
+in Linköping and started studying medicine in 1921 at
+the Karolinska Institute. In 1924 he graduated with a
+bachelor of medicine and spent three months studying
+bacteriology at the Pasteur Institute in Paris. He
+received an M.D. in 1930 and became lecturer in physiological chemistry at the Karolinska Institute.
+In 1924 he became part of the staff of the MedicoChemical Institution as an associate assistant and temporary associate professor working on the influence of
+the lipids on the sedimentation of the blood corpuscles.
+In 1931 at Uppsala University, he studied the molecular
+weight of myoglobin. The following year he was
+appointed associate professor in medical and physiological chemistry at Uppsala University, and he continued and extended his work on myoglobin.
+From 1933 until 1935 he held a Rockefeller fellowship and became interested in oxidation enzymes.
+He produced, for the first time, the oxidation enzyme
+called “the yellow ferment,” and he succeeded in splitting it reversibly into a coenzyme part, which was
+found to be flavinmononucleotide, and a colorless
+protein part.
+
+thymus 325
+Returning to Sweden in 1935, he worked at the
+Karolinska Institute, and in 1936 he was appointed
+head of the newly established biochemical department
+of the Nobel Medical Institute that was opened in 1937.
+He carried out research on various oxidation
+enzymes, contributing to the knowledge of cytochromec, peroxidases, catalases, flavoproteins, and pyridinproteins, particularly the alcohol dehydrogenases. For
+his work on the nature and effects of oxidation
+enzymes, he was awarded the 1955 Nobel Prize in
+physiology or medicine.
+He was a member of numerous scientific organizations and in 1954 was chief editor of the journal
+Nordisk Medicin. He died on August 15, 1982.
+
+thigmomorphogenesis The process in which a plant
+reacts to a mechanical disturbance, such as forming
+thicker stems in response to strong winds.
+
+thigmotropism The sense of touch response, such as
+bending or turning of a plant when coming into contact with a solid surface.
+
+thorium-lead dating A method to measure the age
+
+therapeutic index For a substance used to alleviate
+
+of rocks and other materials that contain thorium and
+lead through the use of the natural radioactive decay of
+232Th (half-life about 4.7 billion years) as it decays to
+208Pb. Because of the very long half-life, this dating
+technique is usually restricted to ages greater than 10
+million years.
+
+disease, pain, or injury, the therapeutic index is the
+ratio between toxic and therapeutic doses (the higher
+the ratio, the greater the safety of the therapeutic dose).
+
+threatened species The classification provided to an
+
+protease isolated from certain bacteria.
+
+animal or plant likely to become endangered within the
+foreseeable future throughout all or a significant portion of its range.
+See also ENDANGERED SPECIES.
+
+thermolysis An uncatalyzed bond cleavage resulting
+from exposure of a compound to a raised temperature.
+
+three-dimensional quantitative structure-activity
+relationship (3D-QSAR) The analysis of the quanti-
+
+thermolysin A calcium- and zinc-containing neutral
+
+thermoregulation The process of regulating body
+temperature. There are various types of thermoregulation. Ectothermic regulation is temperature based on an
+organism’s behavior in response to the temperature of
+the environment, e.g., amphibians and reptiles. Heterothermic regulation is maintaining a constant body
+temperature but having the ability to fluctuate at other
+times. The body temperature can rise without hurting
+the animal, or it can drop significantly when the animal
+enters a state of torpor, with body temperature dropping almost to the level of the surroundings and with a
+concurrent reduction in metabolic rate, heart rate, respiration, and other functions. This can be in the form of
+hibernation during winter or estivation during summer.
+
+tative relationship between the biological activity of a
+set of compounds and their spatial properties using statistical methods.
+
+threshold potential The potential at which a neuron
+will fire and then reset to its reset potential; when a
+neuron receives inputs that increase its voltage from its
+resting voltage and reaches its threshold voltage, it
+sends out an action potential.
+
+thylakoids Enclosed membrane structures inside
+CHLOROPLASTs and photosynthetic bacteria.
+
+See also PHOTOSYNTHESIS.
+
+thymus A major component of the lymphatic system.
+thick filament A myosin filament and part of the
+myofibril in muscles. Contains myosin molecules.
+
+In the thymus, lymphoid cells undergo a process of maturation and education prior to release into circulation.
+
+326
+
+thyroid gland
+
+This process allows T cells to develop self-tolerance
+(distinguishing self from nonself). While developing in
+the thymus gland, any T cell that reacts to the thymus’s
+major histocompatibility complex (MHC) is eliminated. T cells that tolerate the MHC learn to cooperate
+with cells expressing MHC molecules and are allowed
+to mature and leave the thymus.
+The result is that surviving T lymphocytes tolerate
+the body’s cells and cooperate with them when needed.
+However, some T lymphocytes lose this ability to differentiate self from nonself, which results in the
+autoimmune diseases such as systemic lupus erythematosus or multiple sclerosis.
+
+thyroid gland A two-lobed endocrine gland located
+at the base of the neck that secretes hormones such as
+triiodothyronine (T3), thyroxine (T4), and calcitonin, a
+hormone produced in the C cells that helps regulate
+blood calcium by slowing down the amount of calcium
+released from the bones; controls the rate of
+metabolism. An enlarged thyroid gland is called goiter
+and is treated with thyroid hormones.
+
+mids are also used as vectors to introduce foreign DNA
+into plant cells.
+
+tissue A grouping or layer of cells that, with their
+products and intercellular material, together perform
+specialized and specific functions. Examples include
+connective, epithelial, glandular, muscular, nervous,
+and skeletal tissue.
+
+tobacco mosaic virus This virus was the first recognized viral disease. Caused by a tobamovirus, the
+tobacco mosaic virus (TMV), it attacks the leaves of
+many plants, causing a mosaiclike pattern of discolorations in the plant.
+
+tonoplast (vascular membrane) A cytoplasmic membrane that surrounds the central vacuole separating the
+cell sap from the cytosol.
+
+topless tree
+
+An operational scheme for
+
+ANALOG
+
+design.
+
+thyroid-stimulating hormone (TSH) TSH is a hormone secreted by the pituitary gland that stimulates the
+synthesis and secretion of T4 (thyroxine) and T3 (triiodothyronine) by the thyroid gland. TSH is itself stimulated by another hormone, thyroid-releasing hormone
+(TRH), which is released by the hypothalamus.
+
+torpor
+
+A physiological response resulting in a drop
+in body temperature almost to that of the surrounding
+environment and a large reduction in the metabolic
+rate, heart rate, respiration, and other functions.
+Hibernation is winter torpor and estivation is summer
+torpor.
+
+tick paralysis Ticks produce a toxin that can cause
+paralysis in animals, especially if the bite is near the
+spine and causes ascending paralysis. It can be reversed
+if the offending tick is removed. Can be fatal if not
+removed.
+
+totipotency The ability of a single cell to develop
+unlike cells that will develop into a fully differentiated
+organism or part.
+
+tight junction A cell-to-cell junction that forms a
+
+toxicity The action of poisons (including XENOBI-
+
+fluid-tight seal between cells, preventing leakage or
+passage of molecules from one side to the other.
+
+OTICs) on biochemical reactions or processes in living
+organisms or ecological systems. A study of this action
+is the subject matter of toxicology.
+
+Ti plasmid Short for tumor-inducing plasmid. It is a
+plasmid of Agrobacterium tumefaciens that is responsible for inducing tumors in infected plants. These plas-
+
+toxin A poisonous material that can cause damage to
+living tissues.
+
+transcription
+
+trace elements Elements required for physiological
+functions in very small amounts that vary for different
+organisms. Included among the trace elements are Co,
+Cu, F, Fe, I, Mn, Mo, Ni, Se, V, W, and Zn. Excessive
+mineral intake can produce toxic symptoms.
+
+327
+
+epithelium); opens to the outside of the body through
+spiracles.
+
+tracheid A thick-walled cell of the xylem tissue that
+is water conducting and is thickened and hardened by
+lignin; also helps in supporting the plant.
+
+trachea A linear portion of the respiratory tract that
+connects the larynx to the bronchial tubes, forming an
+inverted Y; part of it is in the throat, and the other is in
+the chest. Called the windpipe.
+
+tracheae Tiny tubes that branch throughout the
+
+trans In inorganic nomenclature, a structural prefix
+designating two groups directly across a CENTRAL
+ATOM from each other (not generally recommended for
+precise nomenclature purposes of complicated systems).
+See also CIS.
+
+body cavity of insects that carry air and exchange
+gases.
+
+transcription The process by which the genetic
+information
+
+encoded
+
+in
+
+a
+
+linear
+
+SEQUENCE
+
+of
+
+tracheal system The part of the insect’s respiratory
+
+NUCLEOTIDES in one strand of DNA is copied into an
+
+system composed of the tracheae and tracheole (small
+end tubes formed within single cells of the tracheal
+
+exactly complementary sequence of RNA.
+See also GENETIC CODE.
+
+Scanning electron micrograph (SEM) of the internal lining, or epithelium, of the human trachea. The numerous fine hairlike projections,
+called cilia, protrude from the tops of specialized epithelial cells. Between the epithelial cells lie goblet cells, whose function is to
+release mucus onto the surface of the epithelium. Rhythmic movements of the cilia serve to move bacteria and other particles caught in
+the mucus away from the gas-exchanging parts of the lungs, up the trachea, and toward the throat, where they can be swallowed or
+coughed up. Magnification: ×4000 at 10 × 8 inch size. (Courtesy © E. Gray/Photo Researchers, Inc.)
+
+328
+
+transcription factor
+
+transcription factor The regulatory protein that
+binds to DNA and stimulates the transcription of genes.
+
+transduction (1) The transfer of genetic information
+from one bacterium to another by means of a transducing bacteriophage. When the phage is grown on the
+first host, a fragment of the host DNA can be incorporated into the phage particles. This foreign DNA can be
+transferred to the second host upon infection with
+progeny phage from the first experiment. (2) In cell
+biology, the transduction of a signal (mechanical signal,
+hormone, etc.) to cells or tissues summarizes the chain
+of events between the primary reception of the signal
+and the final response (change in growth and/or
+METABOLISM) of the target cells or tissues. Inorganic
+substances (e.g., calcium ions) are frequently involved
+in the transduction of signals.
+See also GENETIC CODE.
+
+d-subshell. The first transition series of elements is Sc,
+Ti, V, Cr, Mn, Fe, Co, Ni, and Cu. The second and third
+transition series are similarly derived: these include the
+lanthanoids (lanthanides) and actinoids (actinides),
+respectively, which are designated inner (or f) transition
+elements of their respective periods in the periodic table.
+
+transition-state analog A compound that mimics
+the transition state of a substrate bound to an ENZYME.
+
+translation The unidirectional process that takes
+place on the RIBOSOMEs whereby the genetic information present in an mRNA is converted into a corresponding SEQUENCE of amino acids in a protein.
+See also GENETIC CODE.
+
+translocation A mutation that occurs and that
+transferase An ENZYME of EC class 2, which catalyzes the transfer of a group from one SUBSTRATE to
+another.
+See also EC NOMENCLATURE FOR ENZYMES.
+
+transferrin An iron-transport protein of blood PLASMA, that comprises two similar iron-binding DOMAINs
+
+with high affinity for Fe(III). Similar proteins are found
+in milk (lactoferrin) and eggs (ovotransferrin).
+
+transfer RNA (tRNA) RNA that translates the
+nucleotide language of codons into the amino acid language of proteins. The tRNAs bond with amino acids
+and transfer them to the ribosomes, where the new proteins are assembled based on the genetic code carried
+by mRNA.
+
+transformation The assimilation of external genetic
+material into a cell.
+
+transition element A transition element is an element
+whose atom has an incomplete d-subshell, or that
+gives rise to a cation or cations with an incomplete
+
+moves a piece of chromosome to a different chromosome. A balanced translocation happens when two
+chromosomes break and exchange places, leaving no
+net loss of genetic material. While an individual with a
+balanced translocation will be unaffected, future children may be. A Robertsonian translocation occurs
+when the translocations of chromosomes involve an
+end-to-end fusion with the resulting loss of the short
+arms. While the carrier has 45 chromosomes and is
+normal, resulting children may be affected. A reciprocal
+translocation happens when single breaks in two nonhomologous chromosomes produce an exchange of
+chromosome sections between them. An insertion is a
+form of translocation where an interstitial segment
+from one chromosome that resulted from two breaks is
+inserted within a nonhomologous chromosome at a
+third break point.
+Translocation is also the term used for the transport of food by way of the phloem.
+
+transpiration The loss of water from a plant or tree
+by way of the stomata.
+
+transposon (transposable element) A mobile piece
+of DNA that can move and be inserted into a new location (transposition). Formerly called jumping genes.
+
+triploidy 329
+
+trapping The interception of a reactive molecule or
+reaction intermediate so that it is removed from the
+system or converted into a more STABLE form for study
+or identification.
+
+trenches. Two different bacteria can cause trench
+fever: Bartonella quintana and Bartonella henselae.
+B. quintana is carried by body lice; B. henselae is
+carried by ticks.
+
+tree A perennial plant that grows from the ground
+up, usually with a single, mostly tall, woody, selfsupporting trunk or stem with bark, and an associated
+elevated crown of branches and foliage. May shed
+leaves or keep needles yearly.
+
+Triassic The earliest period of the Mesozoic era (248
+million to 213 million years ago).
+See also GEOLOGICAL TIME.
+
+trichinosis A disease caused by the roundworm
+trench fever
+
+A bacterial infection that causes
+repeated cycles of high fever. Common in World War
+I and II, due to bacteria that was passed among
+soldiers through contact with body lice, overcrowding, and bad hygiene conditions among soldiers in
+
+Before translocation
+
+(nematode) Trichinella spiralis. Caused by eating
+unprepared or improperly cooked meats, particularly
+pork products.
+
+trichocyst A structure in the outer cytoplasm of ciliates and dinoflaggelates that produces hairlike or dartlike fibers that can be discharged for defensive/
+offensive purposes in organisms, e.g., paramecium.
+
+After translocation
+derivative
+chromosome
+20
+
+chromosome
+20
+
+trilobite Ancient class (Trilobita) of hard-shelled,
+segmented creatures with jointed legs; one of the first
+arthropods, they existed over 300 million years ago in
+the Earth’s ancient seas. There are nine orders, more
+than 150 families, 5,000 genera, and over 15,000
+described species. Mostly detritivores, predators, or
+scavengers, the trilobites were one of the most diverse
+groups ever known.
+
+triplet code A code in which a given amino acid is
+specified by a set of three nucleotides (codons).
+See also CODON.
+derivative
+chromosome
+4
+
+chromosome
+4
+Translocation involves the breakage and removal of a large segment of DNA from one chromosome, followed by the segment’s
+attachment to a different chromosome. (Courtesy of Darryl Leja,
+NHGRI, National Institutes of Health)
+
+triploblastic Organisms formed with three cell layers, the endoderm, mesoderm, and ectoderm.
+
+triploidy A rare chromosomal abnormality where
+three complete sets of the haploid genome exist instead
+of the normal two sets. In humans there are 69
+chromosomes instead of the normal 46 chromosomes.
+Usually results in miscarriage or death in the first few
+hours or days after birth.
+
+330
+
+troop
+
+troop A group of lemurs, monkeys, apes, or other
+primates.
+
+trophallaxis The mutual exchange of alimentary liquid among colony members, such as between adult and
+larvae of certain social insects, e.g., ants, bees, or
+wasps.
+
+trophic level Serves as a way to delineate levels on
+the food chain from producers to consumers. Some
+organisms like humans are multitrophic.
+
+trophic structure The distribution of the energy
+flow and its relationships through the various trophic
+levels.
+
+trophoblast The outer layer of epithelium of the
+blastocyst that gives rise to the mammalian placenta
+and in which the embryo receives nourishment from
+the mother. The trophoblast differentiates into the syncytiotrophoblasts, the outer large cell layer that produces HCG (human chorionic gonadotropin) that
+stimulates the production of estrogen and progesterone
+within the ovary, and cytotrophoblast, the compacted
+cell inner layer next to the mesoderm. The trophoblast
+attaches itself to the uterus wall in a process called
+implantation and goes on to become the various life
+support systems (placenta, amniotic sac, umbilical
+cord), while the blastocyst develops into the embryo.
+
+Tropical rain forests lie between the tropic of Cancer
+and the tropic of Capricorn and receive rainfall regularly
+throughout the year (80–400 inches per year) and are
+warm and frost free all year long (mean temperatures
+are between 70 and 85°F), with very little daily fluctuation. Tropical rain forests are found in Latin America
+(57 percent), while one-third of the world’s tropical rain
+forests are in Brazil. Some 25 percent of the tropical rain
+forests can be found in Southeast Asia and the Pacific
+Islands, and 18 percent are found in West Africa.
+Smaller temperate rain forests can be found on the
+southeast coast of Chile in South America and a few
+other coastal strips, including small areas in the United
+Kingdom, Norway, Japan, New Zealand, and southern
+Australia.
+Half of the world’s plant and animal species live in
+the tropical rain forests, even though they comprise
+only 20 percent of all forests. These richly diverse
+ecosystems are being destroyed at a rate of 30 acres of
+trees being cut every minute.
+
+tropic hormone Hormones that cause secretion of
+other hormones.
+
+tropism The movement of a plant toward (positive
+tropism) or away (negative tropism) from an environmental stimulus by elongating cells at different rates.
+Phototropism is induced by light; gravitropism is
+induced by gravitational pull; hydrotropism is a
+response to water gradients; and thigmotropism is a
+response to touch.
+
+tropical rain forest A warm, moist terrestrial biome
+
+tsetse flies Vectors of African trypanosomiasis, caus-
+
+with a tree canopy. Two types of rain forest exist, the
+temperate and the tropical. Tropical rain forests are
+found close to the equator, while temperate rain forests
+are found near coastal areas, such as the American
+Pacific Northwest stretching from Oregon to Alaska for
+1,200 miles. Characteristics of rain forests are trees that
+flare at the base, with very dense vegetation that is tall
+and green and rich in animal species. Both types receive
+lots of rain, with the tropical rain forest obtaining 400
+inches a year, while the temperate rain forest receives
+about 100 inches per year. Tropical rain forests are
+warm and moist, but temperate rain forests are cool.
+
+ing nagana in livestock, a fatal disease of horses and
+cattle, and sleeping sickness in humans. Members of the
+Glossinidae; there are 23 species and eight subspecies.
+The simple proboscis of tsetse flies projects straight out
+front from the head, consisting only of labrum,
+hypopharynx, and labium. Found only in sub-Saharan
+Africa and two localities in the Arabian Peninsula.
+
+tuber A short, swelled or enlarged, fleshy underground part of a stem or root used as food storage by
+the plant, e.g., potato.
+
+twins
+
+tuberculosis (TB) A contagious bacterial infection
+caused by bacteria that are members of the Mycobacterium genus, usually by Mycobacterium tuberculosis,
+that usually affects the lungs or other body organs. Can
+be spread by person-to-person contact through watery
+airborne droplets of coughs and in the mucus that
+infected persons cough up from their throats. Some 10
+to 20 million Americans have been infected, and onethird of the world’s population. Can be treated with
+medicines, and a vaccine is available.
+
+tularemia An infectious disease with high fever and
+other complications caused by the bacterium Pasteurella tularensis, which affects mostly people who handle
+infected wild rabbits, although it can be transmitted by
+ticks, contaminated food, water, and other animals.
+Mortality rate is about 6 percent.
+
+331
+
+surface. Covered with lichens, sedges and grasses,
+mosses, and low shrubs (dwarf willows and birches), it
+is characteristic of the Arctic and alpine (high-altitude)
+regions. Below the tundra soil is permafrost, a permanently frozen layer of ground. During brief summers,
+the top section of the soil thaws long enough for plants
+and microorganisms to grow and reproduce. Animals
+found in the tundra include the Arctic fox, caribou,
+golden eagle, gray wolf, musk ox, Norway lemming,
+polar bear, red phalarope, ruddy turnstone, and Eskimos and their sled dogs. The average annual temperature is only 10 to 20°F (–12°C to –6°C), with
+temperatures sometimes dipping below –60°F (–51°C)
+and the annual precipitation usually less than 10 inches
+(25 centimeters).
+
+turgid Swollen, rigid, or firm. Cells become turgid
+upon entry of water.
+
+tumor (neoplasm) A mass of abnormal tissue that
+arises from normal tissue; grows abnormally in rate
+and structure and serves no physiological function;
+abnormal regulation of cell growth.
+Tumors can be benign, characterized by being
+slow-growing and harmless, depending on the location;
+malignant, characterized by being fast-growing, likely
+to spread, and capable of damaging other organs or
+systems; or intermediate, which is a mixture of benign
+and malignant cells.
+Tumors can be caused by abnormalities of the
+immune system, radiation, genetic mutations, viruses,
+sunlight, tobacco, benzene and other mutagens, poisonous mushrooms, and aflatoxins.
+Also called neoplasm, the preferred medical term.
+
+tumor suppressor gene A normal gene whose purpose is to suppress cell growth or proliferation (cancer). However, if a mutation, inactivation, or deletion
+of part or all of one allele of a tumor suppressor gene
+occurs, it predisposes the individual to increased risk of
+tumor or cancer development.
+
+tundra An area of flat or undulating treeless barrens
+found across the northern parts of Asia, Europe, and
+North America, covering over one-fifth of the earth’s
+
+turgor pressure Like air pressure in a car tire, it is
+the outward pressure that is exerted against the inside
+surface of a plant cell wall under the conditions of
+water flowing into the cell by osmosis, and the resulting resistance by the cell wall to further expansion.
+
+turtles A group of slow-moving armored reptiles
+(subclass Anapsida, order Testudines) with 11 families
+that include terrestrial, amphibious, freshwater, and
+marine species. They are oviparous, cold-blooded, have
+scaly skin, and lay eggs. A turtle’s armor is the backbone fused to the shell, and the central disk of the
+upper shell, or carapace, is formed by a fusion of bony
+plates with the turtle’s ribs. Their ribs lie outside the
+shoulder and pelvic bones, which allows them to
+retract their limbs and heads into the shells. They live
+worldwide except for Antarctica. Turtles are the oldest
+living group of reptiles, first appearing about 200 million years ago. Many of the terrestrial turtles are called
+tortoises. Many species today are endangered because
+of habitat destruction.
+
+twins A pair of offspring that go through the same
+gestation period at the same time from the same
+mother. Two forms exist. Identical twins develop from
+
+332
+
+tympanic membrane
+
+a single fertilized egg that splits in two and creates
+two genetic replicas, while fraternal twins develop from
+separate eggs and sperm.
+
+typhus An infectious disease transmitted by the
+microorganism of genus Rickettisia (e.g., Rickettsia
+prowazekii) by lice, mites, ticks, and fleas. Also called
+typhus fever. Fatality is as high as 60 percent if not
+treated.
+
+tympanic membrane (ear drum) A stretched, thin,
+semitransparent membrane attached to the ossicles of
+the middle ear and located at the end of the auditory
+canal. Sounds in the canal cause the tympanic membrane to vibrate. It is attached to the malleus (hammer)
+and its vibrations move the malleus, which in turn
+moves the incus (anvil).

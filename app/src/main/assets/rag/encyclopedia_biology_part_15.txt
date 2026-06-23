@@ -1,0 +1,1596 @@
+Encyclopedia of Biology (Don Rittner & Timothy L. McCabe) — Part 15 of 21
+Subject: Biology | Reference encyclopedia entries A–Z
+
+polar covalent bond A type of chemical bond,
+based on electron affinity, where electrons shared by
+atoms spend a greater percentage of time closer to an
+oxygen nucleus rather than a hydrogen nucleus; bonds
+are polar, i.e., they have a partial electric charge across
+the molecule due to their geometry and the electronegativity difference between the two atoms (hydrogen is
+positive, oxygen is negative); in organisms, they can
+form weak hydrogen bonds. Water is an example, but
+peptide bonds and amines also form polar covalent
+bonds; these molecules can attract each other.
+
+polar molecule A molecule that has both a positive
+and a negative end, such as water.
+
+pollen Microscopic grains produced by plants in
+order to reproduce. Each plant has a pollinating period
+
+271
+
+that can vary depending on the plant, climate, and
+region.
+
+pollen allergy A hypersensitive reaction to pollen.
+While grass pollens are generally the most common
+cause of hay fever (seasonal allergic rhinitis), other
+pollen types are also important. These include tree pollens such as alder, hazel, birch, beech, cypress, pine,
+chestnut, and poplar, and weed pollens such as plantain, mugwort, and ragweed. The relative importance
+of the kinds of pollen that can cause hay fever varies
+between different climatic and vegetation zones. For
+example, ragweed pollen, although very common in
+North America, is present in Europe only in the French
+Rhône valley and some areas of Eastern Europe, while
+the pollen most associated with seasonal allergy in
+Mediterranean regions is the olive tree. A person allergic to one pollen is generally also allergic to members
+of the same group or family (e.g., Betulaceae). Polleninduced reactions include extrinsic asthma, rhinitis,
+and bronchitis.
+
+pollination The first step in plant reproduction.
+Occurs when the male germ cell of a plant, a pollen
+grain, reaches the female reproductive part, or stigma,
+of the same species of plant. This happens by wind
+transportation or by animal carriers, although 90 percent of flowering plants rely on animal delivery.
+
+polyandry A rare mating system where one female
+mates with more than one male, although each male
+mates with only one female. Two types of polyandry
+exist: simultaneous polyandry, where each female
+maintains a large territory that contains smaller nesting
+territories of two or more males who care for the eggs
+and tend to the young; and sequential polyandry, where
+a female mates with a male, lays eggs, and terminates
+the relationship and leaves that male. While the male is
+left to incubate the eggs, she repeats the sequence with
+another male. The latter is more common. In human
+society, it is the practice of a woman to have more than
+one husband at a time.
+
+polydentate See CHELATION; DONOR ATOM SYMBOL.
+
+272
+
+polygenic inheritance
+
+polygenic inheritance The interaction of several
+genes on a phenotype trait. A series of genes at multiple
+loci where each contributes a small additive effect on a
+plant’s phenotype, for example, height in tobacco plants.
+
+polygyny A mating system where one male mates
+
+polymorphonuclear
+
+leukocyte (PMN; granular
+leukocyte; granulocyte; inflammatory granulocyte;
+polymorphonuclear cell) A subgroup of leukocytes
+(white blood cells) filled with granules of toxic chemicals that enable them to digest microorganisms by
+phagocytosis. Examples of granulocytes are neutrophils, eosinophils, and basophils.
+
+with more than one female, while each female mates
+with only one male; believed to be the normal mating
+system in animals.
+
+original double-stranded DNA
+
+polyhedral symbol The polyhedral symbol indicates
+the geometrical arrangements of the coordinating
+atoms about the CENTRAL ATOM. It consists of one or
+more capital italic letters derived from common geometric terms (tetrahedron, square plane, octahedron,
+etc.), which denote the idealized geometry of the LIGANDs around the COORDINATION center, and an Arabic
+numeral that is the coordination number of the central
+atom. The polyhedral symbol is used as an affix,
+enclosed in parentheses, and separated from the name
+by a hyphen. Examples are T-4, SP-4, TBPY-5, SPY-5,
+OC-6, and CU-8.
+
+separate strands
+and anneal primers
+5'
+
+primers
+
+3'
+
+mass composed of many similar or identical monomers
+linked together in chains. Plastics are polymers.
+
+5'
+
+5'
+
+3'
+
+3'
+
+5'
+
+3'
+
+polymer A macromolecule of high relative molecular
+
+3'
+
+5'
+new primers
+5'
+
+3'
+
+new strands
+
+polymerase chain reaction (PCR) A laboratory
+technique used to rapidly amplify predetermined
+regions of double-stranded DNA. Generally involves
+the use of a heat-stable DNA polymerase.
+
+polymorphic Refers to a phenotypic expression
+occurring in a number of forms appearing within an
+interbreeding population, such as fur coloration.
+
+polymorphism Difference in DNA sequence among
+individuals in a plant or animal population expressed
+as two or more distinct forms of individuals in the
+same population. Polymorphisms can be inherited or
+environmentally created (polyphenism). Examples
+include sickle cell anemia and the caste system of bees.
+
+desired
+fragment
+strands
+
+Polymerase chain reaction (PCR) is a fast, inexpensive technique
+for making an unlimited number of copies of any piece of DNA.
+Sometimes called “molecular photocopying,” PCR has had an
+immense impact on biology and medicine, especially genetic
+research. (Courtesy of Darryl Leja, NHGRI, National Institutes of
+Health)
+
+postzygotic barrier
+
+polyp A cnidarian body form that is the sessile
+reproductive stage; the alternate is the mobile medusa
+stage. In medicine, a polyp is a small stalked benign
+growth or tumor protruding from a mucous membrane; can be precursors of cancer.
+
+polypeptide A polymer chain of amino acids linked
+by covalent peptide bonds. One or more polypeptides
+form proteins. Each polypeptide has two terminal ends;
+one, called the amino terminal or N-terminal, has a free
+amino group, while the other end is called the carboxyl
+terminal or C-terminal with a free carboxyl group.
+polyphyletic Refers to a group of organisms that
+might have some similarities but that do not include the
+most recent common ancestor of all the member organisms due to that ancestor lacking some or all characteristics of the group. Polyphyletic groups are not
+recognized in accepted taxonomies.
+
+polyploidy When the number of chromosomes in a
+cell gets doubled; two complete chromosome sets; a
+mutation. Polyploidy is very common in plants, where
+30 percent to 70 percent of modern angiosperms are
+believed to be polyploids. Polyploidy is rare in animals
+but is found in some insects, amphibians, reptiles, and
+one mammal (a rat in Argentina).
+
+polyribosome (polysome) A cluster of ribosomes
+translating on one messenger RNA molecule.
+
+polysaccharide A carbohydrate (polymer) made by
+polymerizing any of more than 1,000 monosaccharides; a complex sugar.
+population Any group of interbreeding individuals of
+
+273
+
+porins A class of proteins that create water-filled
+channels across cell membranes.
+
+porphyrin A macrocyclic molecule that contains
+four pyrrole rings linked together by single carbon
+atom bridges between the alpha positions of the pyrrole rings. Porphyrins usually occur in their dianionic
+form coordinated to a metal ion.
+See also COORDINATION.
+
+positional information Cells send signals indicating
+their locations relative to each other in the embryo
+development process; positional information is communicated through gap junctions, specific cell-cell adhesions, or diffusible signal molecules; part of the process
+of determining cell fate.
+
+positive feedback When a change occurs in a variable during homeostasis, the response is to reinforce
+the change in the variable. Examples include nerve
+impulse conduction, blood clotting, female ovarian
+cycles, labor and birth, and immune responses. A
+resulting NEGATIVE FEEDBACK may need to take over to
+halt the process.
+
+postsynaptic membrane
+
+The presynaptic membrane is at the tip of each nerve ending. A small cleft
+called the synaptic cleft separates the presynaptic
+membrane from the postsynaptic membrane, a special
+area on the receiving cell. When the presynaptic nerve
+ending receives nerve impulses, it sends neurotransmitters stored in synaptic vesicles into the synaptic cleft
+(the synapse), which in turn diffuse across and transmit the signal to the postsynaptic membrane receptor
+molecules, which are specialized molecules that open
+or close certain ion channels when activated by the
+correct neurotransmitter.
+
+a particular species living in a specific geographic area.
+
+postzygotic barrier
+population viability analysis (PVA) A process to
+evaluate the likelihood of a population surviving and to
+identify threats facing the species. Used in endangered
+species recovery and management.
+
+A species-isolating mechanism
+preventing hybrids that are produced by two
+different species from developing into fertile and
+viable adults.
+See also PREZYGOTIC BARRIER.
+
+274
+
+potency
+
+potency A comparative rather than an absolute
+expression of drug activity. Drug potency depends on
+both AFFINITY and EFFICACY. Thus, two AGONISTs can
+be equipotent but have different intrinsic efficacies,
+with compensating differences in affinity. Potency is the
+dose of DRUG required to produce a specific effect of
+given intensity as compared with a standard reference.
+
+potential energy Stored energy that can be released
+or harnessed to do work.
+
+power saturation A phenomenon used in ELECTRON
+PARAMAGNETIC RESONANCE SPECTROSCOPY to estimate
+the electron-spin relaxation times, thus providing information about distances between PARAMAGNETIC centers.
+
+primary germ layers After gastrulation, development of the three germ layers—ectoderm, mesoderm,
+endoderm—occurs, and these eventually develop into
+all parts of the animal.
+primary growth Growth initiated by the apical
+meristem that takes place relatively close to the tips of
+roots and stem and that involves extending the length
+of the plant.
+
+primary immune response The immune response
+(cellular or humoral) to a first encounter with an antigen. The primary response is generally small, has a long
+induction phase or lag period, consists primarily of IgM
+antibodies, and generates immunologic memory.
+
+An animal that preys on or eats other
+
+animals.
+
+primary producer An autotroph that acts as a food
+source for the next level up in the food chain. Green
+plants are primary producers.
+
+predisposition, genetic A latent susceptibility to
+
+primary productivity The rate at which new plant
+
+disease, at the genetic level, that can be activated under
+certain conditions.
+
+biomass is formed by photosynthesis. Gross primary
+productivity is the total rate of photosynthetic production of biomass; net primary productivity is gross primary productivity minus the respiration rate.
+
+predator
+
+prevalence The number of all new and old cases of a
+disease in a defined population at a particular point in
+time.
+
+prezygotic barrier There are two types of reproductive isolation mechanisms: prezygotic (before gamete
+union) and postzygotic (after gamete union). A form of
+prezygotic barrier is mechanical isolation, which deals
+with the mechanics of the reproductive organs and
+physically prevents sexual intercourse between two different species. Temporal (two species reproduce at different times of day) and habitat isolation (two
+overlapping species in same range live in different habitats) are also prezygotic barriers.
+See also POSTZYGOTIC BARRIER.
+
+primary structure The amino acid SEQUENCE of a
+protein or the NUCLEOTIDE sequence of DNA or RNA.
+
+primary succession Occurs when communities
+develop in a newly exposed habitat that had no former
+life (e.g., bare rock, newly deposited sand).
+primate Mammals that include humans and other
+species that are closely related. There are two main
+groups: the anthropoids (humans, apes, monkeys) and
+prosimians (aye-ayes, galagos, lemurs, lorises, pottos,
+and tarsiers).
+
+primer A short preexisting polynucleotide chain to
+primary consumer Any animal that eats grass, algae,
+and other green plants in a food chain; a herbivore.
+
+which new deoxyribonucleotides can be added by
+DNA polymerase.
+
+prophage
+
+primordial germ cells Fetal cells that develop in the
+early fetus and that will develop into the gametes, the
+male sperm or female eggs.
+
+275
+
+prognosis Prediction of the future course of a disease.
+
+prokaryote A unicellular organism characterized by
+principle of allocation Each organism has a limited,
+finite energy budget that is used for living out its life
+processes of growth, reproduction, obtaining nutrients,
+predator flight, and adjusting to environmental
+changes.
+
+prion
+
+The smallest infectious particle known
+(though its existence is challenged by some scientists),
+consisting of hydrophobic protein without any nucleic acid. There are a number of prion-caused diseases.
+Scrapie, found in sheep and goats, causes those animals to lose coordination, and eventually they
+become incapacitated and develop an intense itch
+that leads them to scrape off their wool or hair
+(hence the name “scrapie”). Other diseases are transmissible mink encephalopathy, chronic wasting disease of mule deer and elk, feline spongiform
+encephalopathy, and bovine spongiform encephalopathy (mad cow disease). Kuru has been seen among the
+Fore highlanders tribesmen of Papua New Guinea,
+the result of cannibalism (but has almost disappeared). Creutzfeldt–Jakob disease affects one person
+in a million. The other two human prion diseases are
+Gerstmann–Straussler–Scheinker disease and fatal
+familial insomnia.
+
+probability The statistical measure of an event’s likelihood.
+
+procambium A primary meristem tissue that differentiates into the vascular bundle and vascular tissues
+(xylem and phloem).
+
+prodrug Any compound that undergoes BIOTRANSFORMATION before exhibiting its pharmacological
+effects. Prodrugs can thus be viewed as DRUGs containing specialized nontoxic protective groups used in a
+transient manner to alter or to eliminate undesirable
+properties in the parent molecule.
+See also DOUBLE PRODRUG.
+
+the absence of a membrane-bound nucleus.
+See also EUKARYOTES.
+
+promoter The DNA region, usually upstream from
+the coding SEQUENCE of a GENE or OPERON, that binds
+and directs RNA polymerase to the correct transcriptional start site and thus permits TRANSCRIPTION at a
+specific initiation site. (In catalysis, a promoter is used
+differently: a cocatalyst usually present in much smaller
+amounts than the catalyst.)
+
+prophage A phage (bacteriophage, a virus that
+infects bacteria) chromosome that has been inserted
+on a specific part of the DNA chromosome of a
+bacterium.
+
+Comparison of Prokaryotic and Eukaryotic Cells
+
+Occurrence
+Average diameter
+Nuclear material
+
+DNA
+
+Nucleolus
+Cell division
+Cytoplasmic
+streaming
+Vacuoles
+Plastids
+Ribosomes
+Endoplasmic
+reticulum
+Golgi apparatus
+
+Prokaryotic
+bacteria
+1µm
+not separated
+from cytoplasm
+by membrane
+circular and
+forming only one
+linkage group
+amitotic
+
+Eukaryotic
+animals, plants, and
+fungi
+20µm
+bounded by nuclear
+membrane
+
+-
+
+linear and divided into
+a number of chromosomes
++
+usually by mitosis or
+meiosis
++
+
+smaller (70S)
+-
+
++
++
+larger (80S)
++
+
+-
+
++
+
++ indicates presence; - indicates absence
+
+276
+
+prophase
+
+prophase During prophase, the chromosomes are
+identical chromatids that are connected at the center by
+a centromere (x-shaped). The mitotic spindle, which is
+used to maneuver the chromosomes about the cell, is
+formed from excess parts of cytoskeleton and initially
+set up outside the nucleus.
+The cell’s centrioles are then duplicated to form
+two pairs of centrioles, with each pair becoming a part
+of the mitotic center forming the focus for the aster, an
+array of microtubules. The two asters lie side by side
+and close to the nuclear envelope while near the end of
+prophase; the asters then pull apart and the spindle is
+formed.
+
+prophylaxis Measures taken (treatment, drugs) to
+prevent the onset of a particular disease (primary prophylaxis) or recurrent symptoms in an existing infection that have been brought under control (secondary
+prophylaxis, maintenance therapy). Preventive treatment. Treatment intended to preserve health and prevent the occurrence or recurrence of a disease. Taking a
+drug to prevent yourself from getting an illness.
+Chemoprophylaxis is prevention of disease by chemical
+means.
+
+organ that detects the relative position about body
+positions and movement.
+
+Breaking down unneeded proteins is accomplished by the
+orderly action of several multiprotein complexes. At the heart
+of this process is a multiprotein complex called the proteasome.
+These machines of destruction consist of a tunnellike core with
+a cap at either or both ends. The core is formed by four stacked
+rings surrounding a central channel that acts as a degradation
+chamber. The caps recognize and bind to proteins targeted by
+the cell for destruction, then use chemical energy to unfold the
+proteins and inject them into the central core, where they are
+broken into pieces. This is a fundamental kind of machine that
+has been highly conserved during evolution. Some form of it
+is found in organisms ranging from simple bacteria to humans.
+(Courtesy of U.S. Department of Energy Genomes to Life program:
+www.DOEGenomesToLife.org)
+
+prostaglandin (PG) A lipid mediator, synthesized by
+the action of the enzyme phospholipase A2, which
+breaks down cell membrane components into arachidonic acid and then into prostaglandin by cyclooxygenase. Highly proinflammatory, bronchospastic, and
+vasodilatory.
+
+have been tagged for elimination by a smaller protein,
+ubiquitin, in a process called ubiquitination. Ubiquitin
+covalently attaches to lysines of the other proteins, tagging them for proteolysis (cleavage of proteins by proteases) within the proteasome.
+
+proprioreceptor Part of the sensory system. A sense
+
+prosthetic group A tightly bound, specific nonpolypeptide unit in a protein that determines and is
+involved in its biological activity.
+See also COFACTOR.
+
+protein A molecule composed of many amino
+acids and with a complex structure. For example,
+immunoglobulin, casein.
+See also AMINO ACID.
+
+proteasome A
+
+protein kinase A kinase is an enzyme that transfers
+
+large, protein-complex protease
+found inside cells that degrades other proteins that
+
+a phosphate group from ATP to some molecule. A pro-
+
+amino acids
+Primary protein structure
+is a sequence of a chain of amino acids
+
+pleated
+sheet
+
+alpha
+helix
+
+pleated
+sheet
+
+Secondary protein structure
+occurs when the sequence of amino acids are
+linked by hydrogen bonds
+
+Tertiary protein structure
+occurs when certain attractions are present
+between alpha helices and pleated sheets
+
+alpha
+helix
+
+Quaternary protein structure
+is a protein consisting of more than one amino
+acid chain
+
+Protein is a large complex molecule made up of one or more chains of amino acids. Proteins perform a wide variety of activities in the
+cell. (Courtesy of Darryl Leja, NHGRI, National Institutes of Health)
+
+278
+
+protein machines
+
+tein kinase phosphorylates a protein, using ATP, and
+the phosphorylation modulates the shape and activity
+of proteins. Protein kinase A and protein kinase C are
+involved in intracellular signal transduction in most
+human cells.
+See also PROTEIN PHOSPHATASE.
+
+Protonephridium consists of a network of two or more
+closed longitudinal branched tubules running the length
+of the body. The tubular system drains into excretory
+ducts that empty into the environment through nephridiopores, small external openings.
+
+proton motive force Energy or force created by the
+protein machines Genomes are “brought to life” by
+being read out or “expressed” according to a complex
+set of directions embedded in the DNA sequence. The
+products of expression are proteins that do essentially
+all the work of the cell: they build cellular structures,
+digest nutrients, execute other metabolic functions, and
+mediate much of the information flow within a cell and
+among cellular communities. To accomplish these
+tasks, proteins typically work together with other proteins or nucleic acids as multicomponent “molecular
+machines,” structures that fit together and function in
+highly specific, lock-and-key ways.
+
+transfer of protons (hydrogen ions) on one side only of a
+cell membrane and across the membrane during chemiosmosis; an electrochemical gradient that has potential
+energy. This force can be channeled to operate rotating
+flagella, generate ATP, and other needed activities.
+
+proton pump Proton pumps are a type of active
+transport that use the energy of ATP hydrolysis to force
+the transport of protons out of the cell, thus creating a
+membrane potential.
+
+proto-oncogene A normal gene that can become an
+protein phosphatase (phosphoprotein phosphatase)
+An enzyme that removes a phosphate group from a
+protein by the use of hydrolysis; opposite effect of a
+PROTEIN KINASE.
+
+active oncogene, one that is capable of causing cells to
+change into cancer cells, by mutation or insertion of
+viral DNA.
+
+protoplasm The living material within cells.
+proteoglycan A type of glycoprotein with high carbohydrate content; component in the extracellular
+matrix of animal cells. Composed of one or more glycosaminoglycans, long polysaccharide chains covalently linked to protein cores.
+
+protoplast
+
+protoderm One of the three primary meristem tis-
+
+protoporphyrin IX The PORPHYRIN LIGAND of HEME
+
+sues differentiated from the apical meristem; the outermost tissue. The protoderm differentiates into the
+plant’s epidermis of the roots and shoots.
+
+proton An atomic particle found in the nuclei of
+atoms along with a neutron, but the proton has a positive electric charge.
+
+b. Heme b is a Fe(II) porphyrin complex readily isolated
+from the hemoglobin of beef blood, but it is also found
+in other proteins, including other HEMOGLOBINs, MYOGLOBINs, CYTOCHROME P-450, CATALASEs, PEROXIDASEs, as well as b type CYTOCHROMEs. Protoporphyrin IX
+contains four methyl groups in positions 2, 7, 12, and
+18, two vinyl groups in positions 3 and 8, and two propionic acid groups in positions 13 and 17.
+
+protonephridium An example of primitive kidneys for
+osmoregulation and excretion among platyhelminthes.
+
+protostome Any of the group of coelomates, such as
+annelids, mollusks, and arthropods, whose embryonic
+
+Any cell from which the outer cell wall
+or membrane has been removed, leaving only the cell
+contents.
+
+pseudopodium
+
+279
+
+blastopore becomes a mouth and who have spiral and
+determinate cleavage.
+
+protozoan
+
+The simplest forms of animal life, consisting of aquatic single cells or colonies of single cells,
+such as amoeba and paramecium. The “protists”
+ingest food and live in both fresh and marine waters as
+well as inside animals, and most are motile. Estimates
+of the number of species of protozoa are between
+12,000 to 19,000 species. Many protozoans are
+known to cause human disease, such as Giardia lamblia, a flagellated organism that can infect via water or
+be contracted via contaminated foods. It causes giardiasis, the most frequent cause of nonbacterial diarrhea in North America. Cryptosporidium parvum has
+a strong association between cases of cryptosporidiosis
+and immunodeficient individuals (such as those with
+AIDS). Cyclospora cayetanensis infection results in a
+disease with nonspecific symptoms: usually one day of
+malaise, low fever, diarrhea, fatigue, vomiting, and
+weight loss. Cryptosporidium parvum causes intestinal, tracheal, or pulmonary cryptosporidiosis. Acanthamoeba spp., Naegleria fowleri, and other amoebae
+are responsible for primary amoebic meningoencephalitis (PAM). Naegleria fowleri is associated with
+granulomatious amoebic encephalitis (GAE), acanthamoebic keratitis, and acanthamoebic uveitis. Entamoeba histolytica causes amoebiasis (or amebiasis),
+resulting in various gastrointestinal upsets, including
+colitis and diarrhea. In more severe cases, the gastrointestinal tract hemorrhages, resulting in dysentery.
+
+The Vorticella is a protist (protozoan) and belongs to the phyllum
+Ciliophora. A protist that turns as it moves. (Courtesy of Hideki
+Horikami)
+
+Other protozoans such as Naegleria fowleri cause
+meningitis; Trypanosoma cruzi causes African sleeping
+sickness and Chagas disease; and Plasmodium spp.
+causes malaria.
+
+provirus Term given to a retrovirus DNA when it is
+integrated into the infected host cell genome. It can
+remain inactive for periods of time and can be passed
+to each of the infected cell’s daughter cells.
+
+proximate
+
+causation Explains how organisms
+respond to their immediate environment (through
+behavior, physiology, and other methods) and the
+mechanics of those responses.
+
+pseudocoelomate Any invertebrate whose body cavity is not completely lined with mesoderm. The embryonic blastocoel persists as a body cavity and is not
+lined with mesodermal peritoneum (the lining of the
+coelom); therefore it is called a pseudocoel (“false cavity”). Examples include nematodes, rotifers, acanthocephalans, kinorhynchs, and nematomorphs.
+
+Amoebas are protozoans, which are the simplest form of animal
+life. Photo of Amoeba proteus. (Courtesy of Hideki Horikami)
+
+pseudopodium A dynamic protruding structure of
+the plasma membrane used by amoeboid-type cells
+used for locomotion and phagocytosis.
+
+280
+
+pterin
+
+pterin 2-amino-4-hydroxypteridine.
+See also MOLYBDOPTERIN.
+
+punctuated equilibrium A part of evolutionary
+theory that states that evolution works by alternating
+periods of spurts of rapid change followed by long
+periods of stasis.
+
+pupa The stage preceding the adult in a holometabolous insect, for example, the stage in a butterfly or
+moth when it is encased in a chrysalis and undergoing
+metamorphosis.
+
+Q
+quadruped An animal that moves using four-footed
+
+the growth and movement of Northern Hemisphere
+continental glaciers and the Ice Age.
+See also GEOLOGICAL TIME.
+
+locomotion; moves using all four limbs.
+
+quantitative character (polygenic character; polygenic
+inheritance) An inherited character or feature in a
+population whose phenotypes have continuous variation, such as height or weight, and whose distribution
+follows small discreet steps and can be numerically
+measured or evaluated; expressed often from one
+extreme to another. The effects are due to both environment and the additive effect of two or more genes.
+
+quaternary structure There are four levels of structure found in polypeptides and proteins. The first or
+primary structure of a polypeptide or protein determines its secondary, tertiary, and quaternary structures.
+The primary structure is the amino acid sequence. This
+is followed by the secondary structure, how the amino
+acids adjacent to each other are organized in the structure. The tertiary or third structure is the folded threedimensional protein structure that allows it to perform
+its role, and the fourth or quaternary structure is the
+total protein structure that is made when all the subunits are in place. Quaternary structure is used to
+describe proteins composed of multiple subunits or multiple polypeptide molecules, each called a monomer. The
+arrangement of the monomers in the three-dimensional
+protein is the quaternary structure. A considerable
+range of quaternary structure is found in proteins.
+
+quantum evolution A rapid increase in the rate of
+evolution over a short period of time.
+
+quarantine A way to control or prevent importing,
+exporting, or transporting of plants, animals, agricultural products, and other items that may be able to
+spread disease or become a pest.
+
+quasisocial Refers to a situation where members of
+
+queen A member of the reproductive caste in semisocial or eusocial insect species.
+
+the same generation share a nest and care for the
+brood.
+
+queenright A colony that contains a functional
+queen. A monogynous colony in which one morphologically different female ant is the only reproducer.
+
+Quaternary period The most recent geologic period
+of the Cenozoic era. It began 2 million years ago with
+281
+
+282
+
+queen substance
+
+queen substance A pheromone secreted by queen
+bees and given to worker bees that controls them from
+producing more queens.
+
+quiescent center A region of cells behind the root cap
+that contains a population of mitotically inactive cells;
+precedes the organization of a root meristem and contains high levels of the enzyme ascorbic acid oxidase,
+
+which may suggest a mechanism that links gene expression with patterning. It is the region in the apical meristem that has little activity, and cells rarely divide or do so
+very slowly. However, cells can be encouraged to divide
+by wounding of the root. The quiescent center (QC) consists of a small group of cells at the tip called the initials.
+It is the initials that divide very slowly and create the quiescent center. Cells around the QC divide rapidly and
+form the majority of the cells of the root body.
+
+R
+raceme An inflorescence, a flower structure, in
+which stalked flowers are borne in succession along an
+elongate axis, with the youngest at the top and oldest
+at the base.
+
+(infrared, visible light, ultraviolet, electromagnetic) or
+ionizing (alpha, beta, gamma, and X rays). Ionizing
+radiation can have severe effects on human health, but
+it is also used in medical diagnostic equipment and
+can be used to provide a host of other economic
+benefits from electrical power generation to smoke
+detectors.
+
+racemic Pertaining to a racemate, an equimolar mixture of a pair of ENANTIOMERs. It does not exhibit optical activity.
+
+radical A molecular entity possessing one or more
+unpaired electrons, formerly often called “free radical.”
+A radical can be charged positively (radical cation) or
+negatively (radical anion). Paramagnetic metal ions are
+not normally regarded as radicals.
+
+radial cleavage A form of embryonic development
+where cleavage planes are either parallel or perpendicular to the vertical axis of the embryo. Found in
+deuterostomes, which include echinoderms and chordates.
+
+radicle An embryonic plant root.
+radial symmetry A body shape characterized by
+radioactive isotope An isotope is an element with a
+different amount of neutrons than protons. Isotopes
+are unstable and spin off energy and particles. There
+are radioactive and nonradioactive isotopes, and some
+elements have both, such as carbon. Each radioactive
+isotope has its own unique half-life, which is the time it
+takes for half of the parent radioactive element to
+decay to a daughter product. Some examples of
+radioactive elements, their stable daughters, and halflives are: potassium 40–argon 40 (1.25 billion years);
+rubidium 87–strontium 87 (48.8 billion years); thorium
+232–lead 208 (14 billion years); uranium 235–lead 207
+
+equal parts that radiate outward from the center like a
+pie. Found in cnidarians and echinoderms.
+
+Radiata The animal phylum that includes cnidarians
+and ctenophores; radially symmetric.
+
+radiation
+
+Released energy that travels through
+space or substances as particles or electromagnetic
+waves and includes visible and ultraviolet light, heat,
+X rays, and cosmic rays. Radiation can be nonionizing
+283
+
+284
+
+radiocarbon dating
+
+(704 million years); uranium 238–lead 206 (4.47 billion years); carbon 14-nitrogen 14 (5,730 years).
+See also ELEMENT.
+
+radiocarbon dating
+
+By using radioactive isotopes,
+it is possible to qualitatively measure organic material
+over a period of time. Radioactive decay transforms
+an atom of the parent isotope to an atom of a different element (the daughter isotope) and ultimately
+leads to the formation of stable nuclei from the unstable nuclei. Archeologists and other scientists use
+radioactive carbon to date organic remains. The
+radioactive isotope of carbon, known as carbon-14, is
+produced in the upper atmosphere and absorbed in a
+known proportion by all plants and animals. Once the
+organism dies, the carbon-14 in it begins to decay at a
+steady, known rate. Measuring the amount of radiocarbon remaining in an organic sample provides an
+estimate of its age. The approximate half-life of carbon 14 is 5,730 plus or minus 30 years and is good
+for dating up to about 23,000 years. The carbon-14
+method was developed by the American physicist
+Willard F. Libby in 1947.
+
+radiometric dating The use of radioactive isotopes
+and their half-lives to give absolute dates to rock formations, artifacts, and fossils. Radioactive elements
+tend to concentrate in human-made artifacts, igneous
+rocks, the continental crust, and so the technique is not
+very useful for sedimentary rocks, although in some
+cases, when certain elements are found, it is possible to
+date them using this technique. Other radiometric dating techniques used are:
+Electron Dating Spin Resonance
+Electrons become trapped in the crystal lattice of minerals from adjacent radioactive material and alter the
+magnetic field of the mineral at a known rate. This
+nondestructive technique is used for dating bone and
+shell, since exposure to magnetic fields does not
+destroy the material (e.g., carbonates [calcium] in limestone, coral, egg shells, and teeth).
+Fission Track Dating
+This technique is used for dating glassy material like
+obsidian or any artifacts that contain uranium-bear-
+
+ing material, such as natural or human-made glass,
+ceramics, or stones that were used in hearths for food
+preparation. Narrow fission tracks from the release
+of high-energy charged alpha particles burn into the
+material as a result of the decay of uranium 238 to
+lead 206 (half-life of 4.47 billion years) or induced by
+the irradiation of uranium 235 to lead 207 (half-life
+of 704 million years). The number of tracks is proportional to the time since the material cooled from
+its original molten condition, i.e., fission tracks are
+created at a constant rate throughout time, so it is
+possible to determine the amount of time that has
+passed since the track accumulation began from the
+number of tracks present. This technique is good for
+dates from 20 million to 1 billion years ago. U-238
+fission track techniques are from spontaneous fission,
+and induced-fission tracking from U-235 is a technique involving controlled irradiation of the artifact
+with thermal neutrons of U-235. Both techniques give
+a thermal age for the material in question. The spontaneous fission of uranium-238 was first discovered
+by the Russian scientists K. A. Petrzhak and G. N.
+Flerov in 1940.
+Potassium-Argon Dating
+This method has been used to date rocks as old as
+4 billion years and is a popular dating technique for
+archeological material. Potassium-40, with a half-life
+of 1.3 billion years in volcanic rock, decays into
+argon-40 and calcium-40 at a known rate. Dates are
+determined by measuring the amount of argon-40
+in a sample. Argon-40 and argon-39 ratios can
+also be used for dating in the same way. Potassiumargon dating is accurate from 4.3 billion years (the
+age of the Earth) to about 100,000 years before the
+present.
+Radiocarbon Dating See RADIOCARBON DATING.
+Thermoluminescence Dating
+A technique used for dating ceramics, bricks, sediment
+layers, burnt flint, lava, and even cave structures like
+stalactites and stalagmites. It is based on the fact that
+some materials, when heated, give off a flash of light.
+The intensity of the light is used to date the specimen
+and is proportional to the quantity of radiation it has
+been exposed to and the time span since it was
+heated. Similar to the electron spin resonance (ESR)
+
+rash
+technique. Good for dates between 10,000 and
+230,000 years.
+
+radionuclide A
+
+radioactive nuclide. The term
+nuclide implies an atom of specified atomic number
+and mass number. In the study of biochemical processes, radioactive isotopes are used for labeling compounds that subsequently are used to investigate
+various aspects of the reactivity or METABOLISM of proteins, carbohydrates, and lipids or as sources of radiation in IMAGING. The fate of the radionuclide in
+reactive products or metabolites is determined by following (counting) the emitted radiation. Prominent
+among the radionuclides used in biochemical research
+are : 3H, 14C, 32P, 35Ca, 99mTc, 125I, and 131I.
+
+ragweed (Ambrosia) Ragweed refers to the group of
+approximately 15 species of weed plants, belonging to
+the Compositae family. Most ragweed species are
+native to North America, although they are also found
+in eastern Europe and the French Rhône valley. The
+ragweeds are annuals characterized by their rough,
+hairy stems and mostly lobed or divided leaves. The
+ragweed flowers are greenish and inconspicuously concealed in small heads on the leaves.
+The ragweed species, whose copious pollen is the
+main cause of seasonal allergic rhinitis (hayfever) in
+eastern and middle North America, are the common
+ragweed (A. artemisiifolia) and the great, or giant, ragweed (A. trifida). The common ragweed grows to
+about 1 meter (3.5 feet), is common all across North
+America, and is also commonly referred to as Roman
+wormwood, hogweed, hogbrake, or bitterweed. The
+giant ragweed, meanwhile, can reach anywhere up to 5
+meters (17 feet) in height and is native from Quebec to
+British Columbia in Canada and southward to Florida,
+Arkansas, and California in the United States. Due to
+the fact that ragweeds are annuals, they can be eradicated simply by being mowed before they release their
+pollen in late summer.
+
+rain forest An evergreen forest of the tropics distinguished by a continuous, closed canopy of leafy trees of
+variable height and diverse flora and fauna, with an
+average rainfall of about 100 inches per year. Rain
+
+285
+
+forests play an important role in the global environment, and destruction of tropical rain forests reduces
+the amount of carbon dioxide absorbed, causing
+increases in levels of carbon dioxide and other atmospheric gases. Cutting and burning of tropical forests
+contributes about 20 percent of the carbon dioxide
+added to the atmosphere each year. Rain forest destruction also means the loss of a wide spectrum of flora
+and fauna.
+
+rash (dermatitis) An inflammation of the upper layers of the skin, causing rash, blisters, scabbing, redness,
+and swelling. There are many different types of dermatitis, including: acrodermatitis, allergic contact dermatitis, atopic dermatitis, contact dermatitis, diaper
+rash (diaper dermatitis), exfoliative dermatitis, herpetiformis dermatitis, irritant dermatitis, occupational dermatitis, perioral dermatitis, photoallergic dermatitis,
+phototoxic dermatitis, seborrheic dermatitis, and toxicodendron dermatitis.
+Contact Dermatitis (allergic contact dermatitis, contact eczema, irritant contact dermatitis)
+Contact dermatitis is a reaction that occurs when skin
+comes in contact with certain substances. There are
+two mechanisms by which substances can cause skin
+inflammation: irritation (irritant contact dermatitis) or
+allergic reaction (allergic contact dermatitis). Common
+irritants include soap, detergents, acids, alkalis, and
+organic solvents (as are present in nail polish remover).
+Contact dermatitis is most often seen around the hands
+or areas that touched or were exposed to the
+irritant/allergen. Contact dermatitis of the feet also
+exists, but it differs in that it is due to the warm, moist
+conditions in the shoes and socks.
+An allergic reaction does not generally occur the
+first time one is exposed to a particular substance, but
+it can on subsequent exposures, which can cause dermatitis in 4 to 24 hours.
+Treatment includes removal or avoidance of the
+substance causing the irritation, and cleansing the
+area with water and mild soap (to avoid infection). A
+recent recommendation for mild cases is to use a manganese sulfate solution to reduce the itching. Antihistamines are generally not very helpful. The most
+common treatment for severe contact dermatitis is
+with corticosteroid tablets, ointments, or creams,
+
+286
+
+rate-controlling step
+
+which diminish the immune attack and the resulting
+inflammation.
+Toxicodendron Dermatitis
+When people get urushiol—the oil present in poison
+ivy, poison oak, and poison sumac—on their skin, it
+causes another form of allergic contact dermatitis (see
+above). This is a T-cell-mediated immune response, also
+called delayed hypersensitivity, in which the body’s
+immune system recognizes as foreign and attacks the
+complex of urushiol derivatives with skin proteins. The
+irony is that urushiol, in the absence of the immune
+attack, would be harmless.
+Atopic Dermatitis
+Atopic dermatitis is a chronic, itchy inflammation of
+the upper layers of the skin. Often develops in people
+who have hay fever or asthma or who have family
+members with these conditions. Most commonly displayed during infanthood, usually disappearing by the
+age of three or four. Recent medical studies suggest that
+Staphylococcus aureus (a bacteria) contributes to exacerbation of atopic dermatitis.
+Treatment is similar to that of contact dermatitis.
+Seborrheic Dermatitis
+An inflammation of the upper layers of the skin where
+scales appear on the scalp, face, and sometimes in other
+areas. Usually more common in cold weather and often
+runs in families.
+Stasis Dermatitis
+A chronic redness, scaling, warmth, and swelling on
+the lower legs. Often results in dark brown skin due to
+a pooling of blood and fluid under the skin, thus usually displayed by those with varicose veins and edema.
+
+rate-controlling step (rate-determining step; ratelimiting step) A rate-controlling step in a reaction
+occurring by a composite mechanism is an elementary
+reaction, the rate constant for which exerts a dominant
+effect—stronger than that of any other rate constant—
+on the overall rate.
+
+Réaumur, René-Antoine Ferchault de (1683–1757)
+French Philosopher, Naturalist René Réaumur was
+
+born in La Rochelle, France, in 1683. After studying
+mathematics in Bourges he moved to Paris in 1703 at
+age 20 and under the eye of a relative. Like most scientists of the time, he made contributions in a number of
+areas, including meteorology. His work in mathematics
+allowed him entrance to the Academy of Sciences in
+1708. Two years later, he was put in charge of compiling a description of the industrial and natural resources
+in France, and as a result he developed a broad-based
+view of the sciences. It also inspired him to invention,
+which led him into the annals of weather and climate
+and, ultimately, the invention of a thermometer and
+temperature scale.
+In 1713 Réaumur made spun-glass fibers that were
+made of the same material as today’s building blocks of
+Ethernet networking and fiber-optic cable. A few years
+later, in 1719, after observing wasps building nests, he
+suggested that paper could be made from wood in
+response to a critical shortage of papermaking materials
+(rags) at the time. He also was impressed by the geometrical perfection of the beehive’s hexagonal cells and proposed that they be used as a unit of measurement.
+He turned his interests from industrial resources
+such as steel to temperature, and in 1730 he presented to
+the Paris Academy his study “A Guide for the Production of Thermometers with Comparable Scales.” He
+wanted to improve the reliability of thermometers based
+on the work of Guillaume Amontons, though he appears
+not to be familiar with Fahrenheit’s earlier work.
+His thermometer of 1731 used a mixture of alcohol (wine) and water instead of mercury, perhaps creating the first alcohol thermometer, and it was calibrated
+with a scale he created called the Réaumur scale. This
+scale had 0° for freezing and 80° for boiling points of
+water. The scale is no longer used today. However,
+most of Europe, with the exception of the British Isles
+and Scandinavia, adopted his thermometer and scale.
+Unfortunately, his errors in the way he fixed his
+points were criticized by many in the scientific community at the time, and even with modifications in the scale,
+instrument makers favored making mercury-based thermometers. Réaumur’s scale, however, lasted over a century, and in some places well into the late 20th century.
+Between 1734 and 1742, Réaumur wrote six volumes of Mémoires pour servir à l’histoire des insectes
+(Memoirs serving as a natural history of insects).
+Although unfinished, this work was an important contribution to entomology. He also noticed that crayfish
+
+reciprocal altruism
+have the ability to regenerate lost limbs and demonstrated that corals were animals, not plants. In 1735 he
+introduced the concept of growing degree-days, later
+known as Réaumur’s thermal constant of phenology.
+This idea led to the heat-unit system used today to
+study plant-temperature relationships.
+In 1737 Réaumur became an honorary member of
+the Russian Academy of Sciences, and the following
+year he became a fellow of the Royal Society.
+After studying the chemical composition of Chinese porcelain, in 1740 he formulated his own Réaumur porcelain. In 1750 while investigating the animal
+world, he designed an egg incubator. Two years later, in
+1752, he discovered that digestion is a chemical process
+by isolating gastric juice and studied its role in food
+digestion by studying hawks and dogs.
+Réaumur died in La Bermondière on October 18,
+1757, and bequeathed to the Academy of Science his
+cabinet of natural history with his collections of minerals and plants.
+
+recapitulation The repetition of stages of evolution
+in the stages of development in the individual organism
+(ONTOGENY). The history of the individual development of an organism.
+
+287
+
+ands that can be ingested include toxins and lectins,
+viruses, and serum transport proteins and antibodies. A
+receptor, a specific binding protein such as clathrin, on
+the plasma membrane of the target tissue will specifically bind to ligands on the outside of the cell. An
+endocytotic process results, i.e., the cell folds inward
+with a portion of the plasma membrane, and the resulting clathrin-coated pit is pinched off to form a membrane-enclosed bubble or vesicle, called an endosome.
+After entering the cytoplasm, the endocytotic vesicle
+loses its clathrin coat, and the ligand (multiple ligands
+can enter the cell in the same coated pit) is ingested.
+The receptor can be recycled to the surface by vesicles
+that bud from the endosome targeting the plasma membrane. After these recycling vesicles fuse with the plasma membrane, the receptor is returned to the cell
+surface for binding and activity once more.
+
+receptor potential (end-plate potential) A change in
+a neuron’s membrane potential (a change in voltage
+across the receptor membrane) caused by redistribution
+of ions responding to the strength of the stimulus. If
+the potential is high enough, an action potential will be
+fired in an afferent neuron. The more action potentials
+fired, the more neurotransmitters released, and stronger
+the signals reaching the brain.
+
+receptor A molecule or a polymeric structure in or
+
+the geometric and/or electronic features of a binding
+site when insufficient structural data for this RECEPTOR
+or ENZYME are available. Generally the active-site cavity is defined by comparing the superposition of active
+molecules with that of inactive molecules.
+
+recessive allele An allele that is not expressed
+phenotypically in a heterozygote due to the presence
+of a dominant or masking allele. However, it will be
+expressed in a specific phenotype when a counterpart
+recessive gene is present. However, often when individuals inherit two mutant copies of a gene on one of
+the autosomes, they suffer from autosomal recessive
+disorders. Examples like hemophilia occur where
+the recessive gene associated with it lies on part of the
+X chromosome (X-linked recessive disorder). Most
+genetic mutations produce recessive alleles.
+
+receptor-mediated endocytosis Cells use RECEPTOR-
+
+recessive disorder A disorder associated with a
+
+mediated endocytosis—a method where specific
+molecules are ingested into the cell—for ingestion of
+nutrients, hormones, and growth factors. The specificity results from a receptor-LIGAND (a molecule or ion
+that can bind another molecule) interaction. Other lig-
+
+recessive allele.
+
+on a cell that specifically recognizes and binds a compound acting as a molecular messenger (neurotransmitter, HORMONE, lymphokine, lectin, DRUG, etc.).
+
+receptor mapping The technique used to describe
+
+reciprocal altruism
+
+The belief that if one acts
+kindly toward another unrelated individual, that
+
+288
+
+recognition species concept
+
+recombinant An individual where the genotype is
+produced by the nonparental arrangement of alleles
+that results from independent assortment or crossing
+over (recombination); the phenotype individual is different from the parents; also, a term describing a new
+combination of genes that form DNA.
+
+recombinant DNA Altered DNA that has been
+joined, mostly by in vitro means, by genetic material
+from two different sources.
+
+recombinant DNA technology Refers to the modern techniques of gene cloning.
+
+redox potential
+
+A recessive allele is expressed phenotypically only in offspring
+who have received two copies of the recessive gene, one from
+each parent. (Courtesy of Darryl Leja, NHGRI, National Institutes
+of Health)
+
+Any oxidation–reduction (redox)
+reaction can be divided into two half reactions: one in
+which a chemical species undergoes oxidation, and
+one in which another chemical species undergoes
+reduction. If a half-reaction is written as a reduction,
+the driving force is the reduction potential. If the halfreaction is written as oxidation, the driving force is
+the oxidation potential related to the reduction potential by a sign change. So the redox potential is the
+reduction/oxidation potential of a compound measured under standard conditions against a standard
+reference half-cell. In biological systems, the standard
+redox potential is defined at pH = 7.0 versus the
+hydrogen electrode and partial pressure of hydrogen =
+1 bar.
+See also ELECTRODE POTENTIAL.
+
+redox reaction An abbreviated term for an oxidationindividual will be inclined to perform the same act
+back or to another individual. The individual giving
+does not necessarily expect anything back, only that
+the kindly act will be repeated and benefit society as a
+whole.
+
+recognition species concept A concept of species as
+a set of individuals that recognize each other as potential mates; having a common or shared system of mate
+recognition, i.e., courtship displays, that ensures mating with members of the same population.
+
+reduction reaction; a reaction that has both reduction
+(electrons are gained) and oxidation (electrons are lost)
+occurring; one does not occur without the other.
+
+reducing agent The reactant that donates its electrons and in turn becomes oxidized when another
+substance is reduced.
+See also OXIDATION; REDOX REACTION; REDUCTION.
+
+reductase See OXIDOREDUCTASE.
+
+relative fitness
+
+reduction The part of a redox reaction where the
+reactant has a net gain of electrons and in which a different reactant must oxidize (lose electrons).
+See also OXIDATION.
+
+reductive elimination The reverse of OXIDATIVE
+ADDITION.
+
+reductive speciation Complete fusion of two previously independent evolutionary species—a hybridization/intergradation phenomenon.
+
+reflex
+
+An active response to a stimulus that is usually involuntary and reproducible; many types exist
+from simple to complex. A common example is the
+kick response when a doctor hits a knee with a small
+hammer.
+
+refractory period At the end of the action potential,
+the absolute refractory period (ARP) is the interval
+immediately following the discharge of a nerve impulse
+(action potential) during which the cell cannot be
+induced to fire again. A relative refractory period is the
+time following the ARP where a neuron can be induced
+to discharge again but only if there is a more intense
+stimulus than normal.
+
+regulation Refers to control of activity of an
+ENZYME (system) or GENE EXPRESSION.
+
+289
+
+Brockmann. He was educated at a boarding school at
+Jena after his family moved to Zurich in 1906 (where
+he was naturalized). He had a private tutor and then
+attended the Oberrealschule (technical school of junior
+college grade) and the Eidgenössische Technische
+Hochschule (E.T.H.) (state technical college).
+In 1916 he began to study chemistry at the E.T.H.
+at Zurich and graduated in 1920. In 1922 he began
+research on the composition of the flavoring substances
+in roasted coffee, a project that lasted for nine years.
+In 1931 he turned to other scientific research, and
+by 1938 he was professor in pharmaceutical chemistry
+and director of the pharmaceutical institute in the University of Basel. From 1946 to 1967 he was professor
+of organic chemistry at the University of Basel.
+In 1933 he synthesized vitamin C (ascorbic acid)
+and worked on plant glycosides. From 1953 to 1954
+he worked with several other scientists and was the
+first to isolate and explain the constitution of aldosterone, a hormone of the adrenal cortex. He also collaborated with E. C. KENDALL and P. S. HENCH in
+their work on the hormones of the adrenal cortex. For
+this work, Reichstein, Kendall, and Hench were jointly awarded the Nobel Prize in physiology or medicine
+in 1950.
+After 1967 he worked on the study of ferns and
+published many papers on the subject. He died on
+August 1, 1996, in Basel.
+
+relapsing fever A tropical disease associated with
+some 20 species of the bacteria genus Borrelia that is
+transmitted to humans by two vectors, soft ticks
+(Ornithodoros or Argas) or, in the case of Borrelia
+recurrentis, by lice. Louse-borne relapsing fever is more
+severe than the tick-borne variety.
+
+regulative development (indeterminate development)
+A development pattern in which cell fates are not determined until late in development; depends on interactions with neighboring cells. For example, in mice
+gastrulation, if the majority of embryonic cells are
+destroyed, a normal mouse can still develop from the
+remainder.
+
+Reichstein, Tadeus (1897–1996) Swiss Chemist
+Tadeus Reichstein was born on July 20, 1897, at Wloclawek, Poland, to Isidor Reichstein and Gastava
+
+relative configuration The CONFIGURATION of any
+stereogenic (asymmetric) center with respect to any
+other stereogenic center contained within the same
+molecular entity. A stereogenic unit is a grouping within a molecular entity that can be considered a focus of
+STEREOISOMERism.
+
+relative fitness One genotype contributes to the next
+generation. If the population is stable, i.e., neither
+
+290
+
+relaxation
+
+increasing nor decreasing, then the genotype with a relative fitness of more than one will increase in frequency, whereas if the genotype has a relative fitness of less
+than one, it will decrease.
+
+relaxation If a system is disturbed from its state of
+equilibrium, it returns to that state, and the process is
+referred to as relaxation.
+
+releaser A signal stimulus that functions as a communication signal between individuals of the same
+species and initiates a fixed action pattern (FAP), a
+stereotyped species-to-species behavior.
+
+reniform Kidney shaped, such as a kidney bean.
+
+repetitive DNA Repeated DNA sequences that may
+occur in the thousands of copies in the chromosomes of
+eukaryotes; represents much of the human genome.
+These sequences of variable length can be repeated up
+to 100,000 (middle repetitive) or over 100,000 (highly
+repetitive) copies per genome. Much of the DNA in
+eukaryotes is repetitive.
+
+replication fork The Y-shaped portion of the replicating DNA where new strands are growing.
+
+A closeup of the head of a ribbonsnake, a member of the Reptilia
+class. (Courtesy of Tim McCabe)
+
+late Carboniferous or early Permian periods. Today
+there are about 2,500 species of snakes, 3,000 of
+lizards, 250 of turtles and tortoises, and 21 species of
+crocodilians and distributed worldwide throughout
+temperate and tropical regions.
+
+repressible enzyme An enzyme whose synthesis is
+inhibited or regulated by a regulatory molecule, a specific metabolite.
+
+reservoir host The host, a vertebrate, that harbors a
+particular parasite and acts as a long-term source of
+infection of other vertebrates or vectors.
+
+repressor A protein that prevents gene transcription;
+prevents RNA polymerase from commencing mRNA
+synthesis.
+
+resistance The ability of an organism to resist
+
+Reptilia The class of vertebrate animals that includes
+
+resolving power A property of instruments, like
+
+snakes, turtles, lizards, tuatara, crocodilians, and
+extinct fossil species. Reptiles have scales or modified
+scales, breathe air, are cold blooded, and usually lay
+eggs. The reptiles evolved from amphibians during the
+
+microscopes and telescopes, that distinguish objects
+that are close to each other; the smaller the minimum
+distance at which two objects can be distinguished, the
+greater the resolving power.
+
+microorganisms or toxins produced in disease.
+
+T
+
+A
+
+C
+T
+C
+
+A
+G
+
+A
+
+T
+
+T
+
+A
+
+G
+
+C
+
+C
+
+G
+A
+G
+T
+
+A
+
+A
+
+C
+T
+C
+A
+
+T
+
+T
+
+A
+
+C
+
+T
+
+C
+T
+
+new strand
+
+T
+
+C
+
+A
+G
+
+C
+
+A
+G
+
+A
+
+T
+
+A
+
+T
+
+T
+
+A
+
+T
+
+A
+
+G
+
+C
+
+C
+
+G
+T
+
+A
+
+C
+
+T
+
+A
+
+T
+
+A
+
+G
+
+C
+
+G
+
+C
+
+C
+
+G
+
+C
+
+A
+
+T
+
+A
+
+C
+
+G
+
+G
+A
+
+T
+
+new strand
+
+A
+
+G
+
+T
+C
+T
+
+The process by which the DNA double helix unwinds and makes an exact copy of itself. (Courtesy of Darryl Leja, NHGRI, National
+Institutes of Health)
+
+292
+
+resonance Raman spectroscopy
+
+resonance Raman spectroscopy A spectroscopic
+technique increasingly used in bioinorganic chemistry for
+characterization and assignment of vibrations directly
+connected with a CHROMOPHORE, as well for the assignment of the chromophore. The excitation frequency is
+applied close to the absorption maximum of the chromophore. Particularly useful for deeply colored species.
+
+resource partitioning The process whereby coexisting species living in the same ecosystem each find a separate niche so that resources can be divided up and
+used without having to compete. Often a few dominant
+species are able to exploit most of the resources, and
+the rest divide up the remainder.
+
+impulse (the ACTION POTENTIAL); usually consists of a
+negative charge on the inside of the cell relative to the
+outside. At rest, the cell membrane electrical gradient
+maintains a negative interior charge of –70 mv.
+
+restriction enzyme (restriction endonuclease) A DNA
+cutting protein that recognizes a specific nucleotide
+sequence in a DNA molecule and excises the DNA;
+found in bacteria. Some sites are common and occur
+every several hundred base pairs, while others are less
+common. Bacteria possess several hundred restriction
+enzymes that cut more than 100 different DNA
+sequences. Each restriction enzyme has a single, specific
+recognition sequence and cuts the DNA molecule at a
+specific site. Some restriction enzymes have been used
+in RECOMBINANT DNA TECHNOLOGY.
+
+respiration The process where mitochondria in the
+cells of plants and animals release chemical energy
+from sugar and other organic molecules through chemical oxidation.
+See also KREBS CYCLE.
+
+respiratory system The respiratory system is the
+system by which oxygen, essential for life, is taken
+into the body and the waste product, carbon dioxide,
+is expelled from the body. The respiratory system
+consists of the mouth and nose, airways, and lungs.
+Air enters through the mouth and nose and passes
+down the pharynx (throat) and through the larynx
+(voice box). Air then continues down through the trachea (windpipe), which branches into two bronchi
+(singular: bronchus) to each of the two lungs. The
+inflammation of the bronchus is called bronchitis.
+The bronchi branch many times until becoming much
+smaller airways called “bronchioles.” At the end of
+each bronchiole are tiny air-filled cavities called alveoli. Each alveolus is surrounded by many blood capillaries, which allow oxygen to move into the
+bloodstream and carbon dioxide out. This exchange
+of substances is the primary function of the respiratory system.
+
+restriction fragment-length polymorphisms (RFLPs)
+A polymorphism is a genetic variant that appears in
+about 1 percent of the population, e.g., the human Rh
+factor. An RFLP is a variation between individuals in
+DNA fragment sizes cut by specific restriction
+enzymes. RFLPs usually are caused by mutation at a
+cutting site. The resulting polymorphic sequences in
+RFLPs are used as markers on both physical and
+genetic linkage maps. RFLPs are useful in screening
+human DNA for the presence of potentially deleterious
+genes, e.g., sickle cell anemia, and for DNA fingerprinting in forensic science.
+
+restriction site The specific site on a DNA strand
+where a restriction enzyme cuts DNA.
+
+reticulate Lacelike or netlike in texture, repeating
+intercrossing between lines; divided or marked to form
+a network. In evolution, the lateral transfer, back and
+forth, of genetic information; the complex pattern of
+species origin by hybridization.
+
+retina
+resting potential The state of a neuron’s charge, the
+gradient of electric potential across the membrane,
+when it is in a resting state and ready to receive a nerve
+
+The inner back surface, the posterior portion, of the eye; composed of neural tissue and photoreceptive cells that line the inner eye. The retina
+converts light energy into nerve impulses and sends
+
+Rh blood types
+
+293
+
+colony. QMP is spread throughout the colony by retinue behavior. When worker bees turn toward the
+queen and form a retinue around her, several bees concurrently touch the queen (using their antennae,
+forelegs, or mouthparts) and then proceed through the
+hive passing on the pheromone.
+
+retrovirus An RNA virus that encodes an enzyme
+called REVERSE TRANSCRIPTASE to convert into DNA
+when inserted into a host’s cell DNA, thereby reproducing the virus. HIV viruses are retroviruses, and they
+also are a class of cancer-causing viruses. Retro is short
+for REverse TRanscriptase Onko.
+The retina converts light energy into nerve impulses and sends
+them to the optic nerve by using a set of nerve cells.

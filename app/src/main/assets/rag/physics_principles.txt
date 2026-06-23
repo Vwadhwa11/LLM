@@ -1,0 +1,49 @@
+Física — Princípios Fundamentais (notas de referência)
+
+Mecânica — Leis de Newton:
+Primeira lei (inércia): um corpo permanece em repouso ou em movimento retilíneo uniforme, a menos que uma força resultante atue sobre ele.
+Segunda lei: a força resultante sobre um corpo é igual ao produto da massa pela aceleração. Fórmula: F = m × a (força em newtons, massa em kg, aceleração em m/s²).
+Terceira lei (ação e reação): para toda ação existe uma reação de mesma intensidade, mesma direção e sentido oposto.
+
+Velocidade e aceleração:
+Velocidade média: v = Δs / Δt (deslocamento dividido pelo tempo).
+Aceleração média: a = Δv / Δt (variação da velocidade dividida pelo tempo).
+Movimento uniforme (MU): velocidade constante, aceleração zero.
+Movimento uniformemente variado (MUV): aceleração constante. Equação de Torricelli: v² = v₀² + 2aΔs.
+
+Gravitação:
+Na superfície da Terra, a aceleração da gravidade é aproximadamente g = 9,8 m/s² (muitas vezes arredondada para 10 m/s² em exercícios escolares).
+Peso: P = m × g (peso em newtons, massa em kg).
+
+Trabalho, energia e potência:
+Trabalho: W = F × d × cos(θ) (força vezes deslocamento vezes cosseno do ângulo entre força e deslocamento). Unidade: joule (J).
+Energia cinética: Ec = ½ m v².
+Energia potencial gravitacional (perto da Terra): Ep = m g h.
+Potência: P = W / Δt (trabalho dividido pelo tempo). Unidade: watt (W).
+Conservação de energia mecânica (sem atrito): Ec + Ep = constante.
+
+Eletricidade — Lei de Ohm:
+A tensão (U) entre dois pontos de um condutor é proporcional à corrente elétrica (I): U = R × I.
+R é a resistência elétrica, medida em ohms (Ω). Corrente em amperes (A), tensão em volts (V).
+Potência elétrica: P = U × I.
+
+Pressão e densidade:
+Densidade: ρ = m / V (massa dividida pelo volume). Unidade comum: kg/m³ ou g/cm³.
+Pressão: p = F / A (força perpendicular dividida pela área). Unidade: pascal (Pa). 1 atm ≈ 101 325 Pa.
+
+Ondas e som:
+Frequência (f): número de oscilações por segundo, em hertz (Hz).
+Comprimento de onda (λ): distância entre duas cristas consecutivas.
+Velocidade da onda: v = λ × f.
+Som precisa de um meio material (ar, água, sólidos) para se propagar; não se propaga no vácuo.
+
+Luz e óptica:
+A luz se propaga em linha reta em meios homogêneos.
+Reflexão: ângulo de incidência igual ao ângulo de reflexão.
+Refração: mudança de direção da luz ao passar de um meio para outro.
+A velocidade da luz no vácuo é c ≈ 3 × 10⁸ m/s.
+
+Termologia básica:
+Calor é transferência de energia térmica entre corpos em temperaturas diferentes.
+Temperatura mede o grau de agitação das partículas. Escala Celsius: 0 °C é o ponto de fusão da água, 100 °C é o ponto de ebulição da água ao nível do mar.
+Dilatação térmica: a maioria dos sólidos e líquidos expande-se ao aquecer e contrai-se ao resfriar.

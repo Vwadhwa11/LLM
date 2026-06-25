@@ -1,4 +1,4 @@
-package com.magic.useLLm.ui
+package com.magic.useLLm.presentation.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -37,8 +37,8 @@ import android.net.Uri
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.magic.useLLm.data.RagNote
-import com.magic.useLLm.data.UserProfile
+import com.magic.useLLm.domain.model.RagNote
+import com.magic.useLLm.domain.model.UserProfile
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

@@ -1,4 +1,4 @@
-package com.magic.useLLm.ui
+package com.magic.useLLm.presentation.ui
 
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -42,12 +42,12 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
-import com.magic.useLLm.LocalLlmModel
-import com.magic.useLLm.data.QueryLanguage
-import com.magic.useLLm.data.QuestionRouter
-import com.magic.useLLm.viewmodel.ChatMessage
-import com.magic.useLLm.viewmodel.MessageRole
-import com.magic.useLLm.viewmodel.ModelUiState
+import com.magic.useLLm.domain.model.LocalLlmModel
+import com.magic.useLLm.domain.service.QueryLanguage
+import com.magic.useLLm.domain.model.AnswerKind
+import com.magic.useLLm.domain.model.ChatMessage
+import com.magic.useLLm.domain.model.MessageRole
+import com.magic.useLLm.presentation.viewmodel.ModelUiState
 
 @OptIn(ExperimentalFoundationApi::class, ExperimentalMaterial3Api::class)
 @Composable
@@ -443,21 +443,22 @@ private fun formatSourceLabel(message: ChatMessage): String {
     val sources = message.sourceNotes.joinToString(", ")
     val portuguese = message.text.isNotEmpty() && QueryLanguage.isPortuguese(message.text)
     return when (message.answerKind) {
-        QuestionRouter.AnswerKind.MATH_TOOL ->
+        AnswerKind.MATH_TOOL ->
             if (portuguese) "Calculado com ferramenta de matemática" else "Calculated with math tool"
-        QuestionRouter.AnswerKind.SCIENCE_TOOL ->
+        AnswerKind.SCIENCE_TOOL ->
             if (portuguese) "Calculado com fórmulas de física/química" else "Calculated with science formulas"
-        QuestionRouter.AnswerKind.HISTORY_FACT,
-        QuestionRouter.AnswerKind.CIVICS_FACT,
+        AnswerKind.HISTORY_FACT,
+        AnswerKind.CIVICS_FACT,
         ->
             if (portuguese) "Resposta das notas de história/cívica" else "Answer from history/civics notes"
-        QuestionRouter.AnswerKind.WORLD_LEADERS_FACT ->
+        AnswerKind.WORLD_LEADERS_FACT ->
             if (portuguese) "Resposta de referência sobre líderes mundiais" else "Answer from world leaders reference"
-        QuestionRouter.AnswerKind.GENERAL_KNOWLEDGE ->
+        AnswerKind.GENERAL_KNOWLEDGE ->
             sources
-        QuestionRouter.AnswerKind.RAG_REFUSAL ->
+        AnswerKind.RAG_REFUSAL ->
             if (portuguese) "Sem notas de estudo relevantes" else "No relevant study notes"
-        QuestionRouter.AnswerKind.LLM, null ->
+        AnswerKind.SAFETY_REFUSAL -> ""
+        AnswerKind.LLM, null ->
             if (sources.isBlank()) "" else if (portuguese) "Baseado em: $sources" else "Based on: $sources"
     }
 }

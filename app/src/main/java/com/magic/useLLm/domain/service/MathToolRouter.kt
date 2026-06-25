@@ -1,5 +1,7 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.MathEquationSolver
+import com.magic.useLLm.domain.service.QueryLanguage
 import java.util.Locale
 
 /**

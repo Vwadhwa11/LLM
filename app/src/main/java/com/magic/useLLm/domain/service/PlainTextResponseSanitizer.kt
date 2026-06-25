@@ -1,17 +1,22 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
 /**
  * Strips LaTeX the model sometimes emits despite plain-text instructions.
  */
 object PlainTextResponseSanitizer {
 
-    /** Converts model LaTeX to readable plain text for display (app does not render LaTeX). */
+    private val latexHint = Regex("""\\|\\\$|\\\(|\\frac|\\sqrt|\\\[""")
     fun sanitize(text: String): String {
         if (text.isEmpty()) return text
+        return sanitizePartial(text)
+    }
+
+    fun sanitizePartial(text: String): String {
+        if (text.isEmpty()) return text
+        if (!latexHint.containsMatchIn(text) && !text.contains("$$")) return text
         var out = text
         out = out.replace("""\(""", "").replace("""\)""", "")
         out = out.replace("""\[""", "").replace("""\]""", "")
-        // Orphan delimiters when the model emits only closing tags
         out = out.replace(Regex("""\\\)"""), "")
         out = out.replace(Regex("""\\\("""), "")
         out = Regex("""\\text\{([^}]*)\}""").replace(out) { m -> m.groupValues[1] }
@@ -44,6 +49,11 @@ object PlainTextResponseSanitizer {
         out = out.replace("""\left""", "").replace("""\right""", "")
         out = out.replace("""\\""", "")
         out = out.replace("**", "")
-        return out.replace(Regex("""\n{3,}"""), "\n\n").trim()
+        // Strip incomplete trailing LaTeX command during streaming
+        out = Regex("""\\[a-zA-Z]*$""").replace(out, "")
+        out = Regex("""\\frac\{[^}]*$""").replace(out, "")
+        out = Regex("""\\sqrt\{[^}]*$""").replace(out, "")
+        out = Regex("""\\text\{[^}]*$""").replace(out, "")
+        return out.replace(Regex("""\n{3,}"""), "\n\n").trimEnd()
     }
 }

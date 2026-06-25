@@ -1,4 +1,4 @@
-package com.magic.useLLm
+package com.magic.useLLm.presentation
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -21,12 +21,12 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.magic.useLLm.ui.ChatHistorySheet
-import com.magic.useLLm.ui.ChatScreen
-import com.magic.useLLm.ui.ModelSetupCard
-import com.magic.useLLm.ui.RagNotesSheet
-import com.magic.useLLm.viewmodel.ChatViewModel
-import com.magic.useLLm.viewmodel.ModelUiState
+import com.magic.useLLm.presentation.ui.ChatHistorySheet
+import com.magic.useLLm.presentation.ui.ChatScreen
+import com.magic.useLLm.presentation.ui.ModelSetupCard
+import com.magic.useLLm.presentation.ui.RagNotesSheet
+import com.magic.useLLm.presentation.viewmodel.ChatViewModel
+import com.magic.useLLm.presentation.viewmodel.ModelUiState
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

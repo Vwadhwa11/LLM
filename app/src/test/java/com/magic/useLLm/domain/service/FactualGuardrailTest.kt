@@ -1,4 +1,4 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -7,12 +7,49 @@ import org.junit.Test
 class FactualGuardrailTest {
 
     @Test
-    fun generalKnowledgeFallbackWhenRagMisses() {
+    fun generalKnowledgeFallbackWhenRagMissesNonFactual() {
         assertTrue(
             FactualGuardrail.shouldUseGeneralKnowledgeFallback(
                 ragEnabled = true,
                 mayUseRag = true,
                 usedRag = false,
+                queryKind = UserPromptAugmenter.QueryKind.GENERAL,
+            ),
+        )
+    }
+
+    @Test
+    fun noGeneralKnowledgeFallbackForFactualWhenRagMisses() {
+        assertFalse(
+            FactualGuardrail.shouldUseGeneralKnowledgeFallback(
+                ragEnabled = true,
+                mayUseRag = true,
+                usedRag = false,
+                queryKind = UserPromptAugmenter.QueryKind.FACTUAL,
+            ),
+        )
+    }
+
+    @Test
+    fun refuseWithoutContextForFactualRagMiss() {
+        assertTrue(
+            FactualGuardrail.shouldRefuseWithoutContext(
+                ragEnabled = true,
+                mayUseRag = true,
+                usedRag = false,
+                queryKind = UserPromptAugmenter.QueryKind.FACTUAL,
+            ),
+        )
+    }
+
+    @Test
+    fun noRefuseWhenRagHits() {
+        assertFalse(
+            FactualGuardrail.shouldRefuseWithoutContext(
+                ragEnabled = true,
+                mayUseRag = true,
+                usedRag = true,
+                queryKind = UserPromptAugmenter.QueryKind.FACTUAL,
             ),
         )
     }
@@ -24,6 +61,7 @@ class FactualGuardrailTest {
                 ragEnabled = true,
                 mayUseRag = true,
                 usedRag = true,
+                queryKind = UserPromptAugmenter.QueryKind.FACTUAL,
             ),
         )
     }
@@ -35,6 +73,7 @@ class FactualGuardrailTest {
                 ragEnabled = false,
                 mayUseRag = true,
                 usedRag = false,
+                queryKind = UserPromptAugmenter.QueryKind.GENERAL,
             ),
         )
     }
@@ -52,10 +91,22 @@ class FactualGuardrailTest {
     }
 
     @Test
+    fun portugueseRefusalWithoutContext() {
+        val msg = FactualGuardrail.refusalWithoutContextMessage("onde fica o Equador?")
+        assertTrue(msg.contains("material de estudo"))
+    }
+
+    @Test
+    fun englishRefusalWithoutContext() {
+        val msg = FactualGuardrail.refusalWithoutContextMessage("where is Ecuador?")
+        assertTrue(msg.contains("textbook"))
+    }
+
+    @Test
     fun generalKnowledgeAugmentationDoesNotMentionNotesFound() {
         val prompt = FactualGuardrail.augmentForGeneralKnowledge(
             "what is an atom?",
-            UserPromptAugmenter.QueryKind.FACTUAL,
+            UserPromptAugmenter.QueryKind.GENERAL,
         )
         assertTrue(prompt.contains("general knowledge"))
         assertTrue(prompt.contains("what is an atom?"))

@@ -1,5 +1,7 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.PlainTextResponseSanitizer
+import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -40,5 +42,20 @@ class PlainTextResponseSanitizerTest {
         assertTrue(out.contains("±"))
         assertTrue(out.contains("sqrt"))
         assertFalse(out.contains("""\pm"""))
+    }
+
+    @Test
+    fun sanitizePartialStripsIncompleteTrailingFrac() {
+        val input = """The force is \frac{m * a"""
+        val out = PlainTextResponseSanitizer.sanitizePartial(input)
+        assertFalse(out.contains("""\frac"""))
+        assertTrue(out.contains("The force is"))
+    }
+
+    @Test
+    fun sanitizePartialStripsFracKeywordBeforeBackslash() {
+        val input = "Use frac for fractions"
+        val out = PlainTextResponseSanitizer.sanitizePartial(input)
+        assertEquals("Use frac for fractions", out)
     }
 }

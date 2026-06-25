@@ -1,5 +1,6 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.QueryLanguage
 /**
  * Deterministic solver for simple one-variable linear equations.
  * Used instead of the LLM so arithmetic stays exact on small models.

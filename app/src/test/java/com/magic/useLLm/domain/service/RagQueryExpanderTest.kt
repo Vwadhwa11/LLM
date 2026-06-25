@@ -1,5 +1,6 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.RagQueryExpander
 import org.junit.Assert.assertTrue
 import org.junit.Test
 

@@ -1,5 +1,7 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.QueryLanguage
+import com.magic.useLLm.domain.service.UserPromptAugmenter
 /**
  * When RAG finds no matching notes, falls back to LLM general knowledge
  * with a clear "not from textbook" label in the UI.
@@ -11,7 +13,25 @@ object FactualGuardrail {
         ragEnabled: Boolean,
         mayUseRag: Boolean,
         usedRag: Boolean,
-    ): Boolean = ragEnabled && mayUseRag && !usedRag
+        queryKind: UserPromptAugmenter.QueryKind,
+    ): Boolean = ragEnabled && mayUseRag && !usedRag &&
+        queryKind != UserPromptAugmenter.QueryKind.FACTUAL
+
+    /** True when a factual question should be refused because study notes have no match. */
+    fun shouldRefuseWithoutContext(
+        ragEnabled: Boolean,
+        mayUseRag: Boolean,
+        usedRag: Boolean,
+        queryKind: UserPromptAugmenter.QueryKind,
+    ): Boolean = ragEnabled && mayUseRag && !usedRag &&
+        queryKind == UserPromptAugmenter.QueryKind.FACTUAL
+
+    fun refusalWithoutContextMessage(query: String): String =
+        if (QueryLanguage.isPortuguese(query)) {
+            "Não tenho essa informação no material de estudo atual."
+        } else {
+            "I don't have that information in your current textbook."
+        }
 
     fun augmentForGeneralKnowledge(
         query: String,

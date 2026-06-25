@@ -1,4 +1,4 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
 /**
  * Mobile tuning constants — keep LLM + embedding from overlapping and reduce thermal load.

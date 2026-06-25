@@ -1,4 +1,4 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
 /**
  * Adds bilingual curriculum terms so English queries can match Portuguese study notes.

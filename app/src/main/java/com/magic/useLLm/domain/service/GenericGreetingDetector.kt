@@ -1,5 +1,6 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.UserPromptAugmenter
 /**
  * Detects when the model ignores a real question and replies with a generic intro greeting.
  */

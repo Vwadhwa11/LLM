@@ -1,4 +1,4 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
 /**
  * Repairs words split by sub-word token spacing (e.g. "mathematic ian" → "mathematician").
@@ -22,12 +22,14 @@ object SplitWordRepair {
         "how", "its", "let", "may", "new", "not", "now", "old", "one", "our", "out",
         "own", "say", "she", "the", "too", "two", "use", "was", "way", "who", "why",
         "you", "all", "any", "get", "man", "men", "put", "see", "set", "try",
+        "that", "hear", "know", "help", "what", "when", "then", "than", "with", "from",
         // Portuguese function words — must NOT be merged with following token
         "a", "à", "ao", "de", "da", "do", "em", "na", "no", "os", "as",
         "das", "dos", "nas", "nos", "com", "por", "para", "que", "se", "mas",
         "foi", "era", "são", "ser", "tem", "ter", "uma", "uns", "umas",
         "ele", "ela", "eles", "elas", "seu", "sua", "seus", "suas",
         "este", "esta", "esse", "essa", "isso", "aqui",
+        "não", "nao", "posso", "você", "voce", "está", "esta", "ajudar",
         // Common standalone tokens that shouldn't be glued
         "war", "due", "this", "also", "even", "each", "both",
     )
@@ -61,6 +63,8 @@ object SplitWordRepair {
                 val r = right.lowercase()
                 val l = left.lowercase()
                 when {
+                    left.contains('\'') || right.contains('\'') -> match.value
+                    l in contractions -> match.value
                     r in commonShortWords -> match.value
                     l in commonShortWords -> match.value
                     !right.all { it.isLetter() } -> match.value
@@ -78,19 +82,20 @@ object SplitWordRepair {
         // Single letter token only — not the last letter of a longer word (e.g. "British mathematic").
         val standaloneLetters = setOf('a', 'e', 'o', 'i', 'u', 'é', 'à', 'á', 'â', 'ê', 'î', 'ô', 'û')
         val single = Regex("""(?<!\p{L})([\p{L}]) ([\p{Ll}\p{M}]{2,})""")
-        var out = single.replace(text) { match ->
-            val letter = match.groupValues[1]
-            val fragment = match.groupValues[2]
-            val ch = letter.lowercase().first()
-            if (ch in standaloneLetters) match.value else letter + fragment
-        }
+        fun replacePass(input: String): String =
+            single.replace(input) { match ->
+                val letterIndex = match.range.first
+                if (letterIndex > 0 && input[letterIndex - 1] == '\'') {
+                    return@replace match.value
+                }
+                val letter = match.groupValues[1]
+                val fragment = match.groupValues[2]
+                val ch = letter.lowercase().first()
+                if (ch in standaloneLetters) match.value else letter + fragment
+            }
+        var out = replacePass(text)
         // Run twice to handle "n asc ido" → "nasc ido" → "nascido"
-        out = single.replace(out) { match ->
-            val letter = match.groupValues[1]
-            val fragment = match.groupValues[2]
-            val ch = letter.lowercase().first()
-            if (ch in standaloneLetters) match.value else letter + fragment
-        }
+        out = replacePass(out)
         return out
     }
 
@@ -157,6 +162,8 @@ object SplitWordRepair {
     }
 
     private fun shouldMergeLongSuffix(left: String, right: String): Boolean {
+        if (left.contains('\'') || right.contains('\'')) return false
+        if (left.lowercase() in contractions) return false
         if (!right.all { it.isLetter() }) return false
         val l = left.lowercase()
         val r = right.lowercase()
@@ -171,5 +178,14 @@ object SplitWordRepair {
         "british", "computer", "scientist", "crypt", "analyst", "narendra", "modi",
         "with", "that", "this", "from", "they", "their", "there", "would", "could",
         "should", "about", "which", "when", "where", "while", "because",
+        "transformação", "física", "química", "composição", "formação", "partículas",
+        "subatómicas", "periódica", "elementos", "significativos", "emocionais",
+        "really", "sorry", "please", "considering", "hurting", "yourself", "others",
+        "available", "emergency", "hospital", "remember", "feelings", "thoughts",
+    )
+
+    private val contractions = setOf(
+        "i'm", "you're", "they're", "we're", "it's", "can't", "don't", "won't",
+        "isn't", "aren't", "wasn't", "haven't", "hasn't", "i've", "you've", "we've",
     )
 }

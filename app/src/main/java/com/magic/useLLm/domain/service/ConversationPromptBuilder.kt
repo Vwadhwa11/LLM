@@ -1,7 +1,7 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
-import com.magic.useLLm.LlmContextLimits
-import com.magic.useLLm.ModelPromptProfile
+import com.magic.useLLm.domain.model.LlmContextLimits
+import com.magic.useLLm.domain.model.ModelPromptProfile
 
 /**
  * Builds a single-turn prompt with a short clean history block.

@@ -1,5 +1,6 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.QueryLanguage
 /**
  * Deterministic answers for common Brazil civics questions (presidents by year, Bolsonaro, parties).
  */

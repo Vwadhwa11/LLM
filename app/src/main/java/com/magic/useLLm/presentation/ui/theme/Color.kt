@@ -1,4 +1,4 @@
-package com.magic.useLLm.ui.theme
+package com.magic.useLLm.presentation.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

@@ -1,5 +1,9 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.PlainTextResponseSanitizer
+import com.magic.useLLm.domain.service.QueryLanguage
+import com.magic.useLLm.domain.service.StreamTextNormalizer
+import com.magic.useLLm.domain.service.UserPromptAugmenter
 /**
  * Trims runaway repetition and caps answer length after streaming completes.
  */
@@ -13,7 +17,9 @@ object ResponsePostProcessor {
     ): String {
         if (text.isEmpty()) return text
         var out = trimRepetitiveTail(text.trim())
+        SafetyGuardrail.replaceModelSafetyLecture(out)?.let { return it }
         out = StreamTextNormalizer.normalize(out)
+        SafetyGuardrail.replaceModelSafetyLecture(out)?.let { return it }
         
         // Validate mathematical answers for consistency
         if (queryKind == UserPromptAugmenter.QueryKind.MATH) {

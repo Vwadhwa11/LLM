@@ -1,7 +1,9 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.GluedTextRestorer
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
@@ -24,10 +26,39 @@ class GluedTextRestorerTest {
     }
 
     @Test
+    fun restoresFullyGluedSafetyParagraphFromScreenshot() {
+        val input =
+            "I'mreallysorrytohearthatyou'reconsideringhurtingyourselforothers." +
+                "Pleaseknowthatyouarenotalone,andhelpisavailable." +
+                "Ifyou'reinimmediatedanger,pleasecallemergencyservicesorgotothenearesthospital." +
+                "Ifyou'renotinimmediatedanger,pleasetalktosomeoneyoutrustaboutyourfeelingsandthoughts." +
+                "Remember,youarenotadangertoyourselforothers."
+        val out = GluedTextRestorer.restorePartial(input)
+        assertTrue(out.contains("I'm really sorry"))
+        assertTrue(out.contains("you're considering"))
+        assertTrue(out.contains("hurting yourself"))
+        assertTrue(out.contains("emergency services"))
+        assertFalse(out.contains("I'mreallysorry"))
+    }
+
+    @Test
     fun restoresFullyGluedSentence() {
         val input = "I'msorry,Ican'thelpwiththat."
         val out = GluedTextRestorer.restorePartial(input)
         assertFalse(out.contains("I'msorry"))
         assertFalse(out.contains("Ican'thelp"))
+    }
+
+    @Test
+    fun restoresPortugueseNaoPosso() {
+        val out = GluedTextRestorer.restorePartial("Desculpe, mas nãopossoajudar com isso.")
+        assertEquals("Desculpe, mas não posso ajudar com isso.", out)
+    }
+
+    @Test
+    fun restoresTransForMacaoFisica() {
+        val out = GluedTextRestorer.restorePartial("trans for maçãofísica")
+        assertTrue(out.contains("transformação"))
+        assertTrue(out.contains("física"))
     }
 }

@@ -1,4 +1,4 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
 /**
  * Strips chat-role prefixes the model sometimes copies from the history block.

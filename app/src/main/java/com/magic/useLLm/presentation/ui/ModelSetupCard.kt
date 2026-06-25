@@ -1,4 +1,4 @@
-package com.magic.useLLm.ui
+package com.magic.useLLm.presentation.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -15,10 +15,10 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.magic.useLLm.LocalLlmModel
-import com.magic.useLLm.data.EmbeddingModelCatalog
-import com.magic.useLLm.viewmodel.EmbeddingUiState
-import com.magic.useLLm.viewmodel.ModelUiState
+import com.magic.useLLm.domain.model.LocalLlmModel
+import com.magic.useLLm.domain.model.EmbeddingModelCatalog
+import com.magic.useLLm.presentation.viewmodel.EmbeddingUiState
+import com.magic.useLLm.presentation.viewmodel.ModelUiState
 import kotlin.math.roundToInt
 
 /**

@@ -1,6 +1,12 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
-import com.magic.useLLm.ModelPromptProfile
+import com.magic.useLLm.domain.service.KeywordScorer
+import com.magic.useLLm.domain.service.RagPromptBuilder
+import com.magic.useLLm.domain.service.RagQueryExpander
+import com.magic.useLLm.domain.service.TokenChunker
+import com.magic.useLLm.domain.model.RagNote
+import com.magic.useLLm.domain.model.RagPromptResult
+import com.magic.useLLm.domain.model.ModelPromptProfile
 
 /**
  * Legacy entry points — semantic RAG is implemented in [SemanticRagService].

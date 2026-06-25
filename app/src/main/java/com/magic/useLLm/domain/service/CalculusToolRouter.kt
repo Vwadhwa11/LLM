@@ -1,5 +1,6 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.CalculusDerivativeTool
 /**
  * Routes differentiation questions to a deterministic calculus tool instead of the LLM.
  */

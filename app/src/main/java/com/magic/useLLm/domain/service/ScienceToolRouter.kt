@@ -1,5 +1,6 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.ScienceFormulaTool
 object ScienceToolRouter {
 
     fun tryAnswer(query: String): String? {

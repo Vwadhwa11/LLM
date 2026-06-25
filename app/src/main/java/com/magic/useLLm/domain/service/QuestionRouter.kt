@@ -1,22 +1,22 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
-import com.magic.useLLm.ModelPromptProfile
+import com.magic.useLLm.domain.service.BrazilCivicsFactRouter
+import com.magic.useLLm.domain.service.BrazilHistoryFactRouter
+import com.magic.useLLm.domain.service.CalculusToolRouter
+import com.magic.useLLm.domain.service.CodingToolRouter
+import com.magic.useLLm.domain.service.MathToolRouter
+import com.magic.useLLm.domain.service.ScienceToolRouter
+import com.magic.useLLm.domain.service.SystemMathToolRouter
+import com.magic.useLLm.domain.service.TechCEOFactRouter
+import com.magic.useLLm.domain.service.UserPromptAugmenter
+import com.magic.useLLm.domain.service.WorldLeadersFactRouter
+import com.magic.useLLm.domain.model.AnswerKind
+import com.magic.useLLm.domain.model.ModelPromptProfile
 
 /**
  * Central routing for student questions before LLM inference.
  */
 object QuestionRouter {
-
-    enum class AnswerKind {
-        MATH_TOOL,
-        SCIENCE_TOOL,
-        HISTORY_FACT,
-        CIVICS_FACT,
-        WORLD_LEADERS_FACT,
-        RAG_REFUSAL,
-        GENERAL_KNOWLEDGE,
-        LLM,
-    }
 
     data class ToolAnswer(
         val text: String,

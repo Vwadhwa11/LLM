@@ -1,5 +1,6 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.model.RagPromptResult
 object RagPromptBuilder {
 
     const val SNIPPETS_MARKER = "REFERENCE NOTES:"

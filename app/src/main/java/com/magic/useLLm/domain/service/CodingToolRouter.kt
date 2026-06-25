@@ -1,4 +1,4 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
 /**
  * Answers simple Python-style print requests without invoking the on-device LLM.

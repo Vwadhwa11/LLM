@@ -1,5 +1,6 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.RagRetriever
 /**
  * Splits text into windows that fit multilingual-e5-small (512 token cap).
  * Document title is passed separately at embed time via the E5 "passage:" prefix.

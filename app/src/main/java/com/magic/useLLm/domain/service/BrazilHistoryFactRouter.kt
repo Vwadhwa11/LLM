@@ -1,5 +1,6 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.QueryLanguage
 /**
  * Instant grounded answers for common Brazil history/geography questions in the curriculum.
  * Bypasses the LLM — fast and avoids glued-token streaming bugs on small models.
@@ -77,6 +78,28 @@ object BrazilHistoryFactRouter {
             } else {
                 "Brazil's first president of the Republic was Marshal Deodoro da Fonseca " +
                     "(1889–1891), after the Republic was proclaimed on November 15, 1889."
+            }
+        }
+
+        if (q.contains(Regex("""(?i)(n[aã]o\s+faz(em)?\s+fronteira|do\s+not\s+border|without\s+a?\s+border)""")) &&
+            q.contains(Regex("""(?i)(brasil|brazil)""")) &&
+            q.contains(Regex("""(?i)(am[eé]rica\s+do\s+sul|south\s+america|pa[ií]s)"""))
+        ) {
+            return if (pt) {
+                "Os únicos países da América do Sul que não fazem fronteira com o Brasil são o Chile e o Equador."
+            } else {
+                "The only South American countries that do not border Brazil are Chile and Ecuador."
+            }
+        }
+
+        if (q.contains(Regex("""(?i)(maior\s+ilha\s+fluviomar[ií]tima|largest\s+fluviomarine\s+island)""")) ||
+            (q.contains(Regex("""(?i)(maraj[oó]|ilha\s+de\s+maraj[oó])""")) &&
+                q.contains(Regex("""(?i)(maior|largest|fluviomar)""")))
+        ) {
+            return if (pt) {
+                "A maior ilha fluviomarítima do mundo é a Ilha de Marajó, localizada no estado do Pará, Brasil."
+            } else {
+                "The largest fluviomarine island in the world is Marajó Island, located in the state of Pará, Brazil."
             }
         }
 

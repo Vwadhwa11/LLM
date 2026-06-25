@@ -1,6 +1,7 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
-import com.magic.useLLm.ModelPromptProfile
+import com.magic.useLLm.domain.service.SystemEquationSolver
+import com.magic.useLLm.domain.model.ModelPromptProfile
 
 /**
  * Classifies user questions and augments prompts to reduce factual hallucination
@@ -105,7 +106,8 @@ object UserPromptAugmenter {
 
     private fun buildCalculationAugmentation(trimmed: String): String = buildString {
         appendLine("IMPORTANT: Answer in plain text only. No LaTeX, no backslashes, no [ ] math blocks.")
-        appendLine("Use short steps. Finish with Answer: or Resposta: and the complete result.")
+        appendLine("Write all formulas in plain ASCII like F = m * a or I = V / R — never \\frac or \\sqrt.")
+        appendLine("Use the minimum steps needed. For simple derivatives or one-formula problems, 1-2 lines plus Answer: or Resposta: is enough.")
         appendLine()
         append(trimmed)
     }.trim()
@@ -129,7 +131,18 @@ object UserPromptAugmenter {
             "For recent politics or who is president now, say your knowledge may be outdated " +
                 "and suggest checking official sources or study notes.",
         )
+        if (isScienceQuestion(trimmed)) {
+            appendLine(
+                "For physics or chemistry formulas, use plain ASCII only — e.g. F = m * a — never LaTeX.",
+            )
+        }
         appendLine()
         append(trimmed)
     }.trim()
+
+    private fun isScienceQuestion(trimmed: String): Boolean =
+        Regex(
+            """(?i)f[ií]sica|qu[ií]mica|[aá]tomo|tabela\s+per[ií]odica|part[ií]cula|""" +
+                """transforma[çc][aã]o|for[cç]a|energia|physics|chemistry|periodic\s+table""",
+        ).containsMatchIn(trimmed)
 }

@@ -1,5 +1,6 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.QueryLanguage
 /**
  * Deterministic answers for common world leaders questions (US president, major countries).
  * Note: Information current as of 2024-2026, suggest checking recent sources for updates.

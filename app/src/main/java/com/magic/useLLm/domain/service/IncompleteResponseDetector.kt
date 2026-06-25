@@ -1,5 +1,6 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
+import com.magic.useLLm.domain.service.ResponsePostProcessor
 /**
  * Detects answers that were likely cut off before the model finished.
  * Optimized for mobile LLM inference with RAM/OOM constraints.

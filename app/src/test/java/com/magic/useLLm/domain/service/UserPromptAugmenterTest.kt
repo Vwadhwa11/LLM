@@ -1,6 +1,7 @@
-package com.magic.useLLm.data
+package com.magic.useLLm.domain.service
 
-import com.magic.useLLm.ModelPromptProfile
+import com.magic.useLLm.domain.service.UserPromptAugmenter
+import com.magic.useLLm.domain.model.ModelPromptProfile
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

@@ -39,4 +39,21 @@ class ResponsePostProcessorTest {
         assertTrue(out.length <= 80)
         assertFalse(out.contains("Hello world. Hello world. Hello world."))
     }
+
+    @Test
+    fun finalizeNormalizesGluedSafetyLectureBeforeReplacement() {
+        val glued =
+            "I'mreallysorrytohearthatyou'reconsideringhurtingyourselforothers." +
+                "Pleaseknowthatyouarenotalone,andhelpisavailable."
+        val out = ResponsePostProcessor.finalize(glued, 2000)
+        assertEquals(SafetyGuardrail.SUPPORT_MESSAGE_EN, out)
+    }
+
+    @Test
+    fun finalizeNormalizesGluedPortugueseRefusal() {
+        val glued = "Desculpe, mas eu nãopossoajudar com isso."
+        val out = ResponsePostProcessor.finalize(glued, 2000)
+        assertTrue(out.contains("não posso"))
+        assertFalse(out.contains("nãoposso"))
+    }
 }

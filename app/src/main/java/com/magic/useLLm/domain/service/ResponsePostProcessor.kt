@@ -17,10 +17,9 @@ object ResponsePostProcessor {
     ): String {
         if (text.isEmpty()) return text
         var out = trimRepetitiveTail(text.trim())
-        SafetyGuardrail.replaceModelSafetyLecture(out)?.let { return it }
         out = StreamTextNormalizer.normalize(out)
-        SafetyGuardrail.replaceModelSafetyLecture(out)?.let { return it }
-        
+        out = SafetyGuardrail.replaceModelSafetyLecture(out) ?: out
+
         // Validate mathematical answers for consistency
         if (queryKind == UserPromptAugmenter.QueryKind.MATH) {
             out = validateMathematicalAnswer(out)

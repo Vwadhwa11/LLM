@@ -67,8 +67,8 @@ data class ModelPromptProfile(
         val QWEN_2_5_1_5B_STANDARD = ModelPromptProfile(
             maxRagContextChars = 2400,
             ragTopK = 2,
-            maxHistoryTurns = 2,
-            maxHistoryChars = 1800,
+            maxHistoryTurns = 1,
+            maxHistoryChars = 1000,
             temperature = 0.3,
             topP = 0.85,
             minRelevanceSimilarity = 0.38f,

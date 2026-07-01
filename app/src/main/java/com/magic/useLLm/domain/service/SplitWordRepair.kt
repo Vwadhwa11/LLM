@@ -23,6 +23,10 @@ object SplitWordRepair {
         "own", "say", "she", "the", "too", "two", "use", "was", "way", "who", "why",
         "you", "all", "any", "get", "man", "men", "put", "see", "set", "try",
         "that", "hear", "know", "help", "what", "when", "then", "than", "with", "from",
+        "best", "known", "fully", "built", "during", "significant", "precursor",
+        "developing", "theoretical", "including", "progressive", "views", "design",
+        "engine", "analytical", "mechanical", "lifetime", "modern", "demonstrated",
+        "approach", "computing", "general", "purpose", "often", "never", "english",
         // Portuguese function words — must NOT be merged with following token
         "a", "à", "ao", "de", "da", "do", "em", "na", "no", "os", "as",
         "das", "dos", "nas", "nos", "com", "por", "para", "que", "se", "mas",
@@ -182,6 +186,11 @@ object SplitWordRepair {
         "subatómicas", "periódica", "elementos", "significativos", "emocionais",
         "really", "sorry", "please", "considering", "hurting", "yourself", "others",
         "available", "emergency", "hospital", "remember", "feelings", "thoughts",
+        "best", "known", "fully", "built", "during", "significant", "precursor",
+        "developing", "theoretical", "including", "progressive", "views", "design",
+        "engine", "analytical", "mechanical", "lifetime", "modern", "demonstrated",
+        "approach", "computing", "general", "purpose", "often", "never", "english",
+        "mathematician", "inventor", "referred", "father", "computer", "computers",
     )
 
     private val contractions = setOf(

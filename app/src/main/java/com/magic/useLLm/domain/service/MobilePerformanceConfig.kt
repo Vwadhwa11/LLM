@@ -37,8 +37,8 @@ object MobilePerformanceConfig {
     const val VECTOR_CANDIDATE_K = 6
 
     /** Batch streamed tokens before pushing to Compose (fewer recompositions). */
-    const val STREAM_UI_FLUSH_CHUNK_BATCH = 28
+    const val STREAM_UI_FLUSH_CHUNK_BATCH = 8
 
     /** Minimum ms between stream UI updates while generating. */
-    const val STREAM_UI_FLUSH_INTERVAL_MS = 120L
+    const val STREAM_UI_FLUSH_INTERVAL_MS = 60L
 }

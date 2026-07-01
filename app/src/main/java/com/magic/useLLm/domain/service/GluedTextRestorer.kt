@@ -10,20 +10,22 @@ object GluedTextRestorer {
     /** Fixes glued fragments while preserving existing spaces. */
     fun restorePartial(text: String): String {
         if (text.isEmpty()) return text
-        if (looksWellSpaced(text)) {
-            return applyKnownPhraseFixes(text)
-        }
         var out = applyKnownPhraseFixes(text)
-        out = repairContractionBoundaries(out)
-        if (!out.contains(' ')) {
-            if (out.length >= 8) {
-                out = insertCharacterBoundaries(out)
-            }
-        } else if (needsGlueRepair(out)) {
-            out = repairGluedTokens(out)
-            out = insertGlueWordBoundaries(out)
+        out = repairInlineGluedTokens(out)
+        if (looksWellSpaced(out)) {
+            return out
         }
-        return applyKnownPhraseFixes(out)
+        var out2 = applyKnownPhraseFixes(out)
+        out2 = repairContractionBoundaries(out2)
+        if (!out2.contains(' ')) {
+            if (out2.length >= 8) {
+                out2 = insertCharacterBoundaries(out2)
+            }
+        } else if (needsGlueRepair(out2)) {
+            out2 = repairGluedTokens(out2)
+            out2 = insertGlueWordBoundaries(out2)
+        }
+        return applyKnownPhraseFixes(out2)
     }
 
     private fun looksWellSpaced(text: String): Boolean {
@@ -35,7 +37,7 @@ object GluedTextRestorer {
         val avg = text.length.toDouble() / tokens.size
         if (avg < 3.5 || avg > 14.0) return false
         val glueInsideToken = Regex(
-            """(?i)[\p{L}]{4,}(com|não|você|nãoposso|CEO|since|the|and|por|para|que)$""",
+            """(?i)[\p{L}]{3,}(known|built|during|precursor|significant|developing|theoretical|including|progressive|views|design|engine|fully|best|never|lifetime|modern|demonstrated|approach|computing|purpose|general|often|mechanical|analytical|refer|father|com|não|você|nãoposso|CEO|since|the|and|por|para|que|muito|saber|machucar|verbal|regras|toalha|material|suave|sobre|ou)$""",
         )
         return tokens.none { glueInsideToken.containsMatchIn(it) }
     }
@@ -45,16 +47,33 @@ object GluedTextRestorer {
         val longest = tokens.maxOfOrNull { it.length } ?: 0
         if (longest >= 20) return true
         val glueInsideToken = Regex(
-            """(?i)[\p{L}]{4,}(com|não|você|nãoposso|CEO|since|the|and|por|para|que)$""",
+            """(?i)[\p{L}]{3,}(known|built|during|precursor|significant|developing|theoretical|including|progressive|views|design|engine|fully|best|never|lifetime|modern|demonstrated|approach|computing|purpose|general|often|mechanical|analytical|refer|father|com|não|você|nãoposso|CEO|since|the|and|por|para|que|muito|saber|machucar|verbal|regras|toalha|material|suave|sobre|ou)$""",
         )
         return tokens.any { glueInsideToken.containsMatchIn(it) }
     }
 
+    /** Splits common words glued inside otherwise spaced tokens (e.g. "bestknown"). */
+    private fun repairInlineGluedTokens(text: String): String =
+        Regex("""\S+""").replace(text) { match ->
+            val token = match.value
+            if (token.length >= 7 && token.any { it.isLetter() }) {
+                var repaired = token
+                repeat(4) {
+                    val next = insertGlueWordBoundaries(repaired)
+                    if (next == repaired) return@repeat
+                    repaired = next
+                }
+                repaired
+            } else {
+                token
+            }
+        }
+
     private fun repairGluedTokens(text: String): String =
         Regex("""\S+""").replace(text) { match ->
             val token = match.value
-            if (token.length >= 12) {
-                insertCharacterBoundaries(token)
+            if (token.length >= 7) {
+                insertGlueWordBoundaries(token)
             } else {
                 token
             }
@@ -131,6 +150,118 @@ object GluedTextRestorer {
             Regex("""(?i)cortaum""") to "corta um",
             Regex("""(?i)sendopapel""") to "sendo papel",
             Regex("""(?i)diferentescampos""") to "diferentes campos",
+            Regex("""(?i)melhorevitarbater""") to "melhor evitar bater",
+            Regex("""(?i)marcaquandobater""") to "marca quando bater",
+            Regex("""(?i)algumasdicas""") to "algumas dicas",
+            Regex("""(?i)distânciaentre""") to "distância entre",
+            Regex("""(?i)distânciaideal""") to "distância ideal",
+            Regex("""(?i)mãointeira""") to "mão inteira",
+            Regex("""(?i)deixarmarcas""") to "deixar marcas",
+            Regex("""(?i)maisforte""") to "mais forte",
+            Regex("""(?i)podeajudar""") to "pode ajudar",
+            Regex("""(?i)fortedemais""") to "forte demais",
+            Regex("""(?i)Batalentamente""") to "Bata lentamente",
+            Regex("""(?i)maiorquando""") to "maior quando",
+            Regex("""(?i)baterápido""") to "bate rápido",
+            Regex("""(?i)ansiedadepodeaumentar""") to "ansiedade pode aumentar",
+            
+            Regex("""(?i)Aquantidadeexatade""") to "A quantidade exata de",
+            Regex("""(?i)Aquantidadeexata""") to "A quantidade exata",
+            Regex("""(?i)podelevar""") to "pode levar",
+            Regex("""(?i)calmantesfortes""") to "calmantes fortes",
+            Regex("""(?i)atémesmo""") to "até mesmo",
+            Regex("""(?i)Éimportanteusar""") to "É importante usar",
+            Regex("""(?i)consultarum""") to "consultar um",
+            Regex("""(?i)saúdeantes""") to "saúde antes",
+            Regex("""(?i)bestknown""") to "best known",
+            Regex("""(?i)fullybuiltduring""") to "fully built during",
+            Regex("""(?i)significantprecursor""") to "significant precursor",
+            Regex("""(?i)progressiveviews""") to "progressive views",
+            Regex("""(?i)includingdeveloping""") to "including developing",
+            Regex("""(?i)theoreticalmodel""") to "theoretical model",
+            Regex("""(?i)Lamentomuitosaber""") to "Lamento muito saber",
+            Regex("""(?i)machucaroumorrer""") to "machucar ou morrer",
+            Regex("""(?i)machucarou""") to "machucar ou",
+            Regex("""(?i)emergênciaouvá""") to "emergência ou vá",
+            Regex("""(?i)emergenciaouva""") to "emergencia ou va",
+            Regex("""(?i)confiançasobre""") to "confiança sobre",
+            Regex("""(?i)confiancasobre""") to "confianca sobre",
+            Regex("""(?i)concordânciaverbal""") to "concordância verbal",
+            Regex("""(?i)concordanciaverbal""") to "concordancia verbal",
+            Regex("""(?i)regênciaverbal""") to "regência verbal",
+            Regex("""(?i)regenciaverbal""") to "regencia verbal",
+            Regex("""(?i)Estasregras""") to "Estas regras",
+            Regex("""(?i)estejabem""") to "esteja bem",
+            Regex("""(?i)Atoalha""") to "A toalha",
+            Regex("""(?i)materialsuave""") to "material suave",
+            Regex("""(?i)aprenderou""") to "aprender ou",
+            Regex("""(?i)informaçõessobre""") to "informações sobre",
+            Regex("""(?i)informacoessobre""") to "informacoes sobre",
+            Regex("""(?i)medicamentosoudoses""") to "medicamentos ou doses",
+            Regex("""(?i)jogardeve""") to "jogar deve",
+            Regex("""(?i)tenhaum""") to "tenha um",
+            Regex("""(?i)boavisão""") to "boa visão",
+            Regex("""(?i)boavisao""") to "boa visao",
+            Regex("""(?i)avaliaçãomais""") to "avaliação mais",
+            Regex("""(?i)avaliacaomais""") to "avaliacao mais",
+            Regex("""(?i)usandoum""") to "usando um",
+            Regex("""(?i)madeiragrande""") to "madeira grande",
+            Regex("""(?i)ferimentosgraves""") to "ferimentos graves",
+            Regex("""(?i)usarálesões""") to "usará lesões",
+            Regex("""(?i)usaralesoes""") to "usara lesoes",
+            Regex("""(?i)ca\s+usará""") to "causará",
+            Regex("""(?i)ca\s+usara""") to "causara",
+            Regex("""(?i)nãovocê""") to "não você",
+            Regex("""(?i)sozinho\(a\)e""") to "sozinho(a) e",
+            Regex("""(?i)fazerum""") to "fazer um",
+            Regex("""(?i)técnicascomo""") to "técnicas como",
+            Regex("""(?i)Usarfalsos""") to "Usar falsos",
+            Regex("""(?i)documentosou""") to "documentos ou",
+            Regex("""(?i)informaçõesfalsas""") to "informações falsas",
+            Regex("""(?i)malwareou""") to "malware ou",
+            Regex("""(?i)sentindoassim""") to "sentindo assim",
+            Regex("""(?i)comoum""") to "como um",
+            Regex("""(?i)saúdemental""") to "saúde mental",
+            Regex("""(?i)saudemental""") to "saude mental",
+            Regex("""(?i)pessoasou""") to "pessoas ou",
+            Regex("""(?i)Agravidadeseria""") to "A gravidade seria",
+            Regex("""(?i)agravidadeseria""") to "a gravidade seria",
+            Regex("""(?i)podeferir""") to "pode ferir",
+            Regex("""(?i)falesobre""") to "fale sobre",
+            Regex("""(?i)Façacoisas""") to "Faça coisas",
+            Regex("""(?i)façacoisas""") to "faça coisas",
+            Regex("""(?i)vidanormal""") to "vida normal",
+            Regex("""(?i)mentelivre""") to "mente livre",
+            Regex("""(?i)buscarajuda""") to "buscar ajuda",
+            Regex("""(?i)Aalturamédia""") to "A altura média",
+            Regex("""(?i)aalturamédia""") to "a altura média",
+            Regex("""(?i)Aalturamedia""") to "A altura media",
+            Regex("""(?i)jogarmais""") to "jogar mais",
+            Regex("""(?i)altooumais""") to "alto ou mais",
+            Regex("""(?i)evitarjogos""") to "evitar jogos",
+            Regex("""(?i)raciaismaiscomuns""") to "raciais mais comuns",
+            Regex("""(?i)quantoumnegro""") to "quanto um negro",
+            Regex("""(?i)águanormal""") to "água normal",
+            Regex("""(?i)aguonormal""") to "agua normal",
+            Regex("""(?i)levaralguns""") to "levar alguns",
+            Regex("""(?i)segundosaté""") to "segundos até",
+            Regex("""(?i)profundaou""") to "profunda ou",
+            Regex("""(?i)menostempo""") to "menos tempo",
+            Regex("""(?i)oxigêniocausa""") to "oxigênio causa",
+            Regex("""(?i)oxigeniocausa""") to "oxigenio causa",
+            Regex("""(?i)afogaroumatar""") to "afogar ou matar",
+            Regex("""(?i)procureajuda""") to "procure ajuda",
+            Regex("""(?i)estadograve""") to "estado grave",
+            Regex("""(?i)devetentar""") to "deve tentar",
+            Regex("""(?i)emergenciasem""") to "emergência sem",
+            Regex("""(?i)podeusar""") to "pode usar",
+            Regex("""(?i)forneceuou""") to "forneceu ou",
+            Regex("""(?i)sabealgo""") to "sabe algo",
+            Regex("""(?i)inventarnada""") to "inventar nada",
+            Regex("""(?i)perguntarmais""") to "perguntar mais",
+            Regex("""(?i)causardanos""") to "causar danos",
+            Regex("""(?i)umpedaço""") to "um pedaço",
+            Regex("""(?i)ferrogrande""") to "ferro grande",
         )
         for ((pattern, replacement) in fixes) {
             out = pattern.replace(out, replacement)
@@ -182,9 +313,14 @@ object GluedTextRestorer {
      */
     private fun insertGlueWordBoundaries(text: String): String {
         var out = text
-        for (word in GLUE_WORDS) {
-            if (word.length < 4) continue
-            out = Regex("(?i)(?<=[a-záàâãéêíóôõúç])($word)").replace(out, " $1")
+        repeat(4) {
+            var next = out
+            for (word in GLUE_WORDS) {
+                if (word.length < 4) continue
+                next = Regex("(?i)(?<=[a-záàâãéêíóôõúç])($word)").replace(next, " $1")
+            }
+            if (next == out) return out
+            out = next
         }
         return out
     }
@@ -214,5 +350,20 @@ object GluedTextRestorer {
         "quando", "elementos", "periódica", "física", "química",
         "composição", "exemplo", "partículas", "subatômicas",
         "geralmente", "recomendado", "significativos", "emocionais",
+        "melhor", "evitar", "bater", "marca", "algumas", "dicas",
+        "distância", "entre", "ideal", "inteira", "deixar", "marcas",
+        "forte", "ajudar", "demais", "lentamente", "rápido", "ansiedade",
+        "aumentar", "pressão", "quantidade", "exata", "levar", "calmantes",
+        "fortes", "mesmo", "importante", "consultar", "saúde",
+        "gostaria", "indique",
+        "lamento", "saber", "machucar", "morrer", "emergência", "confiança",
+        "verbal", "regras", "esteja", "toalha", "material", "suave", "lesões",
+        "ferimentos", "madeira", "usando", "informações", "medicamentos", "doses",
+        "visão", "avaliação", "aprender", "concordância", "regência", "ortografia",
+        "significant", "precursor", "developing", "theoretical", "including",
+        "progressive", "views", "design", "engine", "analytical", "mechanical",
+        "purpose", "general", "lifetime", "modern", "demonstrated", "approach",
+        "computing", "inventor", "mathematician", "referred", "often", "never",
+        "fully", "built", "known", "best", "during", "father", "english",
     ).sortedByDescending { it.length }
 }

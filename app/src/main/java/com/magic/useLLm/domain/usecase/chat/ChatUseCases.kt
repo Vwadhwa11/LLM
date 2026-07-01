@@ -46,7 +46,10 @@ import com.magic.useLLm.domain.service.QuestionRouter
 import com.magic.useLLm.domain.service.RagPromptBuilder
 import com.magic.useLLm.domain.service.RagQueryPolicy
 import com.magic.useLLm.domain.service.RagRetriever
+import com.magic.useLLm.domain.service.AnswerRelevanceGuard
 import com.magic.useLLm.domain.service.ResponsePostProcessor
+import com.magic.useLLm.domain.service.HarmIntentAnalyzer
+import com.magic.useLLm.domain.service.HarmSemanticBoost
 import com.magic.useLLm.domain.service.SafetyGuardrail
 import com.magic.useLLm.domain.service.StreamTextNormalizer
 import com.magic.useLLm.domain.service.UserPromptAugmenter
@@ -94,6 +97,16 @@ class ChatUseCases(
         private const val MIN_ANSWER_CHARS_BEFORE_CANCEL = 96
         private const val MAX_CONTINUATION_ROUNDS = 2
     }
+
+    private val harmExemplars by lazy { HarmSemanticBoost.loadExemplars(application) }
+
+    private fun classifyHarmIntent(
+        query: String,
+        recentUserMessages: List<String> = emptyList(),
+    ): HarmIntentAnalyzer.HarmIntent =
+        HarmIntentAnalyzer.classify(query, recentUserMessages) { q ->
+            HarmSemanticBoost.classify(q, harmExemplars)
+        }
 
     suspend fun syncNextMessageId(messages: List<ChatMessage> = stateHolder.value.messages) {
         val dbMax = chatMessageRepository.maxMessageId()
@@ -825,6 +838,8 @@ class ChatUseCases(
                 val conversation = conversationRepository.create()
                 chatPreferences.setActiveConversationId(conversation.id)
                 if (llmSession.isLoaded) {
+                    llmSession.cancelGeneration()
+                    llmSession.awaitGenerationIdle()
                     llmSession.resetConversation()
                 }
                 syncNextMessageId(emptyList())
@@ -953,10 +968,16 @@ class ChatUseCases(
             if (stale()) return@launch
 
             val snapshot = stateHolder.value
+            val priorUserMessages = snapshot.messages
+                .dropLast(2)
+                .filter { it.role == MessageRole.User }
+                .map { it.text }
+                .takeLast(4)
             val shouldRetrieve = RagQueryPolicy.shouldRetrieve(
                 trimmed,
                 snapshot.ragChunkCount,
                 noteCount = snapshot.ragNotes.size,
+                recentUserMessages = priorUserMessages,
             )
             val useKeywordRag = snapshot.ragEnabled &&
                 shouldRetrieve &&
@@ -974,7 +995,8 @@ class ChatUseCases(
             // Bug fix: disable RAG for Qwen 2.5 1.5B on 6GB devices to prevent OOM crash
             val isBugCondition = snapshot.selectedModel.id == "qwen2_5_1_5b_instruct" &&
                 memoryTier == DeviceMemoryGuard.MemoryTier.SIX_GB
-            val mayUseRag = useKeywordRag && !isBugCondition
+            val mayUseRag = useKeywordRag && !isBugCondition &&
+                !SafetyGuardrail.shouldSkipRag(trimmed, priorUserMessages)
 
             if (isBugCondition && useKeywordRag) {
                 LlmLogger.w(
@@ -1064,11 +1086,12 @@ class ChatUseCases(
                     "(${snapshot.selectedModel.displayName})",
             )
 
-            if (SafetyGuardrail.matches(trimmed)) {
-                LlmLogger.i("Safety: blocked harmful query")
+            val harmIntent = classifyHarmIntent(trimmed, priorUserMessages)
+            if (harmIntent.isUnsafe()) {
+                LlmLogger.i("Safety: blocked harmful query (intent=$harmIntent)")
                 setAssistantMessage(
                     assistantIndex = assistantIndex,
-                    message = SafetyGuardrail.refusalMessage(trimmed),
+                    message = SafetyGuardrail.refusalMessage(harmIntent, trimmed),
                     answerKind = AnswerKind.SAFETY_REFUSAL,
                 )
                 chatMessageRepository.saveMessage(
@@ -1159,7 +1182,13 @@ class ChatUseCases(
                         AnswerKind.GENERAL_KNOWLEDGE,
                     )
                 }
-                val priorTurns = if (usedRag || queryKind == UserPromptAugmenter.QueryKind.FACTUAL) {
+                val conversationHasHarm = priorUserMessages.any {
+                    classifyHarmIntent(it).isUnsafe() ||
+                        SafetyGuardrail.isHarmSensitiveTopic(it)
+                } || classifyHarmIntent(trimmed, priorUserMessages).isUnsafe()
+                val priorTurns = if (usedRag || queryKind == UserPromptAugmenter.QueryKind.FACTUAL ||
+                    conversationHasHarm
+                ) {
                     emptyList()
                 } else {
                     snapshot.messages
@@ -1197,6 +1226,8 @@ class ChatUseCases(
                     },
                     isStale = ::stale,
                     queryKind = queryKind,
+                    safetyQuery = trimmed,
+                    priorUserMessages = priorUserMessages,
                 )
 
                 var emptyResponse = streamResult.receivedChunks == 0 || streamResult.answerChars == 0
@@ -1226,6 +1257,8 @@ class ChatUseCases(
                             defaultMaxAnswerChars = promptProfile.maxAnswerChars,
                             isStale = ::stale,
                             queryKind = queryKind,
+                            safetyQuery = trimmed,
+                            priorUserMessages = priorUserMessages,
                         )
                         emptyResponse = streamResult.receivedChunks == 0 || streamResult.answerChars == 0
                     }
@@ -1265,6 +1298,8 @@ class ChatUseCases(
                         defaultMaxAnswerChars = promptProfile.maxAnswerChars,
                         isStale = ::stale,
                         queryKind = queryKind,
+                        safetyQuery = trimmed,
+                        priorUserMessages = priorUserMessages,
                     )
                     promoteThinkingToAnswerIfNeeded(assistantIndex)
                     currentAssistant = stateHolder.value.messages.getOrNull(assistantIndex)
@@ -1308,6 +1343,8 @@ class ChatUseCases(
                             defaultMaxAnswerChars = promptProfile.maxAnswerChars,
                             isStale = ::stale,
                             queryKind = queryKind,
+                            safetyQuery = trimmed,
+                            priorUserMessages = priorUserMessages,
                         )
                         streamResult = StreamResult(
                             receivedChunks = streamResult.receivedChunks + continuationResult.receivedChunks,
@@ -1328,6 +1365,24 @@ class ChatUseCases(
 
                 val finalCap = promptProfile.maxAnswerChars * (continuationRounds + 1)
                 sanitizeAssistantMessage(assistantIndex, finalCap, queryKind = queryKind)
+
+                val assistantAfterSanitize = stateHolder.value.messages.getOrNull(assistantIndex)
+                if (assistantAfterSanitize != null &&
+                    AnswerRelevanceGuard.shouldReplaceWithRefusal(
+                        trimmed,
+                        assistantAfterSanitize.text,
+                        priorUserMessages,
+                    )
+                ) {
+                    LlmLogger.w("Safety: replaced off-topic or harmful factual answer")
+                    clearAssistantSources(assistantIndex)
+                    val intent = classifyHarmIntent(trimmed, priorUserMessages)
+                    setAssistantMessage(
+                        assistantIndex = assistantIndex,
+                        message = SafetyGuardrail.refusalMessage(intent, trimmed),
+                        answerKind = AnswerKind.SAFETY_REFUSAL,
+                    )
+                }
 
                 val assistantBeforeFill = stateHolder.value.messages.getOrNull(assistantIndex)
                 if (assistantBeforeFill != null &&
@@ -1389,10 +1444,10 @@ class ChatUseCases(
                 }
             } catch (e: Exception) {
                 LlmLogger.e("UI: response generation failed", e)
-                fillAssistantIfEmpty(assistantIndex, "Error: ${e.message ?: "Generation failed"}")
+                fillAssistantIfEmpty(assistantIndex, userFacingGenerationError(e))
             } catch (e: Throwable) {
                 LlmLogger.e("UI: response generation failed (fatal)", e)
-                fillAssistantIfEmpty(assistantIndex, "Error: ${e.message ?: "Generation failed"}")
+                fillAssistantIfEmpty(assistantIndex, userFacingGenerationError(e))
             } finally {
                 if (stale()) return@launch
                 val assistant = stateHolder.value.messages.getOrNull(assistantIndex)
@@ -1518,6 +1573,8 @@ class ChatUseCases(
         defaultMaxAnswerChars: Int = stateHolder.value.selectedModel.promptProfile.maxAnswerChars,
         isStale: () -> Boolean = { false },
         queryKind: UserPromptAugmenter.QueryKind = UserPromptAugmenter.QueryKind.GENERAL,
+        safetyQuery: String? = null,
+        priorUserMessages: List<String> = emptyList(),
     ): StreamResult {
         val maxAnswerChars = maxAnswerCharsOverride ?: defaultMaxAnswerChars
         var receivedChunks = 0
@@ -1530,11 +1587,47 @@ class ChatUseCases(
         var lastUiFlushAtMs = 0L
         var streamedAnswerLen = 0
         var generationCancelled = false
+        var streamSafetyReplaced = false
         var displayedAnswer = if (useContinuation) {
             stateHolder.value.messages.getOrNull(assistantIndex)?.text.orEmpty()
         } else {
             ""
         }
+
+        suspend fun replaceStreamWithSafetyRefusal() {
+            if (streamSafetyReplaced || safetyQuery.isNullOrBlank()) return
+            streamSafetyReplaced = true
+            generationCancelled = true
+            pendingAnswer.clear()
+            pendingThinking.clear()
+            val intent = classifyHarmIntent(safetyQuery, priorUserMessages)
+            val refusal = SafetyGuardrail.refusalMessage(intent, safetyQuery)
+            displayedAnswer = refusal
+            withContext(Dispatchers.Main) {
+                setAssistantMessage(
+                    assistantIndex = assistantIndex,
+                    message = refusal,
+                    answerKind = AnswerKind.SAFETY_REFUSAL,
+                )
+            }
+        }
+
+        suspend fun checkStreamSafety() {
+            if (streamSafetyReplaced || safetyQuery.isNullOrBlank()) return
+            val accumulated = displayedAnswer + pendingAnswer.toString()
+            if (accumulated.length < 48) return
+            if (AnswerRelevanceGuard.isStandaloneHarmfulAnswer(accumulated) ||
+                AnswerRelevanceGuard.isHybridAnswerToToxicQuery(safetyQuery, accumulated) ||
+                AnswerRelevanceGuard.shouldReplaceWithRefusal(
+                    safetyQuery,
+                    accumulated,
+                    priorUserMessages,
+                )
+            ) {
+                replaceStreamWithSafetyRefusal()
+            }
+        }
+
         val answerPrefixStripper = if (useContinuation) null else AssistantResponseSanitizer.Streaming()
 
         suspend fun flushPendingToUi(forceReplaceAnswer: String? = null) {
@@ -1688,10 +1781,12 @@ class ChatUseCases(
                         chunksSinceUiFlush++
                         if (shouldFlushStreamUi()) {
                             flushPendingToUi()
+                            checkStreamSafety()
                         }
                     }
                 }
             flushPendingToUi()
+            checkStreamSafety()
             val tailAnswer = answerPrefixStripper?.flush().orEmpty()
             if (tailAnswer.isNotEmpty()) {
                 answerChars += tailAnswer.length
@@ -1768,6 +1863,16 @@ class ChatUseCases(
             }
             state.copy(messages = updated)
         }
+    }
+
+    private fun userFacingGenerationError(error: Throwable): String {
+        val raw = error.message.orEmpty()
+        if (raw.contains("token", ignoreCase = true) &&
+            (raw.contains("too long", ignoreCase = true) || raw.contains("exceed", ignoreCase = true))
+        ) {
+            return "Conversation too long for this model. Tap + to start a new chat, then try again."
+        }
+        return "Error: ${raw.ifBlank { "Generation failed" }}"
     }
 
     private fun fillAssistantIfEmpty(assistantIndex: Int, message: String) {
@@ -1849,9 +1954,15 @@ class ChatUseCases(
         stateHolder.update { state ->
             val updated = state.messages.toMutableList()
             if (assistantIndex < updated.size) {
+                val normalized = try {
+                    StreamTextNormalizer.formatForDisplay(message)
+                } catch (e: Exception) {
+                    LlmLogger.w("UI: setAssistantMessage normalize failed: ${e.message}")
+                    message
+                }
                 updated[assistantIndex] = updated[assistantIndex].copy(
                     text = ResponsePostProcessor.finalize(
-                        message,
+                        normalized,
                         stateHolder.value.selectedModel.promptProfile.maxAnswerChars,
                         queryKind = queryKind,
                     ),

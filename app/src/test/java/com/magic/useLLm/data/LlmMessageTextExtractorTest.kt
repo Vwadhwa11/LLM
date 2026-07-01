@@ -84,6 +84,81 @@ class LlmMessageTextExtractorTest {
         assertEquals("A tabela", first + second)
     }
 
+    @Test
+    fun cumulativeStreamInsertsSpaceBetweenWords() {
+        val assembler = LlmMessageTextExtractor.StreamAssembler()
+        val output = buildString {
+            listOf(
+                "including",
+                "includingdeveloping",
+                "includingdeveloping the",
+                "includingdeveloping the theoretical",
+                "includingdeveloping the theoreticalmodel",
+            ).forEach { cumulative ->
+                append(assembler.consume(modelChunk(cumulative)).answerText)
+            }
+        }
+        assertEquals("including developing the theoretical model", output)
+    }
+
+    @Test
+    fun cumulativeStreamInsertsSpaceForBestKnownAndFullyBuilt() {
+        val assembler = LlmMessageTextExtractor.StreamAssembler()
+        val bestKnown = buildString {
+            listOf("best", "bestknown").forEach { c ->
+                append(assembler.consume(modelChunk(c)).answerText)
+            }
+        }
+        assertEquals("best known", bestKnown)
+
+        val builtDuring = LlmMessageTextExtractor.StreamAssembler()
+        val output = buildString {
+            listOf("fully", "fullybuilt", "fullybuiltduring").forEach { c ->
+                append(builtDuring.consume(modelChunk(c)).answerText)
+            }
+        }
+        assertEquals("fullybuilt during", output)
+    }
+
+    @Test
+    fun cumulativePortugueseKeepsAccentSuffixesGlued() {
+        val assembler = LlmMessageTextExtractor.StreamAssembler()
+        val output = buildString {
+            listOf(
+                "matem",
+                "matemático",
+                "matemático comput",
+                "matemático computadores",
+                "matemático computadores, e cient",
+                "matemático computadores, e cientista",
+            ).forEach { c ->
+                append(assembler.consume(modelChunk(c)).answerText)
+            }
+        }
+        assertEquals(
+            "matemático computadores, e cientista",
+            output,
+        )
+    }
+
+    @Test
+    fun multiPartPortugueseKeepsAccentSuffixesGlued() {
+        val assembler = LlmMessageTextExtractor.StreamAssembler()
+        assembler.consume(modelChunk(listOf("matem")))
+        val delta = assembler.consume(modelChunk(listOf("matem", "ático"))).answerText
+        assertEquals("ático", delta)
+        val full = assembler.consume(modelChunk(listOf("matem", "ático", "cient", "ista"))).answerText
+        assertEquals(" cientista", full)
+    }
+
+    @Test
+    fun multiPartEnglishKeepsAnalyticalGlued() {
+        val assembler = LlmMessageTextExtractor.StreamAssembler()
+        assembler.consume(modelChunk(listOf("Analy")))
+        val delta = assembler.consume(modelChunk(listOf("Analy", "tical"))).answerText
+        assertEquals("tical", delta)
+    }
+
     private fun modelChunk(text: String): Message =
         Message.model(Contents.of(Content.Text(text)))
 

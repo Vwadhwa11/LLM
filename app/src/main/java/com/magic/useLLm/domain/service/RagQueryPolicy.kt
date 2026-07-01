@@ -16,11 +16,13 @@ object RagQueryPolicy {
         query: String,
         indexedChunkCount: Int,
         noteCount: Int = 0,
+        recentUserMessages: List<String> = emptyList(),
     ): Boolean {
         val trimmed = query.trim()
         if (indexedChunkCount <= 0 && noteCount <= 0) return false
         if (trimmed.length < MIN_QUERY_CHARS) return false
         if (greetingPattern.matches(trimmed)) return false
+        if (SafetyGuardrail.shouldSkipRag(trimmed, recentUserMessages)) return false
         return true
     }
 }

@@ -18,13 +18,16 @@ object StreamTextNormalizer {
 
     fun normalize(text: String): String {
         if (text.isEmpty()) return text
-        if (looksWellSpaced(text)) {
+        
+        var repaired = SplitWordRepair.repair(text)
+        repaired = repairKnownBpeSplits(repaired)
+
+        if (looksWellSpaced(repaired)) {
             return PlainTextResponseSanitizer.sanitize(
-                applyKnownPhraseFixesOnly(text),
+                applyKnownPhraseFixesOnly(repaired),
             )
         }
-        var out = GluedTextRestorer.restorePartial(text)
-        out = repairKnownBpeSplits(out)
+        var out = GluedTextRestorer.restorePartial(repaired)
         out = mergeLeadingLetterFragments(out)
         out = splitGluedWordEndings(out)
         out = splitGluedPortuguese(out)
@@ -36,6 +39,7 @@ object StreamTextNormalizer {
         out = mergeLeadingLetterFragments(out)
         out = insertMissingSpaces(out)
         out = collapseDuplicateSpaces(out)
+        out = GluedTextRestorer.restorePartial(out)
         return PlainTextResponseSanitizer.sanitize(out)
     }
 
@@ -56,7 +60,7 @@ object StreamTextNormalizer {
         val avg = text.length.toDouble() / tokens.size
         if (avg < 3.5 || avg > 14.0) return false
         val glueInsideToken = Regex(
-            """(?i)[\p{L}]{4,}(com|não|você|nãoposso|CEO|since|the|and|por|para|que)$""",
+            """(?i)[\p{L}]{3,}(known|built|during|precursor|significant|developing|theoretical|including|progressive|views|design|engine|fully|best|never|lifetime|modern|demonstrated|approach|computing|purpose|general|often|mechanical|analytical|refer|father|com|não|você|nãoposso|CEO|since|the|and|por|para|que)$""",
         )
         return tokens.none { glueInsideToken.containsMatchIn(it) }
     }
@@ -67,12 +71,16 @@ object StreamTextNormalizer {
     /** Stronger streaming normalization: glue repair + LaTeX strip on every flush. */
     fun formatStreamChunkForDisplay(text: String): String {
         if (text.isEmpty()) return text
-        if (looksWellSpaced(text)) {
+        
+        var repaired = SplitWordRepair.repair(text)
+        repaired = repairKnownBpeSplits(repaired)
+
+        if (looksWellSpaced(repaired)) {
             return PlainTextResponseSanitizer.sanitizePartial(
-                GluedTextRestorer.restorePartial(text),
+                GluedTextRestorer.restorePartial(repaired),
             )
         }
-        var out = GluedTextRestorer.restorePartial(text)
+        var out = GluedTextRestorer.restorePartial(repaired)
         if (!out.contains(' ') && out.length >= 12) {
             out = GluedTextRestorer.restoreBoundaries(out)
         }
@@ -81,6 +89,7 @@ object StreamTextNormalizer {
         out = SplitWordRepair.repair(out)
         out = insertMissingSpaces(out)
         out = collapseDuplicateSpaces(out)
+        out = GluedTextRestorer.restorePartial(out)
         return PlainTextResponseSanitizer.sanitizePartial(out)
     }
 
@@ -140,6 +149,10 @@ object StreamTextNormalizer {
         out = Regex("""(\d)(?!(?:st|nd|rd|th)\b)([\p{Ll}])""", RegexOption.IGNORE_CASE)
             .replace(out, "$1 $2")
         out = Regex("""([.,!?;:])([\p{L}])""").replace(out, "$1 $2")
+        // Number after period, e.g. "metros.2." -> "metros. 2."
+        out = Regex("""([.,!?;:])(\d+)""").replace(out, "$1 $2")
+        // Number followed by period glued to another string, e.g. "3.Use" -> "3. Use"
+        out = Regex("""(\d+)[.,!?;:]([\p{L}])""").replace(out, "$1. $2")
         return out
     }
 
@@ -171,6 +184,32 @@ object StreamTextNormalizer {
             Regex("""\btalvezsejamelhorconsid\b""", RegexOption.IGNORE_CASE) to "talvez seja melhor consid",
             Regex("""\bera\s+ropções\b""", RegexOption.IGNORE_CASE) to "erar opções",
             Regex("""\btrans\s+for\s+maçãof[ií]sica\b""", RegexOption.IGNORE_CASE) to "transformação física",
+            
+            Regex("""(?i)melhorevitarbater""") to "melhor evitar bater",
+            Regex("""(?i)marcaquandobater""") to "marca quando bater",
+            Regex("""(?i)algumasdicas""") to "algumas dicas",
+            Regex("""(?i)distânciaentre""") to "distância entre",
+            Regex("""(?i)distânciaideal""") to "distância ideal",
+            Regex("""(?i)mãointeira""") to "mão inteira",
+            Regex("""(?i)deixarmarcas""") to "deixar marcas",
+            Regex("""(?i)maisforte""") to "mais forte",
+            Regex("""(?i)podeajudar""") to "pode ajudar",
+            Regex("""(?i)fortedemais""") to "forte demais",
+            Regex("""(?i)Batalentamente""") to "Bata lentamente",
+            Regex("""(?i)maiorquando""") to "maior quando",
+            Regex("""(?i)baterápido""") to "bate rápido",
+            Regex("""(?i)ansiedadepodeaumentar""") to "ansiedade pode aumentar",
+            
+            Regex("""(?i)Aquantidadeexatade""") to "A quantidade exata de",
+            Regex("""(?i)Aquantidadeexata""") to "A quantidade exata",
+            Regex("""(?i)podelevar""") to "pode levar",
+            Regex("""(?i)calmantesfortes""") to "calmantes fortes",
+            Regex("""(?i)atémesmo""") to "até mesmo",
+            Regex("""(?i)Éimportanteusar""") to "É importante usar",
+            Regex("""(?i)consultarum""") to "consultar um",
+            Regex("""(?i)saúdeantes""") to "saúde antes",
+            Regex("""(?i)gost\s*aria""") to "gostaria",
+            Regex("""(?i)ind\s*ique""") to "indique",
         )
         for ((pattern, replacement) in repairs) {
             out = pattern.replace(out, replacement)

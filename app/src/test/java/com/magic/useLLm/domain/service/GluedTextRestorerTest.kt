@@ -61,4 +61,20 @@ class GluedTextRestorerTest {
         assertTrue(out.contains("transformação"))
         assertTrue(out.contains("física"))
     }
+
+    @Test
+    fun restoresPortugueseScreenshotGluedPhrases() {
+        assertEquals(
+            "Lamento muito saber",
+            GluedTextRestorer.restorePartial("Lamentomuitosaber"),
+        )
+        assertEquals(
+            "machucar ou morrer",
+            GluedTextRestorer.restorePartial("machucaroumorrer"),
+        )
+        assertEquals(
+            "não causará marcas",
+            GluedTextRestorer.restorePartial("não ca usará marcas"),
+        )
+    }
 }

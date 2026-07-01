@@ -254,8 +254,14 @@ class LlmSession(private val context: Context) {
     /** Drops in-memory chat history while keeping the loaded model/engine. */
     suspend fun resetConversation(temperature: Double? = null) = withContext(Dispatchers.Default) {
         if (generationActive) {
-            LlmLogger.w("Conversation reset skipped: generation still active")
-            return@withContext
+            cancelGeneration()
+            val deadline = SystemClock.elapsedRealtime() + 5_000L
+            while (generationActive && SystemClock.elapsedRealtime() < deadline) {
+                delay(25)
+            }
+            if (generationActive) {
+                LlmLogger.w("Conversation reset: generation still active after cancel wait")
+            }
         }
         val eng = engine
         if (eng == null) {

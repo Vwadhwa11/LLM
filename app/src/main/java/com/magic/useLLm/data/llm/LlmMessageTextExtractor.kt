@@ -173,8 +173,12 @@ object LlmMessageTextExtractor {
         }
 
         /**
-         * Conservative boundaries for sub-word token deltas; longer multi-part chunks
-         * (whole words from LiteRT) still get a space between consecutive tokens.
+         * Decides whether to insert a space before [chunk] when appending to streamed output.
+         *
+         * LiteRT sends cumulative text or token slices. Cumulative deltas are usually sub-word
+         * suffixes ("ian", "ático") but can also be whole next words ("developing", "model").
+         * Multi-part content is usually one token per part; the same suffix vs word distinction
+         * applies.
          */
         private fun needsSpaceBetween(
             previous: Char,
@@ -183,7 +187,6 @@ object LlmMessageTextExtractor {
         ): Boolean {
             if (chunk.isEmpty()) return false
             val next = chunk.first()
-            val chunkLength = chunk.length
             if (next.isWhitespace() || previous.isWhitespace()) return false
             if (next in ".,;:!?)]}\"'") return false
             if (previous in "([{\"'") return false
@@ -191,24 +194,45 @@ object LlmMessageTextExtractor {
             if (previous.isLowerCase() && next.isUpperCase()) return true
             if (previous.isDigit() && next.isLetter()) return true
             if (previous.isLetter() && next.isDigit()) return true
-            if (isSingleLetterArticle(previous) && chunkLength >= 2 && next.isLetter()) {
+            if (isSingleLetterArticle(previous) && chunk.length >= 2 && next.isLetter()) {
                 return true
             }
-            if (previous.isUpperCase() && next.isLowerCase() && chunkLength >= 2) {
+            // Name fragments: "N" + "arendra", "Tim" + "Cook"
+            if (previous.isUpperCase() && next.isLowerCase() && chunk.length >= 2) {
                 return false
             }
-            if (allowWordSeparation && chunkLength >= 3 &&
-                previous.isLetterOrDigit() && next.isLetterOrDigit()
+            if (!previous.isLetterOrDigit() || !next.isLetterOrDigit()) return false
+
+            // BPE sub-word continuation — keep glued (e.g. "mathematic" + "ian", "matem" + "ático")
+            if (isBpeSuffixContinuation(previous, chunk)) return false
+
+            // Whole next word — insert space (cumulative "including" + "developing", multi-part tokens)
+            if (allowWordSeparation || isLikelyNewWord(chunk)) return true
+
+            return false
+        }
+
+        /** True when [chunk] continues the previous token rather than starting a new word. */
+        private fun isBpeSuffixContinuation(previous: Char, chunk: String): Boolean {
+            if (!previous.isLetter() || !chunk.all { it.isLetter() }) return false
+            val lower = chunk.lowercase()
+            if (lower in BPE_SUFFIX_FRAGMENTS) return true
+            if (chunk.length <= 4 && chunk.first().isLowerCase() && previous.isLowerCase() &&
+                !isLikelyStandaloneWord(chunk)
             ) {
-                // BPE suffix continuation (e.g. "mathematic" + "ian" → "mathematician")
-                if (chunkLength <= 3 && previous.isLowerCase() && next.isLowerCase() &&
-                    !isLikelyStandaloneWord(chunk)
-                ) {
-                    return false
-                }
                 return true
             }
             return false
+        }
+
+        /** True when [chunk] is a standalone word that should be spaced from the prior token. */
+        private fun isLikelyNewWord(chunk: String): Boolean {
+            if (chunk.length < 4) return false
+            val lower = chunk.lowercase()
+            if (lower in STANDALONE_SHORT_WORDS) return true
+            if (lower in COMMON_WORD_STARTERS) return true
+            // Longer lowercase deltas in cumulative streams are usually the next full word.
+            return chunk.length >= 5 && chunk.first().isLowerCase()
         }
 
         private fun isLikelyStandaloneWord(chunk: String): Boolean =
@@ -258,5 +282,29 @@ object LlmMessageTextExtractor {
         "you", "all", "any", "get", "man", "men", "put", "see", "set", "try",
         "era", "foi", "que", "com", "das", "dos", "uma", "uns",
         "o", "a", "e", "as", "os", "de", "em", "na", "no", "se",
+        "during", "model", "known", "views", "built", "best", "full",
+    )
+
+    /** BPE tails that must stay glued to the preceding stem. */
+    private val BPE_SUFFIX_FRAGMENTS = setOf(
+        // English
+        "ian", "ing", "ion", "ent", "ant", "est", "ful", "ous", "ive", "ity",
+        "ism", "ist", "ize", "ise", "able", "ment", "ness", "less", "ward", "wise",
+        "ical", "tics", "tion", "sion", "ence", "ance", "ally", "edly", "ting",
+        "ted", "ter", "ers", "ors", "ies", "ied", "ily", "ily", "ous", "ive",
+        "tical", "ology", "ical", "eous", "uous", "built",
+        // Portuguese
+        "ção", "coes", "ções", "ado", "ada", "ido", "ida", "ivo", "iva",
+        "ático", "atica", "adores", "adora", "mente", "ismo", "ista", "istas",
+        "amento", "imento", "ncia", "ncia", "ável", "avel", "ível", "ivel",
+        "ário", "aria", "ório", "oria", "eiro", "eira",
+    )
+
+    /** Common word-initial fragments that indicate a new word, not a BPE suffix. */
+    private val COMMON_WORD_STARTERS = setOf(
+        "developing", "development", "theoretical", "progressive", "significant",
+        "precursor", "computers", "computer", "including", "efforts", "improve",
+        "design", "lifetime", "modern", "british", "scientist", "mathematician",
+        "conhecido", "criador", "computadores", "computação", "cientista",
     )
 }

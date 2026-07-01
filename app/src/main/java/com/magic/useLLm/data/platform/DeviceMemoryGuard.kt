@@ -192,7 +192,7 @@ object DeviceMemoryGuard {
         memoryTier(context).maxInputPromptChars
 
     fun effectiveSystemPromptAsset(context: Context, model: LocalLlmModel): String =
-        if (memoryTier(context) == MemoryTier.FOUR_GB && model.id == ModelCatalog.QWEN_2_5_1_5B.id) {
+        if (model.id == ModelCatalog.QWEN_2_5_1_5B.id) {
             ChatDefaults.SYSTEM_PROMPT_COMPACT_ASSET
         } else {
             model.systemPromptAsset

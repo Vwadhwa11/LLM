@@ -5,7 +5,9 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import com.magic.useLLm.ui.theme.LLMTheme
+import com.magic.useLLm.data.platform.LlmMemoryCoordinator
+import com.magic.useLLm.presentation.ChatApp
+import com.magic.useLLm.presentation.ui.theme.LLMTheme
 
 class MainActivity : ComponentActivity() {
 

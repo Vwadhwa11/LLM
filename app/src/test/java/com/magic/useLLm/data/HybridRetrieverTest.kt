@@ -1,5 +1,6 @@
 package com.magic.useLLm.data
 
+import com.magic.useLLm.domain.service.KeywordScorer
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

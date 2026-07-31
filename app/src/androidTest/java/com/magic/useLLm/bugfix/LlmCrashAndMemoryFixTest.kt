@@ -5,10 +5,11 @@ import android.os.Debug
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.filters.LargeTest
-import com.magic.useLLm.ModelCatalog
-import com.magic.useLLm.data.RagNote
-import com.magic.useLLm.data.RagRepository
-import com.magic.useLLm.viewmodel.ChatViewModel
+import com.magic.useLLm.domain.model.ModelCatalog
+import com.magic.useLLm.domain.model.RagNote
+import com.magic.useLLm.data.repository.RagRepositoryImpl
+import com.magic.useLLm.domain.repository.RagRepository
+import com.magic.useLLm.presentation.viewmodel.ChatViewModel
 import kotlinx.coroutines.GlobalScope
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
@@ -53,7 +54,7 @@ class LlmCrashAndMemoryFixTest {
     fun setup() {
         application = ApplicationProvider.getApplicationContext()
         chatViewModel = ChatViewModel(application)
-        ragRepository = RagRepository(application)
+        ragRepository = RagRepositoryImpl(application)
         
         // Capture initial memory state
         initialMemoryInfo = Debug.MemoryInfo()

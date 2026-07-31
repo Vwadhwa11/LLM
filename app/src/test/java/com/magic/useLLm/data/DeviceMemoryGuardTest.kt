@@ -1,7 +1,8 @@
 package com.magic.useLLm.data
 
-import com.magic.useLLm.LlmContextLimits
-import com.magic.useLLm.ModelPromptProfile
+import com.magic.useLLm.data.platform.DeviceMemoryGuard
+import com.magic.useLLm.domain.model.LlmContextLimits
+import com.magic.useLLm.domain.model.ModelPromptProfile
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

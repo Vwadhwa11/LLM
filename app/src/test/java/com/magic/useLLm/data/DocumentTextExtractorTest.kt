@@ -1,6 +1,8 @@
 package com.magic.useLLm.data
 
+import com.magic.useLLm.data.platform.DocumentTextExtractor
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Assert.assertTrue
 import org.junit.Test
 

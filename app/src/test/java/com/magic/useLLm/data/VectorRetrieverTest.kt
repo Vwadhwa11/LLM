@@ -1,7 +1,8 @@
 package com.magic.useLLm.data
 
-import com.magic.useLLm.data.rag.ChunkWithEmbedding
-import com.magic.useLLm.data.rag.EmbeddingVectorUtils
+import com.magic.useLLm.data.local.rag.ChunkWithEmbedding
+import com.magic.useLLm.data.rag.VectorRetriever
+import com.magic.useLLm.data.local.rag.EmbeddingVectorUtils
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
